@@ -1,0 +1,315 @@
+Analysis 3 | representative compound Sankeys,,,,
+Base snapshots for six representative compounds in S3. Every source/target value below each figure is linked to its corresponding S3 balance; all 19 compounds and all 4 scenarios available in edge tables.,,,,
+,,,,
+Compound,Scenario,Source,Target,Mass g/t LIB
+bis-FMeSI,S3,Battery feed,Discharge water,0
+bis-FMeSI,S3,Battery feed,Mechanical separation,8.22111111111111
+bis-FMeSI,S3,Mechanical separation,Dust,0.06782416666666664
+bis-FMeSI,S3,Mechanical separation,Other solids,0.38433694444444433
+bis-FMeSI,S3,Mechanical separation,Black mass,4.06945
+bis-FMeSI,S3,Mechanical separation,Wet process water,3.6994999999999996
+bis-FMeSI,S3,Wet process water,FCDI LiOH,0.7399
+bis-FMeSI,S3,Wet process water,FCDI reject,2.9595999999999996
+bis-FMeSI,S3,FCDI LiOH,Li product/cake,0.036995
+bis-FMeSI,S3,FCDI LiOH,Li mother liquor,0.702905
+bis-FMeSI,S3,Black mass,Thermal conditioning,4.06945
+bis-FMeSI,S3,Thermal conditioning,Gas/condensate,0.81389
+bis-FMeSI,S3,Thermal conditioning,Thermal unresolved,1.220835
+bis-FMeSI,S3,Thermal conditioning,Leach 1,2.034725
+bis-FMeSI,S3,Leach 1,Li-bearing leachate,0.91562625
+bis-FMeSI,S3,Leach 1,Citric leach,1.11909875
+bis-FMeSI,S3,Citric leach,Leach residue,0.5035944375
+bis-FMeSI,S3,Citric leach,Mixed oxalate recovery,0.6155043125
+bis-FMeSI,S3,Uncharacterized source,Mixed oxalate recovery,0
+bis-FMeSI,S3,Mixed oxalate recovery,Precip/cake or untracked,0.11786907584375
+bis-FMeSI,S3,Mixed oxalate recovery,Post-recovery liquor,0.49763523665625004
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+bis-FEtSI,S3,Battery feed,Discharge water,0
+bis-FEtSI,S3,Battery feed,Mechanical separation,0.2087719298245614
+bis-FEtSI,S3,Mechanical separation,Dust,0.001722368421052631
+bis-FEtSI,S3,Mechanical separation,Other solids,0.009760087719298243
+bis-FEtSI,S3,Mechanical separation,Black mass,0.10334210526315789
+bis-FEtSI,S3,Mechanical separation,Wet process water,0.09394736842105263
+bis-FEtSI,S3,Wet process water,FCDI LiOH,0.018789473684210526
+bis-FEtSI,S3,Wet process water,FCDI reject,0.0751578947368421
+bis-FEtSI,S3,FCDI LiOH,Li product/cake,0.0009394736842105264
+bis-FEtSI,S3,FCDI LiOH,Li mother liquor,0.01785
+bis-FEtSI,S3,Black mass,Thermal conditioning,0.10334210526315789
+bis-FEtSI,S3,Thermal conditioning,Gas/condensate,0.02066842105263158
+bis-FEtSI,S3,Thermal conditioning,Thermal unresolved,0.031002631578947365
+bis-FEtSI,S3,Thermal conditioning,Leach 1,0.051671052631578944
+bis-FEtSI,S3,Leach 1,Li-bearing leachate,0.023251973684210524
+bis-FEtSI,S3,Leach 1,Citric leach,0.02841907894736842
+bis-FEtSI,S3,Citric leach,Leach residue,0.012788585526315788
+bis-FEtSI,S3,Citric leach,Mixed oxalate recovery,0.015630493421052633
+bis-FEtSI,S3,Uncharacterized source,Mixed oxalate recovery,0
+bis-FEtSI,S3,Mixed oxalate recovery,Precip/cake or untracked,0.0004142080756578943
+bis-FEtSI,S3,Mixed oxalate recovery,Post-recovery liquor,0.015216285345394738
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+TFA,S3,Battery feed,Discharge water,0
+TFA,S3,Battery feed,Mechanical separation,0.0032415384615384615
+TFA,S3,Mechanical separation,Dust,2.269076923076922e-05
+TFA,S3,Mechanical separation,Other solids,0.00020421692307692296
+TFA,S3,Mechanical separation,Black mass,0.0004213999999999997
+TFA,S3,Mechanical separation,Wet process water,0.0025932307692307695
+TFA,S3,Wet process water,FCDI LiOH,0.0010372923076923078
+TFA,S3,Wet process water,FCDI reject,0.0015559384615384617
+TFA,S3,FCDI LiOH,Li product/cake,2.0745846153846157e-05
+TFA,S3,FCDI LiOH,Li mother liquor,0.0010165464615384616
+TFA,S3,Black mass,Thermal conditioning,0.0004213999999999997
+TFA,S3,Thermal conditioning,Gas/condensate,0.00012325949999999992
+TFA,S3,Thermal conditioning,Thermal unresolved,0.0001506504999999999
+TFA,S3,Thermal conditioning,Leach 1,0.0001474899999999999
+TFA,S3,Leach 1,Li-bearing leachate,0.00011061749999999993
+TFA,S3,Leach 1,Citric leach,3.6872499999999976e-05
+TFA,S3,Citric leach,Leach residue,9.218124999999994e-06
+TFA,S3,Citric leach,Mixed oxalate recovery,2.7654374999999982e-05
+TFA,S3,Uncharacterized source,Mixed oxalate recovery,0
+TFA,S3,Mixed oxalate recovery,Precip/cake or untracked,1.3827187500000004e-06
+TFA,S3,Mixed oxalate recovery,Post-recovery liquor,2.6271656249999983e-05
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+PFBA,S3,Battery feed,Discharge water,0
+PFBA,S3,Battery feed,Mechanical separation,0.0049
+PFBA,S3,Mechanical separation,Dust,6.43125e-05
+PFBA,S3,Mechanical separation,Other solids,0.00036443749999999996
+PFBA,S3,Mechanical separation,Black mass,0.0012862499999999996
+PFBA,S3,Mechanical separation,Wet process water,0.003185
+PFBA,S3,Wet process water,FCDI LiOH,0.0009555
+PFBA,S3,Wet process water,FCDI reject,0.0022294999999999997
+PFBA,S3,FCDI LiOH,Li product/cake,3.8219999999999997e-05
+PFBA,S3,FCDI LiOH,Li mother liquor,0.0009172799999999999
+PFBA,S3,Black mass,Thermal conditioning,0.0012862499999999996
+PFBA,S3,Thermal conditioning,Gas/condensate,0.00025724999999999994
+PFBA,S3,Thermal conditioning,Thermal unresolved,0.0003858749999999999
+PFBA,S3,Thermal conditioning,Leach 1,0.0006431249999999998
+PFBA,S3,Leach 1,Li-bearing leachate,0.0003537187499999999
+PFBA,S3,Leach 1,Citric leach,0.0002894062499999999
+PFBA,S3,Citric leach,Leach residue,0.00011576249999999997
+PFBA,S3,Citric leach,Mixed oxalate recovery,0.00017364374999999992
+PFBA,S3,Uncharacterized source,Mixed oxalate recovery,0
+PFBA,S3,Mixed oxalate recovery,Precip/cake or untracked,1.7364374999999987e-05
+PFBA,S3,Mixed oxalate recovery,Post-recovery liquor,0.00015627937499999994
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+PFBS,S3,Battery feed,Discharge water,0
+PFBS,S3,Battery feed,Mechanical separation,0.0038841463414634146
+PFBS,S3,Mechanical separation,Dust,5.66308536585366e-05
+PFBS,S3,Mechanical separation,Other solids,0.00025798500000000007
+PFBS,S3,Mechanical separation,Black mass,0.00143325
+PFBS,S3,Mechanical separation,Wet process water,0.002136280487804878
+PFBS,S3,Wet process water,FCDI LiOH,0.0005340701219512195
+PFBS,S3,Wet process water,FCDI reject,0.0016022103658536585
+PFBS,S3,FCDI LiOH,Li product/cake,2.6703506097560976e-05
+PFBS,S3,FCDI LiOH,Li mother liquor,0.0005073666158536585
+PFBS,S3,Black mass,Thermal conditioning,0.00143325
+PFBS,S3,Thermal conditioning,Gas/condensate,0.00025081875
+PFBS,S3,Thermal conditioning,Thermal unresolved,0.00046580625
+PFBS,S3,Thermal conditioning,Leach 1,0.000716625
+PFBS,S3,Leach 1,Li-bearing leachate,0.00032248125000000004
+PFBS,S3,Leach 1,Citric leach,0.00039414375
+PFBS,S3,Citric leach,Leach residue,0.00017736468749999997
+PFBS,S3,Citric leach,Mixed oxalate recovery,0.00021677906250000003
+PFBS,S3,Uncharacterized source,Mixed oxalate recovery,0
+PFBS,S3,Mixed oxalate recovery,Precip/cake or untracked,3.251685937500001e-05
+PFBS,S3,Mixed oxalate recovery,Post-recovery liquor,0.00018426220312500003
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+PFOA,S3,Battery feed,Discharge water,0
+PFOA,S3,Battery feed,Mechanical separation,0.00029293478260869563
+PFOA,S3,Mechanical separation,Dust,4.686956521739128e-06
+PFOA,S3,Mechanical separation,Other solids,1.4060869565217384e-05
+PFOA,S3,Mechanical separation,Black mass,0.00021559999999999996
+PFOA,S3,Mechanical separation,Wet process water,5.858695652173913e-05
+PFOA,S3,Wet process water,FCDI LiOH,5.858695652173914e-06
+PFOA,S3,Wet process water,FCDI reject,5.272826086956522e-05
+PFOA,S3,FCDI LiOH,Li product/cake,7.030434782608697e-07
+PFOA,S3,FCDI LiOH,Li mother liquor,5.155652173913044e-06
+PFOA,S3,Black mass,Thermal conditioning,0.00021559999999999996
+PFOA,S3,Thermal conditioning,Gas/condensate,2.9105999999999992e-05
+PFOA,S3,Thermal conditioning,Thermal unresolved,6.791399999999999e-05
+PFOA,S3,Thermal conditioning,Leach 1,0.00011857999999999998
+PFOA,S3,Leach 1,Li-bearing leachate,2.3715999999999998e-05
+PFOA,S3,Leach 1,Citric leach,9.486399999999998e-05
+PFOA,S3,Citric leach,Leach residue,6.640479999999998e-05
+PFOA,S3,Citric leach,Mixed oxalate recovery,2.8459199999999993e-05
+PFOA,S3,Uncharacterized source,Mixed oxalate recovery,0
+PFOA,S3,Mixed oxalate recovery,Precip/cake or untracked,9.960719999999997e-06
+PFOA,S3,Mixed oxalate recovery,Post-recovery liquor,1.8498479999999998e-05

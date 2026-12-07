@@ -1,0 +1,25 @@
+Resolving concentration ratios into conditional mass balances,,,,,,,
+"C/C0 is cumulative, as is V/V0. Retained parent fraction = ratio × residual liquor volume ratio. Apparent gain needs source/analytical reconciliation; net loss is not proof of co-precipitation.",,,,,,,
+,,,,,,,
+Compound,pH,C/C0 approx,Assumed V/V0,M/M0,Net diversion,Interpretation,Provenance
+bis-FMeSI,4,1.48,0.65,0.962,0.038000000000000034,Net loss from liquid,"V Fig.4 H2SO4; ratios approximate figure-text extraction, not re-digitized. Volume A."
+bis-FMeSI,10,1.39,0.6,0.834,0.16600000000000004,Net loss from liquid,"V Fig.4 H2SO4; ratios approximate figure-text extraction, not re-digitized. Volume A."
+bis-FMeSI,11,1.47,0.55,0.8085,0.1915,Net loss from liquid,"V Fig.4 H2SO4; ratios approximate figure-text extraction, not re-digitized. Volume A."
+bis-FEtSI,4,2.02,0.65,1.3130000000000002,-0.31300000000000017,Apparent gain,"V Fig.4 H2SO4; ratios approximate figure-text extraction, not re-digitized. Volume A."
+bis-FEtSI,10,1.72,0.6,1.032,-0.03200000000000003,Apparent gain,"V Fig.4 H2SO4; ratios approximate figure-text extraction, not re-digitized. Volume A."
+bis-FEtSI,11,1.77,0.55,0.9735000000000001,0.026499999999999857,Net loss from liquid,"V Fig.4 H2SO4; ratios approximate figure-text extraction, not re-digitized. Volume A."
+,,,,,,,
+,,,,,,,
+Final volume ratio,bis-FMeSI ratio,bis-FMeSI M/M0,bis-FEtSI ratio,bis-FEtSI M/M0,Meaning,,
+0.4,1.47,0.588,1.77,0.7080000000000001,"If M/M0 >1, implied gain, not negative removal",,
+0.5,1.47,0.735,1.77,0.885,"If M/M0 >1, implied gain, not negative removal",,
+0.55,1.47,0.8085,1.77,0.9735000000000001,"If M/M0 >1, implied gain, not negative removal",,
+0.65,1.47,0.9555,1.77,1.1505,"If M/M0 >1, implied gain, not negative removal",,
+0.8,1.47,1.176,1.77,1.4160000000000001,"If M/M0 >1, implied gain, not negative removal",,
+1,1.47,1.47,1.77,1.77,"If M/M0 >1, implied gain, not negative removal",,
+1.2,1.47,1.764,1.77,2.124,"If M/M0 >1, implied gain, not negative removal",,
+,,,,,,,
+,,,,,,,
+Bundle,Final volume ratio,Interpretation,,,,,
+Low aqueous,0.4,More water withdrawn (assumed),,,,,
+High aqueous,1,No net liquid volume reduction (assumed),,,,,

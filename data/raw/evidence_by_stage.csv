@@ -1,0 +1,25 @@
+Class by stage | literature register,,,,,,
+Retained from prior four-scenario workbook; original reported units and qualifiers. No numerical assumptions treated as measurements.,,,,,,
+,,,,,,
+Stage,PFAS class,Representative analytes,Evidence status,Route relevance,Source ID,Exact scope / caution
+Battery components,bis-FASI,"bis-FMeSI, bis-FEtSI, bis-FBSI",Measured / detected,All,"G,S",Consumer cells; not every battery formulation
+Battery components,Fluoropolymer,"PVDF, PTFE",Used components,All,B,Separate polymer inventory; not dissolved PFAS mass
+Battery components,Ultrashort PFCA,TFA,Detected,All,M,Qualitative extracts of EOL components
+Battery components,PFCA / PFSA,"PFPrA–PFOA, TFMS",Detected,All,M,Qualitative; cell-specific
+Discharge water,All target classes,Unknown,Not established,Conditional,R,Only metals in reported discharge solution; no PFAS mass data
+Mechanical powder,"PFCA, PFSA, sulfonamide","PFBA, PFOA, TFMS, PFBS, FOSA",Measured,S1–S4,Q,Crushed powder sample; no paired mass balance
+Dust,"PFCA, PFSA, sulfonamide","PFOA, PFHpS, TFMS, FOSA",Measured,S1–S4,Q,Ambient dust not emitted mass
+Wet shredding water,All target classes,Unknown,Not established,S3,"W,J",Li/F data not PFAS data
+Black mass,bis-FASI,"bis-FMeSI, bis-FEtSI",Measured,S1–S4,V,Acid-leach feed from recycling facilities
+Black mass,PFCA / PFSA,"PFOA, PFOS, PFBS, TFA",Measured,S1–S4,"V,M",Different chemistries; not pooled
+Thermal gas absorption,Ultrashort PFCA / precursors,TFA,Measured / TOP estimate,"S2,S3",M,"Gas absorption samples, not stack emission"
+Thermal residue,PFSA,PFBS,Detected at 250°C; ND at 500°C,"S2,S3",M,Not a destruction coefficient
+Thermal products,Fluorinated compounds,PVDF-derived products,Screening,"S2,S3","T,D",Not all PFAS; no mass transfer to plant
+Acid leachate,bis-FASI,"bis-FMeSI, bis-FEtSI",Measured,"S1,S2,S4",V,Sulfuric/nitric/HCl; not oxalic/citric
+Precipitation residual liquid,bis-FASI,"bis-FMeSI, bis-FEtSI",Measured ratios,"S1,S2,S4",V,C/C0 not absolute mass fraction
+Recovered precipitates,bis-FASI,bis-FMeSI,Reported association,"S1,S2,S4",V,Relative change; absolute recovered mass unknown
+FCDI reject / LiOH,All target classes,Unknown,Not established,S3,"W,J",No measured PFAS split
+Oxalic/citric leachates,All target classes,Unknown,Not established,S3,W,No compound-specific PFAS data
+Recycling site wastewater,PFCA / PFSA,"PFBA, PFBS, PFOA, others",Measured,External comparator,Q,No exact route attribution
+Receiving water/sediment,Multiple emerging PFAS,"N-MeFMeSH, FMeEtSI, FMeSI",Screening,External comparator,C,"Manufacturing/recycling vicinity, not unit operations"
+Capture / destruction,PFCA,PFBA,Measured benchmark,S4 analogue,A,Not measured bis-FMeSI performance

@@ -1,0 +1,13 @@
+Analysis 3 | direct literature anchor,,,,,,,
+"Independent 1 tonne black mass anchor (Vo sample A maximum 51 mg/kg). Balance is leaching-only; complement unallocated, not proven residue or destroyed.",,,,,,,
+,,,,,,,
+Acid,Feed kg BM,Concentration mg/kg,Transfer fraction,Feed g,Leachate g,Unallocated g,Source
+H2SO4,1000,51,0.58,51,29.58,21.42,V Fig.3; §3.2
+HNO3,1000,51,0.51,51,26.01,24.99,V Fig.3; §3.2
+HCl,1000,51,0.404,51,20.604000000000003,30.395999999999997,V Fig.3; §3.2
+,,,,,,,
+,,,,,,,
+Acid,Leachate g,Unallocated g,,,,,
+H2SO4,29.58,21.42,,,,,
+HNO3,26.01,24.99,,,,,
+HCl,20.604000000000003,30.395999999999997,,,,,

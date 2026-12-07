@@ -1,0 +1,270 @@
+SFA inputs | compound-specific partition coefficients,,,,,,
+"Fractions are conditional on the incoming stream at that stage. Blue numeric cells are editable. Low/high are bounded scenarios, not confidence intervals.",,,,,,
+,,,,,,
+Compound,Class,Parameter,Low,Base,High,Evidence / rationale
+PFBA,Short PFCA,Dry BM retention,0.7,0.75,0.8,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFBA,Short PFCA,Dust share of non-BM,0.04999999999999999,0.15,0.25,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFBA,Short PFCA,Wet water fraction,0.45,0.65,0.8500000000000001,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFBA,Short PFCA,Thermal parent retention,0.15000000000000002,0.5,0.85,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+PFBA,Short PFCA,Gas share of nonretained,0.2,0.4,0.6000000000000001,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+PFBA,Short PFCA,Mineral leach,0.35000000000000003,0.55,0.75,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFBA,Short PFCA,Oxalic leach,0.35000000000000003,0.55,0.75,A: W provides process configuration only; PFAS partition not measured.
+PFBA,Short PFCA,Citric leach (residue),0.39999999999999997,0.6,0.8,A: W provides process configuration only; PFAS partition not measured.
+PFBA,Short PFCA,Post-precip liquid retention,0.7,0.9,1,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFBA,Short PFCA,FCDI Li channel,0.09999999999999998,0.3,0.5,A: W provides process configuration only; PFAS partition not measured.
+PFBA,Short PFCA,Li product diversion,0,0.04,0.24000000000000002,A: W provides process configuration only; PFAS partition not measured.
+PFBA,Short PFCA,Capture,0.45,0.65,0.8500000000000001,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFBA,Short PFCA,Regeneration,0.6000000000000001,0.8,1,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFBA,Short PFCA,BDD parent conversion,0.7,0.9,1,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFHxA,Short PFCA,Dry BM retention,0.7,0.75,0.8,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFHxA,Short PFCA,Dust share of non-BM,0.04999999999999999,0.15,0.25,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFHxA,Short PFCA,Wet water fraction,0.45,0.65,0.8500000000000001,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFHxA,Short PFCA,Thermal parent retention,0.15000000000000002,0.5,0.85,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+PFHxA,Short PFCA,Gas share of nonretained,0.2,0.4,0.6000000000000001,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+PFHxA,Short PFCA,Mineral leach,0.35000000000000003,0.55,0.75,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFHxA,Short PFCA,Oxalic leach,0.35000000000000003,0.55,0.75,A: W provides process configuration only; PFAS partition not measured.
+PFHxA,Short PFCA,Citric leach (residue),0.39999999999999997,0.6,0.8,A: W provides process configuration only; PFAS partition not measured.
+PFHxA,Short PFCA,Post-precip liquid retention,0.7,0.9,1,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFHxA,Short PFCA,FCDI Li channel,0.09999999999999998,0.3,0.5,A: W provides process configuration only; PFAS partition not measured.
+PFHxA,Short PFCA,Li product diversion,0,0.04,0.24000000000000002,A: W provides process configuration only; PFAS partition not measured.
+PFHxA,Short PFCA,Capture,0.45,0.65,0.8500000000000001,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFHxA,Short PFCA,Regeneration,0.6000000000000001,0.8,1,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFHxA,Short PFCA,BDD parent conversion,0.6499999999999999,0.85,1,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFHpA,Short PFCA,Dry BM retention,0.7,0.75,0.8,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFHpA,Short PFCA,Dust share of non-BM,0.04999999999999999,0.15,0.25,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFHpA,Short PFCA,Wet water fraction,0.45,0.65,0.8500000000000001,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFHpA,Short PFCA,Thermal parent retention,0.15000000000000002,0.5,0.85,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+PFHpA,Short PFCA,Gas share of nonretained,0.2,0.4,0.6000000000000001,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+PFHpA,Short PFCA,Mineral leach,0.35000000000000003,0.55,0.75,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFHpA,Short PFCA,Oxalic leach,0.35000000000000003,0.55,0.75,A: W provides process configuration only; PFAS partition not measured.
+PFHpA,Short PFCA,Citric leach (residue),0.39999999999999997,0.6,0.8,A: W provides process configuration only; PFAS partition not measured.
+PFHpA,Short PFCA,Post-precip liquid retention,0.7,0.9,1,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFHpA,Short PFCA,FCDI Li channel,0.09999999999999998,0.3,0.5,A: W provides process configuration only; PFAS partition not measured.
+PFHpA,Short PFCA,Li product diversion,0,0.04,0.24000000000000002,A: W provides process configuration only; PFAS partition not measured.
+PFHpA,Short PFCA,Capture,0.45,0.65,0.8500000000000001,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFHpA,Short PFCA,Regeneration,0.6000000000000001,0.8,1,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFHpA,Short PFCA,BDD parent conversion,0.6499999999999999,0.85,1,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFOA,Long PFCA,Dry BM retention,0.87,0.92,0.97,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFOA,Long PFCA,Dust share of non-BM,0.15,0.25,0.35,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFOA,Long PFCA,Wet water fraction,0,0.2,0.4,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFOA,Long PFCA,Thermal parent retention,0.20000000000000007,0.55,0.9,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+PFOA,Long PFCA,Gas share of nonretained,0.09999999999999998,0.3,0.5,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+PFOA,Long PFCA,Mineral leach,0,0.2,0.4,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFOA,Long PFCA,Oxalic leach,0,0.2,0.4,A: W provides process configuration only; PFAS partition not measured.
+PFOA,Long PFCA,Citric leach (residue),0.09999999999999998,0.3,0.5,A: W provides process configuration only; PFAS partition not measured.
+PFOA,Long PFCA,Post-precip liquid retention,0.45,0.65,0.8500000000000001,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFOA,Long PFCA,FCDI Li channel,0,0.1,0.30000000000000004,A: W provides process configuration only; PFAS partition not measured.
+PFOA,Long PFCA,Li product diversion,0,0.12,0.32,A: W provides process configuration only; PFAS partition not measured.
+PFOA,Long PFCA,Capture,0.7,0.9,1,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFOA,Long PFCA,Regeneration,0.45,0.65,0.8500000000000001,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFOA,Long PFCA,BDD parent conversion,0.7,0.9,1,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFNA,Long PFCA,Dry BM retention,0.87,0.92,0.97,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFNA,Long PFCA,Dust share of non-BM,0.15,0.25,0.35,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFNA,Long PFCA,Wet water fraction,0,0.2,0.4,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFNA,Long PFCA,Thermal parent retention,0.20000000000000007,0.55,0.9,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+PFNA,Long PFCA,Gas share of nonretained,0.09999999999999998,0.3,0.5,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+PFNA,Long PFCA,Mineral leach,0,0.2,0.4,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFNA,Long PFCA,Oxalic leach,0,0.2,0.4,A: W provides process configuration only; PFAS partition not measured.
+PFNA,Long PFCA,Citric leach (residue),0.09999999999999998,0.3,0.5,A: W provides process configuration only; PFAS partition not measured.
+PFNA,Long PFCA,Post-precip liquid retention,0.45,0.65,0.8500000000000001,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFNA,Long PFCA,FCDI Li channel,0,0.1,0.30000000000000004,A: W provides process configuration only; PFAS partition not measured.
+PFNA,Long PFCA,Li product diversion,0,0.12,0.32,A: W provides process configuration only; PFAS partition not measured.
+PFNA,Long PFCA,Capture,0.7,0.9,1,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFNA,Long PFCA,Regeneration,0.45,0.65,0.8500000000000001,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFNA,Long PFCA,BDD parent conversion,0.7,0.9,1,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFDA,Long PFCA,Dry BM retention,0.87,0.92,0.97,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFDA,Long PFCA,Dust share of non-BM,0.15,0.25,0.35,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFDA,Long PFCA,Wet water fraction,0,0.2,0.4,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFDA,Long PFCA,Thermal parent retention,0.20000000000000007,0.55,0.9,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+PFDA,Long PFCA,Gas share of nonretained,0.09999999999999998,0.3,0.5,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+PFDA,Long PFCA,Mineral leach,0,0.2,0.4,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFDA,Long PFCA,Oxalic leach,0,0.2,0.4,A: W provides process configuration only; PFAS partition not measured.
+PFDA,Long PFCA,Citric leach (residue),0.09999999999999998,0.3,0.5,A: W provides process configuration only; PFAS partition not measured.
+PFDA,Long PFCA,Post-precip liquid retention,0.45,0.65,0.8500000000000001,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFDA,Long PFCA,FCDI Li channel,0,0.1,0.30000000000000004,A: W provides process configuration only; PFAS partition not measured.
+PFDA,Long PFCA,Li product diversion,0,0.12,0.32,A: W provides process configuration only; PFAS partition not measured.
+PFDA,Long PFCA,Capture,0.7,0.9,1,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFDA,Long PFCA,Regeneration,0.45,0.65,0.8500000000000001,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFDA,Long PFCA,BDD parent conversion,0.7,0.9,1,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFUdA,Long PFCA,Dry BM retention,0.87,0.92,0.97,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFUdA,Long PFCA,Dust share of non-BM,0.15,0.25,0.35,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFUdA,Long PFCA,Wet water fraction,0,0.2,0.4,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFUdA,Long PFCA,Thermal parent retention,0.20000000000000007,0.55,0.9,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+PFUdA,Long PFCA,Gas share of nonretained,0.09999999999999998,0.3,0.5,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+PFUdA,Long PFCA,Mineral leach,0,0.2,0.4,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFUdA,Long PFCA,Oxalic leach,0,0.2,0.4,A: W provides process configuration only; PFAS partition not measured.
+PFUdA,Long PFCA,Citric leach (residue),0.09999999999999998,0.3,0.5,A: W provides process configuration only; PFAS partition not measured.
+PFUdA,Long PFCA,Post-precip liquid retention,0.45,0.65,0.8500000000000001,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFUdA,Long PFCA,FCDI Li channel,0,0.1,0.30000000000000004,A: W provides process configuration only; PFAS partition not measured.
+PFUdA,Long PFCA,Li product diversion,0,0.12,0.32,A: W provides process configuration only; PFAS partition not measured.
+PFUdA,Long PFCA,Capture,0.7,0.9,1,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFUdA,Long PFCA,Regeneration,0.45,0.65,0.8500000000000001,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFUdA,Long PFCA,BDD parent conversion,0.7,0.9,1,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFDoA,Long PFCA,Dry BM retention,0.87,0.92,0.97,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFDoA,Long PFCA,Dust share of non-BM,0.15,0.25,0.35,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFDoA,Long PFCA,Wet water fraction,0,0.2,0.4,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFDoA,Long PFCA,Thermal parent retention,0.20000000000000007,0.55,0.9,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+PFDoA,Long PFCA,Gas share of nonretained,0.09999999999999998,0.3,0.5,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+PFDoA,Long PFCA,Mineral leach,0,0.2,0.4,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFDoA,Long PFCA,Oxalic leach,0,0.2,0.4,A: W provides process configuration only; PFAS partition not measured.
+PFDoA,Long PFCA,Citric leach (residue),0.09999999999999998,0.3,0.5,A: W provides process configuration only; PFAS partition not measured.
+PFDoA,Long PFCA,Post-precip liquid retention,0.45,0.65,0.8500000000000001,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFDoA,Long PFCA,FCDI Li channel,0,0.1,0.30000000000000004,A: W provides process configuration only; PFAS partition not measured.
+PFDoA,Long PFCA,Li product diversion,0,0.12,0.32,A: W provides process configuration only; PFAS partition not measured.
+PFDoA,Long PFCA,Capture,0.7,0.9,1,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFDoA,Long PFCA,Regeneration,0.45,0.65,0.8500000000000001,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFDoA,Long PFCA,BDD parent conversion,0.7,0.9,1,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFTrDA,Long PFCA,Dry BM retention,0.87,0.92,0.97,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFTrDA,Long PFCA,Dust share of non-BM,0.15,0.25,0.35,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFTrDA,Long PFCA,Wet water fraction,0,0.2,0.4,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFTrDA,Long PFCA,Thermal parent retention,0.20000000000000007,0.55,0.9,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+PFTrDA,Long PFCA,Gas share of nonretained,0.09999999999999998,0.3,0.5,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+PFTrDA,Long PFCA,Mineral leach,0,0.2,0.4,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFTrDA,Long PFCA,Oxalic leach,0,0.2,0.4,A: W provides process configuration only; PFAS partition not measured.
+PFTrDA,Long PFCA,Citric leach (residue),0.09999999999999998,0.3,0.5,A: W provides process configuration only; PFAS partition not measured.
+PFTrDA,Long PFCA,Post-precip liquid retention,0.45,0.65,0.8500000000000001,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFTrDA,Long PFCA,FCDI Li channel,0,0.1,0.30000000000000004,A: W provides process configuration only; PFAS partition not measured.
+PFTrDA,Long PFCA,Li product diversion,0,0.12,0.32,A: W provides process configuration only; PFAS partition not measured.
+PFTrDA,Long PFCA,Capture,0.7,0.9,1,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFTrDA,Long PFCA,Regeneration,0.45,0.65,0.8500000000000001,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFTrDA,Long PFCA,BDD parent conversion,0.7,0.9,1,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+TFMS,Ultrashort PFSA,Dry BM retention,0.65,0.7,0.75,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+TFMS,Ultrashort PFSA,Dust share of non-BM,0,0.1,0.2,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+TFMS,Ultrashort PFSA,Wet water fraction,0.55,0.75,0.95,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+TFMS,Ultrashort PFSA,Thermal parent retention,0.20000000000000007,0.55,0.9,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+TFMS,Ultrashort PFSA,Gas share of nonretained,0.14999999999999997,0.35,0.55,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+TFMS,Ultrashort PFSA,Mineral leach,0.55,0.75,0.95,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+TFMS,Ultrashort PFSA,Oxalic leach,0.45,0.65,0.8500000000000001,A: W provides process configuration only; PFAS partition not measured.
+TFMS,Ultrashort PFSA,Citric leach (residue),0.49999999999999994,0.7,0.8999999999999999,A: W provides process configuration only; PFAS partition not measured.
+TFMS,Ultrashort PFSA,Post-precip liquid retention,0.7,0.9,1,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+TFMS,Ultrashort PFSA,FCDI Li channel,0.14999999999999997,0.35,0.55,A: W provides process configuration only; PFAS partition not measured.
+TFMS,Ultrashort PFSA,Li product diversion,0,0.03,0.23,A: W provides process configuration only; PFAS partition not measured.
+TFMS,Ultrashort PFSA,Capture,0.2,0.4,0.6000000000000001,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+TFMS,Ultrashort PFSA,Regeneration,0.6000000000000001,0.8,1,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+TFMS,Ultrashort PFSA,BDD parent conversion,0.3,0.5,0.7,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFBS,Short PFSA,Dry BM retention,0.77,0.82,0.87,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFBS,Short PFSA,Dust share of non-BM,0.07999999999999999,0.18,0.28,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFBS,Short PFSA,Wet water fraction,0.35000000000000003,0.55,0.75,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFBS,Short PFSA,Thermal parent retention,0.15000000000000002,0.5,0.85,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+PFBS,Short PFSA,Gas share of nonretained,0.14999999999999997,0.35,0.55,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+PFBS,Short PFSA,Mineral leach,0.25,0.45,0.65,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFBS,Short PFSA,Oxalic leach,0.25,0.45,0.65,A: W provides process configuration only; PFAS partition not measured.
+PFBS,Short PFSA,Citric leach (residue),0.35000000000000003,0.55,0.75,A: W provides process configuration only; PFAS partition not measured.
+PFBS,Short PFSA,Post-precip liquid retention,0.6499999999999999,0.85,1,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFBS,Short PFSA,FCDI Li channel,0.04999999999999999,0.25,0.45,A: W provides process configuration only; PFAS partition not measured.
+PFBS,Short PFSA,Li product diversion,0,0.05,0.25,A: W provides process configuration only; PFAS partition not measured.
+PFBS,Short PFSA,Capture,0.55,0.75,0.95,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFBS,Short PFSA,Regeneration,0.55,0.75,0.95,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFBS,Short PFSA,BDD parent conversion,0.55,0.75,0.95,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFHxS,Long PFSA,Dry BM retention,0.9,0.95,0.98,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFHxS,Long PFSA,Dust share of non-BM,0.15,0.25,0.35,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFHxS,Long PFSA,Wet water fraction,0,0.15,0.35,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFHxS,Long PFSA,Thermal parent retention,0.30000000000000004,0.65,0.95,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+PFHxS,Long PFSA,Gas share of nonretained,0.04999999999999999,0.25,0.45,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+PFHxS,Long PFSA,Mineral leach,0,0.15,0.35,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFHxS,Long PFSA,Oxalic leach,0,0.15,0.35,A: W provides process configuration only; PFAS partition not measured.
+PFHxS,Long PFSA,Citric leach (residue),0.04999999999999999,0.25,0.45,A: W provides process configuration only; PFAS partition not measured.
+PFHxS,Long PFSA,Post-precip liquid retention,0.39999999999999997,0.6,0.8,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFHxS,Long PFSA,FCDI Li channel,0,0.08,0.28,A: W provides process configuration only; PFAS partition not measured.
+PFHxS,Long PFSA,Li product diversion,0,0.15,0.35,A: W provides process configuration only; PFAS partition not measured.
+PFHxS,Long PFSA,Capture,0.72,0.92,1,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFHxS,Long PFSA,Regeneration,0.39999999999999997,0.6,0.8,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFHxS,Long PFSA,BDD parent conversion,0.55,0.75,0.95,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFHpS,Long PFSA,Dry BM retention,0.9,0.95,0.98,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFHpS,Long PFSA,Dust share of non-BM,0.15,0.25,0.35,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFHpS,Long PFSA,Wet water fraction,0,0.15,0.35,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFHpS,Long PFSA,Thermal parent retention,0.30000000000000004,0.65,0.95,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+PFHpS,Long PFSA,Gas share of nonretained,0.04999999999999999,0.25,0.45,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+PFHpS,Long PFSA,Mineral leach,0,0.15,0.35,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFHpS,Long PFSA,Oxalic leach,0,0.15,0.35,A: W provides process configuration only; PFAS partition not measured.
+PFHpS,Long PFSA,Citric leach (residue),0.04999999999999999,0.25,0.45,A: W provides process configuration only; PFAS partition not measured.
+PFHpS,Long PFSA,Post-precip liquid retention,0.39999999999999997,0.6,0.8,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFHpS,Long PFSA,FCDI Li channel,0,0.08,0.28,A: W provides process configuration only; PFAS partition not measured.
+PFHpS,Long PFSA,Li product diversion,0,0.15,0.35,A: W provides process configuration only; PFAS partition not measured.
+PFHpS,Long PFSA,Capture,0.72,0.92,1,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFHpS,Long PFSA,Regeneration,0.39999999999999997,0.6,0.8,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFHpS,Long PFSA,BDD parent conversion,0.55,0.75,0.95,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFOS,Long PFSA,Dry BM retention,0.9,0.95,0.98,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFOS,Long PFSA,Dust share of non-BM,0.15,0.25,0.35,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFOS,Long PFSA,Wet water fraction,0,0.15,0.35,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFOS,Long PFSA,Thermal parent retention,0.30000000000000004,0.65,0.95,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+PFOS,Long PFSA,Gas share of nonretained,0.04999999999999999,0.25,0.45,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+PFOS,Long PFSA,Mineral leach,0,0.15,0.35,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFOS,Long PFSA,Oxalic leach,0,0.15,0.35,A: W provides process configuration only; PFAS partition not measured.
+PFOS,Long PFSA,Citric leach (residue),0.04999999999999999,0.25,0.45,A: W provides process configuration only; PFAS partition not measured.
+PFOS,Long PFSA,Post-precip liquid retention,0.39999999999999997,0.6,0.8,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+PFOS,Long PFSA,FCDI Li channel,0,0.08,0.28,A: W provides process configuration only; PFAS partition not measured.
+PFOS,Long PFSA,Li product diversion,0,0.15,0.35,A: W provides process configuration only; PFAS partition not measured.
+PFOS,Long PFSA,Capture,0.72,0.92,1,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFOS,Long PFSA,Regeneration,0.39999999999999997,0.6,0.8,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+PFOS,Long PFSA,BDD parent conversion,0.55,0.75,0.95,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+TfNH2,Sulfonamide,Dry BM retention,0.85,0.9,0.95,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+TfNH2,Sulfonamide,Dust share of non-BM,0.15,0.25,0.35,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+TfNH2,Sulfonamide,Wet water fraction,0,0.2,0.4,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+TfNH2,Sulfonamide,Thermal parent retention,0.15000000000000002,0.5,0.85,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+TfNH2,Sulfonamide,Gas share of nonretained,0.09999999999999998,0.3,0.5,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+TfNH2,Sulfonamide,Mineral leach,0,0.2,0.4,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+TfNH2,Sulfonamide,Oxalic leach,0.04999999999999999,0.25,0.45,A: W provides process configuration only; PFAS partition not measured.
+TfNH2,Sulfonamide,Citric leach (residue),0.09999999999999998,0.3,0.5,A: W provides process configuration only; PFAS partition not measured.
+TfNH2,Sulfonamide,Post-precip liquid retention,0.45,0.65,0.8500000000000001,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+TfNH2,Sulfonamide,FCDI Li channel,0,0.1,0.30000000000000004,A: W provides process configuration only; PFAS partition not measured.
+TfNH2,Sulfonamide,Li product diversion,0,0.1,0.30000000000000004,A: W provides process configuration only; PFAS partition not measured.
+TfNH2,Sulfonamide,Capture,0.6499999999999999,0.85,1,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+TfNH2,Sulfonamide,Regeneration,0.39999999999999997,0.6,0.8,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+TfNH2,Sulfonamide,BDD parent conversion,0.45,0.65,0.8500000000000001,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+FOSA,Sulfonamide,Dry BM retention,0.85,0.9,0.95,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+FOSA,Sulfonamide,Dust share of non-BM,0.15,0.25,0.35,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+FOSA,Sulfonamide,Wet water fraction,0,0.2,0.4,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+FOSA,Sulfonamide,Thermal parent retention,0.15000000000000002,0.5,0.85,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+FOSA,Sulfonamide,Gas share of nonretained,0.09999999999999998,0.3,0.5,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+FOSA,Sulfonamide,Mineral leach,0,0.2,0.4,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+FOSA,Sulfonamide,Oxalic leach,0.04999999999999999,0.25,0.45,A: W provides process configuration only; PFAS partition not measured.
+FOSA,Sulfonamide,Citric leach (residue),0.09999999999999998,0.3,0.5,A: W provides process configuration only; PFAS partition not measured.
+FOSA,Sulfonamide,Post-precip liquid retention,0.45,0.65,0.8500000000000001,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+FOSA,Sulfonamide,FCDI Li channel,0,0.1,0.30000000000000004,A: W provides process configuration only; PFAS partition not measured.
+FOSA,Sulfonamide,Li product diversion,0,0.1,0.30000000000000004,A: W provides process configuration only; PFAS partition not measured.
+FOSA,Sulfonamide,Capture,0.6499999999999999,0.85,1,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+FOSA,Sulfonamide,Regeneration,0.39999999999999997,0.6,0.8,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+FOSA,Sulfonamide,BDD parent conversion,0.45,0.65,0.8500000000000001,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+bis-FMeSI,Bis-FASI,Dry BM retention,0.85,0.9,0.95,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+bis-FMeSI,Bis-FASI,Dust share of non-BM,0.04999999999999999,0.15,0.25,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+bis-FMeSI,Bis-FASI,Wet water fraction,0.25,0.45,0.65,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+bis-FMeSI,Bis-FASI,Thermal parent retention,0.15000000000000002,0.5,0.85,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+bis-FMeSI,Bis-FASI,Gas share of nonretained,0.2,0.4,0.6000000000000001,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+bis-FMeSI,Bis-FASI,Mineral leach,0.53,0.58,0.63,"V Fig.3; acid alternatives .404–.58, base sulfuric .58. Extrapolation to other feed/thermal treatment."
+bis-FMeSI,Bis-FASI,Oxalic leach,0.25,0.45,0.65,A: W provides process configuration only; PFAS partition not measured.
+bis-FMeSI,Bis-FASI,Citric leach (residue),0.35000000000000003,0.55,0.75,A: W provides process configuration only; PFAS partition not measured.
+bis-FMeSI,Bis-FASI,Post-precip liquid retention,0.8085,0.8085,0.8085,Linked to Precipitation final ratio × volume for mineral routes; placeholder used only for other routes if needed.
+bis-FMeSI,Bis-FASI,FCDI Li channel,0,0.2,0.4,A: W provides process configuration only; PFAS partition not measured.
+bis-FMeSI,Bis-FASI,Li product diversion,0,0.05,0.25,A: W provides process configuration only; PFAS partition not measured.
+bis-FMeSI,Bis-FASI,Capture,0.55,0.75,0.95,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+bis-FMeSI,Bis-FASI,Regeneration,0.6000000000000001,0.8,1,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+bis-FMeSI,Bis-FASI,BDD parent conversion,0.45,0.65,0.8500000000000001,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+bis-FEtSI,Bis-FASI,Dry BM retention,0.85,0.9,0.95,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+bis-FEtSI,Bis-FASI,Dust share of non-BM,0.04999999999999999,0.15,0.25,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+bis-FEtSI,Bis-FASI,Wet water fraction,0.25,0.45,0.65,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+bis-FEtSI,Bis-FASI,Thermal parent retention,0.15000000000000002,0.5,0.85,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+bis-FEtSI,Bis-FASI,Gas share of nonretained,0.2,0.4,0.6000000000000001,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+bis-FEtSI,Bis-FASI,Mineral leach,0.63,0.665,0.7,V §3.2 63–70% across acids; midpoint base.
+bis-FEtSI,Bis-FASI,Oxalic leach,0.25,0.45,0.65,A: W provides process configuration only; PFAS partition not measured.
+bis-FEtSI,Bis-FASI,Citric leach (residue),0.35000000000000003,0.55,0.75,A: W provides process configuration only; PFAS partition not measured.
+bis-FEtSI,Bis-FASI,Post-precip liquid retention,0.9735000000000001,0.9735000000000001,0.9735000000000001,Linked to Precipitation final ratio × volume for mineral routes; placeholder used only for other routes if needed.
+bis-FEtSI,Bis-FASI,FCDI Li channel,0,0.2,0.4,A: W provides process configuration only; PFAS partition not measured.
+bis-FEtSI,Bis-FASI,Li product diversion,0,0.05,0.25,A: W provides process configuration only; PFAS partition not measured.
+bis-FEtSI,Bis-FASI,Capture,0.55,0.75,0.95,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+bis-FEtSI,Bis-FASI,Regeneration,0.6000000000000001,0.8,1,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+bis-FEtSI,Bis-FASI,BDD parent conversion,0.45,0.65,0.8500000000000001,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+TFA,Ultrashort PFCA,Dry BM retention,0.6,0.65,0.7,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+TFA,Ultrashort PFCA,Dust share of non-BM,0,0.1,0.2,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+TFA,Ultrashort PFCA,Wet water fraction,0.6000000000000001,0.8,1,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+TFA,Ultrashort PFCA,Thermal parent retention,0.05,0.35,0.7,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+TFA,Ultrashort PFCA,Gas share of nonretained,0.25,0.45,0.65,"A: thermal fate unknown; M demonstrates potential TFA release, not parent-specific transfer. Nonretained remainder unresolved."
+TFA,Ultrashort PFCA,Mineral leach,0.6499999999999999,0.85,1,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+TFA,Ultrashort PFCA,Oxalic leach,0.55,0.75,0.95,A: W provides process configuration only; PFAS partition not measured.
+TFA,Ultrashort PFCA,Citric leach (residue),0.55,0.75,0.95,A: W provides process configuration only; PFAS partition not measured.
+TFA,Ultrashort PFCA,Post-precip liquid retention,0.75,0.95,1,"A; qualitative structure-dependent sorption/mobility (AC, V); not measured for battery matrix."
+TFA,Ultrashort PFCA,FCDI Li channel,0.2,0.4,0.6000000000000001,A: W provides process configuration only; PFAS partition not measured.
+TFA,Ultrashort PFCA,Li product diversion,0,0.02,0.22,A: W provides process configuration only; PFAS partition not measured.
+TFA,Ultrashort PFCA,Capture,0.04999999999999999,0.25,0.45,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+TFA,Ultrashort PFCA,Regeneration,0.6499999999999999,0.85,1,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."
+TFA,Ultrashort PFCA,BDD parent conversion,0.2,0.4,0.6000000000000001,"A: class-informed screening values; G/AC adsorption in other matrices, A1 PFBA proof of concept; not validated in recycling water."

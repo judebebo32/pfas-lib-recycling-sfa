@@ -1,0 +1,6 @@
+Independent thermal TFA + precursor potential,,,,,,,,
+Meiers reported potential TFA+precursor equivalent from LFP BM. Extrapolation to synthetic feed is illustrative; do NOT sum with parent inventory or call this stack emission.,,,,,,,,
+,,,,,,,,
+Scenario,BM kg/t LIB,Low g/t BM,Base g/t BM,High g/t BM,Low g/t LIB,Base g/t LIB,High g/t LIB,Source
+S2,490,7.5,33.75,60,3.675,16.5375,29.4,M thermal discussion; base midpoint assumed
+S3,490,7.5,33.75,60,3.675,16.5375,29.4,M thermal discussion; base midpoint assumed

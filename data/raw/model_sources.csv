@@ -1,0 +1,12 @@
+Model-specific source anchors,,,,
+Use in conjunction with retained References and original papers.,,,,
+,,,,
+ID,Citation,Locator,Data / limitation,URL
+V,Vo et al. 2026,"Leach §2.2, Fig. 3; precipitation Fig. 4",10 g/L solid loading; 58% bis-FMeSI H2SO4; bis-FEtSI 63–70%. Fig. 4 approximate H2SO4 ratios; not visually rechecked (PDF screenshot unavailable).,https://doi.org/10.1016/j.jhazmat.2026.141978
+Q,Qi et al. 2024,Table 1 and SI,"16 target PFAS, 10 matrices/sample locations. Profile not whole PFAS inventory.",https://doi.org/10.1021/acs.est.4c03552
+M,Meiers et al. 2025,Table 3; thermal discussion,PFBS 6–7 ng/g; TFA 4.3 ng/g; 7.5–60 g/t BM TFA+precursor equivalent.,https://doi.org/10.1007/s00216-025-06165-8
+W,Wienkamp et al. 2026,"§2.3, §3.1–3.5, Fig. 9","49% BM yield wet route; oxalic then citric acid, mixed oxalates; FCDI and carbonate precipitation. Li recovery is not PFAS transfer.",https://doi.org/10.3390/met16121307
+G,Guelfo et al. 2024,Battery measurements and breakthrough tests,Wide bis-FASI feed variability; bis-FMeSI adsorption demonstrated in water.,https://doi.org/10.1038/s41467-024-49753-5
+A1,Saeidi et al. 2026,PFBA electrosorption and BDD,PFBA only in tested water; treatment fractions in this workbook are assumed for recycling matrix.,https://doi.org/10.1016/j.cej.2026.172856
+AC,Sorption on activated carbon 2024,Structure-dependent sorption,Long-chain PFAAs generally more strongly sorbed than short-chain homologues; qualitative basis only.,https://pmc.ncbi.nlm.nih.gov/articles/PMC10839585/
+A,Analyst assumption,All input rows marked A,"Low/base/high scenario values chosen for sensitivity, not fit to data or probability distributions.",

@@ -1,0 +1,34 @@
+Process inventory | literature register,,,,,,,,,
+Retained from prior four-scenario workbook; original reported units and qualifiers. No numerical assumptions treated as measurements.,,,,,,,,,
+,,,,,,,,,
+Source,Stage,Parameter,Low / value,High / value,Unit,Feed or basis,Locator,Notes,DOI
+W,Wet mechanical,Black mass recovered,0.49,0.49,kg/kg LIB,NMC811 EV module,§3.1; Fig. 4–5,Do not equate wet mechanical and thermally treated black mass,https://doi.org/10.3390/met16121307
+W,Wet mechanical,Water suspending black mass,3.14,3.14,kg/kg LIB,NMC811 EV module,§3.1,Water mass not exactly liquid volume,https://doi.org/10.3390/met16121307
+W,Wet mechanical,Metal foils (dry),0.36,0.36,kg/kg LIB,NMC811 EV module,§3.1,,https://doi.org/10.3390/met16121307
+W,Wet mechanical,Plastics (dry),0.05,0.05,kg/kg LIB,NMC811 EV module,§3.1,,https://doi.org/10.3390/met16121307
+W,Wet mechanical,Total mass in/out,4.42,4.42,kg/kg LIB,NMC811 EV module,Fig. 5,,https://doi.org/10.3390/met16121307
+W,FCDI feed,Lithium,0.23,1.98,g/L,Various wet-shredding runs,§3.5,,https://doi.org/10.3390/met16121307
+W,FCDI feed,Lithium,0.94,0.94,g/L,Selected NMC811 water,§3.5,,https://doi.org/10.3390/met16121307
+W,FCDI feed,Battery mass,24,24,kg,Selected NMC811 run,§3.5,,https://doi.org/10.3390/met16121307
+W,FCDI feed,Tap water charged,22,22,L,Selected NMC811 run,§3.5,"Input volume, not final process-water volume",https://doi.org/10.3390/met16121307
+W,FCDI feed,pH,8.7,8.7,pH,Selected NMC811 run,§3.5,,https://doi.org/10.3390/met16121307
+W,FCDI,LiOH concentration factor,24.57,24.57,ratio,Actual process water,§3.5,Lithium factor; NOT PFAS enrichment,https://doi.org/10.3390/met16121307
+W,FCDI,LiF channel normalized factor,0.59,0.59,ratio,Actual process water,§3.5,Not a PFAS transfer coefficient,https://doi.org/10.3390/met16121307
+W,Thermal + sieving,Black mass loss,10.1,10.1,wt.%,Mixed black mass NMC811 / tools / electronics,§3.2,,https://doi.org/10.3390/met16121307
+W,Oxalic acid leach,Li leached,99,99,%,Mixed conditioned black mass,§3.3,Metal recovery not PFAS transfer,https://doi.org/10.3390/met16121307
+W,Oxalic acid leach,Li in solution,551,551,mg/L,Mixed conditioned black mass,§3.3,,https://doi.org/10.3390/met16121307
+W,Citric acid leach,Co in solution,13.5,13.5,g/L,Mixed conditioned black mass,§3.3,,https://doi.org/10.3390/met16121307
+W,Citric acid leach,Ni in solution,14.2,14.2,g/L,Mixed conditioned black mass,§3.3,,https://doi.org/10.3390/met16121307
+W,Citric acid leach,Mn in solution,2890,2890,mg/L,Mixed conditioned black mass,§3.3,,https://doi.org/10.3390/met16121307
+W,Leaching + mixed oxalate precipitation,Co recovery,94,94,%,Wet black mass to precipitated products,§3.4,,https://doi.org/10.3390/met16121307
+W,Leaching + mixed oxalate precipitation,Ni recovery,93,93,%,Wet black mass to precipitated products,§3.4,,https://doi.org/10.3390/met16121307
+W,Leaching + mixed oxalate precipitation,Mn recovery,86,86,%,Wet black mass to precipitated products,§3.4,,https://doi.org/10.3390/met16121307
+W,Post mixed oxalate precipitation,Fe,77,77,mg/L,Citric acid leach liquor,Table 3,F not PFAS,https://doi.org/10.3390/met16121307
+W,Post mixed oxalate precipitation,Al,41,41,mg/L,Citric acid leach liquor,Table 3,F not PFAS,https://doi.org/10.3390/met16121307
+W,Post mixed oxalate precipitation,F,42,42,mg/L,Citric acid leach liquor,Table 3,F not PFAS,https://doi.org/10.3390/met16121307
+P,Water-based physical recycling,Process water,21.6,30.3,L/kg LIB,Electrohydraulic fragmentation,Abstract,Different route from Wienkamp,https://doi.org/10.1016/j.watres.2024.122476
+P,Water-based physical recycling,Total F,120,470,mg/L,Process water,Abstract,Not PFAS,https://doi.org/10.1016/j.watres.2024.122476
+P,Water-based physical recycling,Total P,60,85,mg/L,Process water,Abstract,,https://doi.org/10.1016/j.watres.2024.122476
+R,Hydrometallurgy,Common leach solid loading,20,100,g/L,Literature range,Waste water section,Not a volume measured at Vo plant,https://doi.org/10.1557/s43581-022-00053-9
+R,Wet discharge,Co in brine,0.01,445,mg/L,Review citing Li et al.,Waste water section,No PFAS measurement,https://doi.org/10.1557/s43581-022-00053-9
+R,Wet discharge,Li in brine,0.08,45.46,mg/L,Review citing Li et al.,Waste water section,No PFAS measurement,https://doi.org/10.1557/s43581-022-00053-9

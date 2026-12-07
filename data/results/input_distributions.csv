@@ -1,0 +1,288 @@
+lo,mode,hi,scale,group,label,compound,cell
+0.7,0.75,0.8,lin,Dry BM retention,PFBA: Dry BM retention,PFBA,Parameters!E5
+0.04999999999999999,0.15,0.25,lin,Dust share of non-BM,PFBA: Dust share of non-BM,PFBA,Parameters!E6
+0.45,0.65,0.8500000000000001,lin,Wet water fraction,PFBA: Wet water fraction,PFBA,Parameters!E7
+0.15,0.5,0.85,lin,Thermal parent retention,PFBA: Thermal parent retention,PFBA,Parameters!E8
+0.2,0.4,0.6000000000000001,lin,Gas share of nonretained,PFBA: Gas share of nonretained,PFBA,Parameters!E9
+0.35,0.55,0.75,lin,Mineral leach,PFBA: Mineral leach,PFBA,Parameters!E10
+0.35,0.55,0.75,lin,Oxalic leach,PFBA: Oxalic leach,PFBA,Parameters!E11
+0.4,0.6,0.8,lin,Citric leach (residue),PFBA: Citric leach (residue),PFBA,Parameters!E12
+0.7,0.9,1,lin,Post-precip liquid retention,PFBA: Post-precip liquid retention,PFBA,Parameters!E13
+0.09999999999999998,0.3,0.5,lin,FCDI Li channel,PFBA: FCDI Li channel,PFBA,Parameters!E14
+0,0.04,0.24,lin,Li product diversion,PFBA: Li product diversion,PFBA,Parameters!E15
+0.45,0.65,0.8500000000000001,lin,Capture,PFBA: Capture,PFBA,Parameters!E16
+0.6000000000000001,0.8,1,lin,Regeneration,PFBA: Regeneration,PFBA,Parameters!E17
+0.7,0.9,1,lin,BDD parent conversion,PFBA: BDD parent conversion,PFBA,Parameters!E18
+0.7,0.75,0.8,lin,Dry BM retention,PFHxA: Dry BM retention,PFHxA,Parameters!E19
+0.04999999999999999,0.15,0.25,lin,Dust share of non-BM,PFHxA: Dust share of non-BM,PFHxA,Parameters!E20
+0.45,0.65,0.8500000000000001,lin,Wet water fraction,PFHxA: Wet water fraction,PFHxA,Parameters!E21
+0.15,0.5,0.85,lin,Thermal parent retention,PFHxA: Thermal parent retention,PFHxA,Parameters!E22
+0.2,0.4,0.6000000000000001,lin,Gas share of nonretained,PFHxA: Gas share of nonretained,PFHxA,Parameters!E23
+0.35,0.55,0.75,lin,Mineral leach,PFHxA: Mineral leach,PFHxA,Parameters!E24
+0.35,0.55,0.75,lin,Oxalic leach,PFHxA: Oxalic leach,PFHxA,Parameters!E25
+0.4,0.6,0.8,lin,Citric leach (residue),PFHxA: Citric leach (residue),PFHxA,Parameters!E26
+0.7,0.9,1,lin,Post-precip liquid retention,PFHxA: Post-precip liquid retention,PFHxA,Parameters!E27
+0.09999999999999998,0.3,0.5,lin,FCDI Li channel,PFHxA: FCDI Li channel,PFHxA,Parameters!E28
+0,0.04,0.24,lin,Li product diversion,PFHxA: Li product diversion,PFHxA,Parameters!E29
+0.45,0.65,0.8500000000000001,lin,Capture,PFHxA: Capture,PFHxA,Parameters!E30
+0.6000000000000001,0.8,1,lin,Regeneration,PFHxA: Regeneration,PFHxA,Parameters!E31
+0.6499999999999999,0.85,1,lin,BDD parent conversion,PFHxA: BDD parent conversion,PFHxA,Parameters!E32
+0.7,0.75,0.8,lin,Dry BM retention,PFHpA: Dry BM retention,PFHpA,Parameters!E33
+0.04999999999999999,0.15,0.25,lin,Dust share of non-BM,PFHpA: Dust share of non-BM,PFHpA,Parameters!E34
+0.45,0.65,0.8500000000000001,lin,Wet water fraction,PFHpA: Wet water fraction,PFHpA,Parameters!E35
+0.15,0.5,0.85,lin,Thermal parent retention,PFHpA: Thermal parent retention,PFHpA,Parameters!E36
+0.2,0.4,0.6000000000000001,lin,Gas share of nonretained,PFHpA: Gas share of nonretained,PFHpA,Parameters!E37
+0.35,0.55,0.75,lin,Mineral leach,PFHpA: Mineral leach,PFHpA,Parameters!E38
+0.35,0.55,0.75,lin,Oxalic leach,PFHpA: Oxalic leach,PFHpA,Parameters!E39
+0.4,0.6,0.8,lin,Citric leach (residue),PFHpA: Citric leach (residue),PFHpA,Parameters!E40
+0.7,0.9,1,lin,Post-precip liquid retention,PFHpA: Post-precip liquid retention,PFHpA,Parameters!E41
+0.09999999999999998,0.3,0.5,lin,FCDI Li channel,PFHpA: FCDI Li channel,PFHpA,Parameters!E42
+0,0.04,0.24,lin,Li product diversion,PFHpA: Li product diversion,PFHpA,Parameters!E43
+0.45,0.65,0.8500000000000001,lin,Capture,PFHpA: Capture,PFHpA,Parameters!E44
+0.6000000000000001,0.8,1,lin,Regeneration,PFHpA: Regeneration,PFHpA,Parameters!E45
+0.6499999999999999,0.85,1,lin,BDD parent conversion,PFHpA: BDD parent conversion,PFHpA,Parameters!E46
+0.87,0.92,0.97,lin,Dry BM retention,PFOA: Dry BM retention,PFOA,Parameters!E47
+0.15,0.25,0.35,lin,Dust share of non-BM,PFOA: Dust share of non-BM,PFOA,Parameters!E48
+0,0.2,0.4,lin,Wet water fraction,PFOA: Wet water fraction,PFOA,Parameters!E49
+0.2000000000000001,0.55,0.9,lin,Thermal parent retention,PFOA: Thermal parent retention,PFOA,Parameters!E50
+0.09999999999999998,0.3,0.5,lin,Gas share of nonretained,PFOA: Gas share of nonretained,PFOA,Parameters!E51
+0,0.2,0.4,lin,Mineral leach,PFOA: Mineral leach,PFOA,Parameters!E52
+0,0.2,0.4,lin,Oxalic leach,PFOA: Oxalic leach,PFOA,Parameters!E53
+0.09999999999999998,0.3,0.5,lin,Citric leach (residue),PFOA: Citric leach (residue),PFOA,Parameters!E54
+0.45,0.65,0.8500000000000001,lin,Post-precip liquid retention,PFOA: Post-precip liquid retention,PFOA,Parameters!E55
+0,0.1,0.3,lin,FCDI Li channel,PFOA: FCDI Li channel,PFOA,Parameters!E56
+0,0.12,0.32,lin,Li product diversion,PFOA: Li product diversion,PFOA,Parameters!E57
+0.7,0.9,1,lin,Capture,PFOA: Capture,PFOA,Parameters!E58
+0.45,0.65,0.8500000000000001,lin,Regeneration,PFOA: Regeneration,PFOA,Parameters!E59
+0.7,0.9,1,lin,BDD parent conversion,PFOA: BDD parent conversion,PFOA,Parameters!E60
+0.87,0.92,0.97,lin,Dry BM retention,PFNA: Dry BM retention,PFNA,Parameters!E61
+0.15,0.25,0.35,lin,Dust share of non-BM,PFNA: Dust share of non-BM,PFNA,Parameters!E62
+0,0.2,0.4,lin,Wet water fraction,PFNA: Wet water fraction,PFNA,Parameters!E63
+0.2000000000000001,0.55,0.9,lin,Thermal parent retention,PFNA: Thermal parent retention,PFNA,Parameters!E64
+0.09999999999999998,0.3,0.5,lin,Gas share of nonretained,PFNA: Gas share of nonretained,PFNA,Parameters!E65
+0,0.2,0.4,lin,Mineral leach,PFNA: Mineral leach,PFNA,Parameters!E66
+0,0.2,0.4,lin,Oxalic leach,PFNA: Oxalic leach,PFNA,Parameters!E67
+0.09999999999999998,0.3,0.5,lin,Citric leach (residue),PFNA: Citric leach (residue),PFNA,Parameters!E68
+0.45,0.65,0.8500000000000001,lin,Post-precip liquid retention,PFNA: Post-precip liquid retention,PFNA,Parameters!E69
+0,0.1,0.3,lin,FCDI Li channel,PFNA: FCDI Li channel,PFNA,Parameters!E70
+0,0.12,0.32,lin,Li product diversion,PFNA: Li product diversion,PFNA,Parameters!E71
+0.7,0.9,1,lin,Capture,PFNA: Capture,PFNA,Parameters!E72
+0.45,0.65,0.8500000000000001,lin,Regeneration,PFNA: Regeneration,PFNA,Parameters!E73
+0.7,0.9,1,lin,BDD parent conversion,PFNA: BDD parent conversion,PFNA,Parameters!E74
+0.87,0.92,0.97,lin,Dry BM retention,PFDA: Dry BM retention,PFDA,Parameters!E75
+0.15,0.25,0.35,lin,Dust share of non-BM,PFDA: Dust share of non-BM,PFDA,Parameters!E76
+0,0.2,0.4,lin,Wet water fraction,PFDA: Wet water fraction,PFDA,Parameters!E77
+0.2000000000000001,0.55,0.9,lin,Thermal parent retention,PFDA: Thermal parent retention,PFDA,Parameters!E78
+0.09999999999999998,0.3,0.5,lin,Gas share of nonretained,PFDA: Gas share of nonretained,PFDA,Parameters!E79
+0,0.2,0.4,lin,Mineral leach,PFDA: Mineral leach,PFDA,Parameters!E80
+0,0.2,0.4,lin,Oxalic leach,PFDA: Oxalic leach,PFDA,Parameters!E81
+0.09999999999999998,0.3,0.5,lin,Citric leach (residue),PFDA: Citric leach (residue),PFDA,Parameters!E82
+0.45,0.65,0.8500000000000001,lin,Post-precip liquid retention,PFDA: Post-precip liquid retention,PFDA,Parameters!E83
+0,0.1,0.3,lin,FCDI Li channel,PFDA: FCDI Li channel,PFDA,Parameters!E84
+0,0.12,0.32,lin,Li product diversion,PFDA: Li product diversion,PFDA,Parameters!E85
+0.7,0.9,1,lin,Capture,PFDA: Capture,PFDA,Parameters!E86
+0.45,0.65,0.8500000000000001,lin,Regeneration,PFDA: Regeneration,PFDA,Parameters!E87
+0.7,0.9,1,lin,BDD parent conversion,PFDA: BDD parent conversion,PFDA,Parameters!E88
+0.87,0.92,0.97,lin,Dry BM retention,PFUdA: Dry BM retention,PFUdA,Parameters!E89
+0.15,0.25,0.35,lin,Dust share of non-BM,PFUdA: Dust share of non-BM,PFUdA,Parameters!E90
+0,0.2,0.4,lin,Wet water fraction,PFUdA: Wet water fraction,PFUdA,Parameters!E91
+0.2000000000000001,0.55,0.9,lin,Thermal parent retention,PFUdA: Thermal parent retention,PFUdA,Parameters!E92
+0.09999999999999998,0.3,0.5,lin,Gas share of nonretained,PFUdA: Gas share of nonretained,PFUdA,Parameters!E93
+0,0.2,0.4,lin,Mineral leach,PFUdA: Mineral leach,PFUdA,Parameters!E94
+0,0.2,0.4,lin,Oxalic leach,PFUdA: Oxalic leach,PFUdA,Parameters!E95
+0.09999999999999998,0.3,0.5,lin,Citric leach (residue),PFUdA: Citric leach (residue),PFUdA,Parameters!E96
+0.45,0.65,0.8500000000000001,lin,Post-precip liquid retention,PFUdA: Post-precip liquid retention,PFUdA,Parameters!E97
+0,0.1,0.3,lin,FCDI Li channel,PFUdA: FCDI Li channel,PFUdA,Parameters!E98
+0,0.12,0.32,lin,Li product diversion,PFUdA: Li product diversion,PFUdA,Parameters!E99
+0.7,0.9,1,lin,Capture,PFUdA: Capture,PFUdA,Parameters!E100
+0.45,0.65,0.8500000000000001,lin,Regeneration,PFUdA: Regeneration,PFUdA,Parameters!E101
+0.7,0.9,1,lin,BDD parent conversion,PFUdA: BDD parent conversion,PFUdA,Parameters!E102
+0.87,0.92,0.97,lin,Dry BM retention,PFDoA: Dry BM retention,PFDoA,Parameters!E103
+0.15,0.25,0.35,lin,Dust share of non-BM,PFDoA: Dust share of non-BM,PFDoA,Parameters!E104
+0,0.2,0.4,lin,Wet water fraction,PFDoA: Wet water fraction,PFDoA,Parameters!E105
+0.2000000000000001,0.55,0.9,lin,Thermal parent retention,PFDoA: Thermal parent retention,PFDoA,Parameters!E106
+0.09999999999999998,0.3,0.5,lin,Gas share of nonretained,PFDoA: Gas share of nonretained,PFDoA,Parameters!E107
+0,0.2,0.4,lin,Mineral leach,PFDoA: Mineral leach,PFDoA,Parameters!E108
+0,0.2,0.4,lin,Oxalic leach,PFDoA: Oxalic leach,PFDoA,Parameters!E109
+0.09999999999999998,0.3,0.5,lin,Citric leach (residue),PFDoA: Citric leach (residue),PFDoA,Parameters!E110
+0.45,0.65,0.8500000000000001,lin,Post-precip liquid retention,PFDoA: Post-precip liquid retention,PFDoA,Parameters!E111
+0,0.1,0.3,lin,FCDI Li channel,PFDoA: FCDI Li channel,PFDoA,Parameters!E112
+0,0.12,0.32,lin,Li product diversion,PFDoA: Li product diversion,PFDoA,Parameters!E113
+0.7,0.9,1,lin,Capture,PFDoA: Capture,PFDoA,Parameters!E114
+0.45,0.65,0.8500000000000001,lin,Regeneration,PFDoA: Regeneration,PFDoA,Parameters!E115
+0.7,0.9,1,lin,BDD parent conversion,PFDoA: BDD parent conversion,PFDoA,Parameters!E116
+0.87,0.92,0.97,lin,Dry BM retention,PFTrDA: Dry BM retention,PFTrDA,Parameters!E117
+0.15,0.25,0.35,lin,Dust share of non-BM,PFTrDA: Dust share of non-BM,PFTrDA,Parameters!E118
+0,0.2,0.4,lin,Wet water fraction,PFTrDA: Wet water fraction,PFTrDA,Parameters!E119
+0.2000000000000001,0.55,0.9,lin,Thermal parent retention,PFTrDA: Thermal parent retention,PFTrDA,Parameters!E120
+0.09999999999999998,0.3,0.5,lin,Gas share of nonretained,PFTrDA: Gas share of nonretained,PFTrDA,Parameters!E121
+0,0.2,0.4,lin,Mineral leach,PFTrDA: Mineral leach,PFTrDA,Parameters!E122
+0,0.2,0.4,lin,Oxalic leach,PFTrDA: Oxalic leach,PFTrDA,Parameters!E123
+0.09999999999999998,0.3,0.5,lin,Citric leach (residue),PFTrDA: Citric leach (residue),PFTrDA,Parameters!E124
+0.45,0.65,0.8500000000000001,lin,Post-precip liquid retention,PFTrDA: Post-precip liquid retention,PFTrDA,Parameters!E125
+0,0.1,0.3,lin,FCDI Li channel,PFTrDA: FCDI Li channel,PFTrDA,Parameters!E126
+0,0.12,0.32,lin,Li product diversion,PFTrDA: Li product diversion,PFTrDA,Parameters!E127
+0.7,0.9,1,lin,Capture,PFTrDA: Capture,PFTrDA,Parameters!E128
+0.45,0.65,0.8500000000000001,lin,Regeneration,PFTrDA: Regeneration,PFTrDA,Parameters!E129
+0.7,0.9,1,lin,BDD parent conversion,PFTrDA: BDD parent conversion,PFTrDA,Parameters!E130
+0.65,0.7,0.75,lin,Dry BM retention,TFMS: Dry BM retention,TFMS,Parameters!E131
+0,0.1,0.2,lin,Dust share of non-BM,TFMS: Dust share of non-BM,TFMS,Parameters!E132
+0.55,0.75,0.95,lin,Wet water fraction,TFMS: Wet water fraction,TFMS,Parameters!E133
+0.2000000000000001,0.55,0.9,lin,Thermal parent retention,TFMS: Thermal parent retention,TFMS,Parameters!E134
+0.15,0.35,0.55,lin,Gas share of nonretained,TFMS: Gas share of nonretained,TFMS,Parameters!E135
+0.55,0.75,0.95,lin,Mineral leach,TFMS: Mineral leach,TFMS,Parameters!E136
+0.45,0.65,0.8500000000000001,lin,Oxalic leach,TFMS: Oxalic leach,TFMS,Parameters!E137
+0.4999999999999999,0.7,0.8999999999999999,lin,Citric leach (residue),TFMS: Citric leach (residue),TFMS,Parameters!E138
+0.7,0.9,1,lin,Post-precip liquid retention,TFMS: Post-precip liquid retention,TFMS,Parameters!E139
+0.15,0.35,0.55,lin,FCDI Li channel,TFMS: FCDI Li channel,TFMS,Parameters!E140
+0,0.03,0.23,lin,Li product diversion,TFMS: Li product diversion,TFMS,Parameters!E141
+0.2,0.4,0.6000000000000001,lin,Capture,TFMS: Capture,TFMS,Parameters!E142
+0.6000000000000001,0.8,1,lin,Regeneration,TFMS: Regeneration,TFMS,Parameters!E143
+0.3,0.5,0.7,lin,BDD parent conversion,TFMS: BDD parent conversion,TFMS,Parameters!E144
+0.77,0.82,0.87,lin,Dry BM retention,PFBS: Dry BM retention,PFBS,Parameters!E145
+0.07999999999999999,0.18,0.28,lin,Dust share of non-BM,PFBS: Dust share of non-BM,PFBS,Parameters!E146
+0.35,0.55,0.75,lin,Wet water fraction,PFBS: Wet water fraction,PFBS,Parameters!E147
+0.15,0.5,0.85,lin,Thermal parent retention,PFBS: Thermal parent retention,PFBS,Parameters!E148
+0.15,0.35,0.55,lin,Gas share of nonretained,PFBS: Gas share of nonretained,PFBS,Parameters!E149
+0.25,0.45,0.65,lin,Mineral leach,PFBS: Mineral leach,PFBS,Parameters!E150
+0.25,0.45,0.65,lin,Oxalic leach,PFBS: Oxalic leach,PFBS,Parameters!E151
+0.35,0.55,0.75,lin,Citric leach (residue),PFBS: Citric leach (residue),PFBS,Parameters!E152
+0.6499999999999999,0.85,1,lin,Post-precip liquid retention,PFBS: Post-precip liquid retention,PFBS,Parameters!E153
+0.04999999999999999,0.25,0.45,lin,FCDI Li channel,PFBS: FCDI Li channel,PFBS,Parameters!E154
+0,0.05,0.25,lin,Li product diversion,PFBS: Li product diversion,PFBS,Parameters!E155
+0.55,0.75,0.95,lin,Capture,PFBS: Capture,PFBS,Parameters!E156
+0.55,0.75,0.95,lin,Regeneration,PFBS: Regeneration,PFBS,Parameters!E157
+0.55,0.75,0.95,lin,BDD parent conversion,PFBS: BDD parent conversion,PFBS,Parameters!E158
+0.9,0.95,0.98,lin,Dry BM retention,PFHxS: Dry BM retention,PFHxS,Parameters!E159
+0.15,0.25,0.35,lin,Dust share of non-BM,PFHxS: Dust share of non-BM,PFHxS,Parameters!E160
+0,0.15,0.35,lin,Wet water fraction,PFHxS: Wet water fraction,PFHxS,Parameters!E161
+0.3,0.65,0.95,lin,Thermal parent retention,PFHxS: Thermal parent retention,PFHxS,Parameters!E162
+0.04999999999999999,0.25,0.45,lin,Gas share of nonretained,PFHxS: Gas share of nonretained,PFHxS,Parameters!E163
+0,0.15,0.35,lin,Mineral leach,PFHxS: Mineral leach,PFHxS,Parameters!E164
+0,0.15,0.35,lin,Oxalic leach,PFHxS: Oxalic leach,PFHxS,Parameters!E165
+0.04999999999999999,0.25,0.45,lin,Citric leach (residue),PFHxS: Citric leach (residue),PFHxS,Parameters!E166
+0.4,0.6,0.8,lin,Post-precip liquid retention,PFHxS: Post-precip liquid retention,PFHxS,Parameters!E167
+0,0.08,0.28,lin,FCDI Li channel,PFHxS: FCDI Li channel,PFHxS,Parameters!E168
+0,0.15,0.35,lin,Li product diversion,PFHxS: Li product diversion,PFHxS,Parameters!E169
+0.72,0.92,1,lin,Capture,PFHxS: Capture,PFHxS,Parameters!E170
+0.4,0.6,0.8,lin,Regeneration,PFHxS: Regeneration,PFHxS,Parameters!E171
+0.55,0.75,0.95,lin,BDD parent conversion,PFHxS: BDD parent conversion,PFHxS,Parameters!E172
+0.9,0.95,0.98,lin,Dry BM retention,PFHpS: Dry BM retention,PFHpS,Parameters!E173
+0.15,0.25,0.35,lin,Dust share of non-BM,PFHpS: Dust share of non-BM,PFHpS,Parameters!E174
+0,0.15,0.35,lin,Wet water fraction,PFHpS: Wet water fraction,PFHpS,Parameters!E175
+0.3,0.65,0.95,lin,Thermal parent retention,PFHpS: Thermal parent retention,PFHpS,Parameters!E176
+0.04999999999999999,0.25,0.45,lin,Gas share of nonretained,PFHpS: Gas share of nonretained,PFHpS,Parameters!E177
+0,0.15,0.35,lin,Mineral leach,PFHpS: Mineral leach,PFHpS,Parameters!E178
+0,0.15,0.35,lin,Oxalic leach,PFHpS: Oxalic leach,PFHpS,Parameters!E179
+0.04999999999999999,0.25,0.45,lin,Citric leach (residue),PFHpS: Citric leach (residue),PFHpS,Parameters!E180
+0.4,0.6,0.8,lin,Post-precip liquid retention,PFHpS: Post-precip liquid retention,PFHpS,Parameters!E181
+0,0.08,0.28,lin,FCDI Li channel,PFHpS: FCDI Li channel,PFHpS,Parameters!E182
+0,0.15,0.35,lin,Li product diversion,PFHpS: Li product diversion,PFHpS,Parameters!E183
+0.72,0.92,1,lin,Capture,PFHpS: Capture,PFHpS,Parameters!E184
+0.4,0.6,0.8,lin,Regeneration,PFHpS: Regeneration,PFHpS,Parameters!E185
+0.55,0.75,0.95,lin,BDD parent conversion,PFHpS: BDD parent conversion,PFHpS,Parameters!E186
+0.9,0.95,0.98,lin,Dry BM retention,PFOS: Dry BM retention,PFOS,Parameters!E187
+0.15,0.25,0.35,lin,Dust share of non-BM,PFOS: Dust share of non-BM,PFOS,Parameters!E188
+0,0.15,0.35,lin,Wet water fraction,PFOS: Wet water fraction,PFOS,Parameters!E189
+0.3,0.65,0.95,lin,Thermal parent retention,PFOS: Thermal parent retention,PFOS,Parameters!E190
+0.04999999999999999,0.25,0.45,lin,Gas share of nonretained,PFOS: Gas share of nonretained,PFOS,Parameters!E191
+0,0.15,0.35,lin,Mineral leach,PFOS: Mineral leach,PFOS,Parameters!E192
+0,0.15,0.35,lin,Oxalic leach,PFOS: Oxalic leach,PFOS,Parameters!E193
+0.04999999999999999,0.25,0.45,lin,Citric leach (residue),PFOS: Citric leach (residue),PFOS,Parameters!E194
+0.4,0.6,0.8,lin,Post-precip liquid retention,PFOS: Post-precip liquid retention,PFOS,Parameters!E195
+0,0.08,0.28,lin,FCDI Li channel,PFOS: FCDI Li channel,PFOS,Parameters!E196
+0,0.15,0.35,lin,Li product diversion,PFOS: Li product diversion,PFOS,Parameters!E197
+0.72,0.92,1,lin,Capture,PFOS: Capture,PFOS,Parameters!E198
+0.4,0.6,0.8,lin,Regeneration,PFOS: Regeneration,PFOS,Parameters!E199
+0.55,0.75,0.95,lin,BDD parent conversion,PFOS: BDD parent conversion,PFOS,Parameters!E200
+0.85,0.9,0.95,lin,Dry BM retention,TfNH2: Dry BM retention,TfNH2,Parameters!E201
+0.15,0.25,0.35,lin,Dust share of non-BM,TfNH2: Dust share of non-BM,TfNH2,Parameters!E202
+0,0.2,0.4,lin,Wet water fraction,TfNH2: Wet water fraction,TfNH2,Parameters!E203
+0.15,0.5,0.85,lin,Thermal parent retention,TfNH2: Thermal parent retention,TfNH2,Parameters!E204
+0.09999999999999998,0.3,0.5,lin,Gas share of nonretained,TfNH2: Gas share of nonretained,TfNH2,Parameters!E205
+0,0.2,0.4,lin,Mineral leach,TfNH2: Mineral leach,TfNH2,Parameters!E206
+0.04999999999999999,0.25,0.45,lin,Oxalic leach,TfNH2: Oxalic leach,TfNH2,Parameters!E207
+0.09999999999999998,0.3,0.5,lin,Citric leach (residue),TfNH2: Citric leach (residue),TfNH2,Parameters!E208
+0.45,0.65,0.8500000000000001,lin,Post-precip liquid retention,TfNH2: Post-precip liquid retention,TfNH2,Parameters!E209
+0,0.1,0.3,lin,FCDI Li channel,TfNH2: FCDI Li channel,TfNH2,Parameters!E210
+0,0.1,0.3,lin,Li product diversion,TfNH2: Li product diversion,TfNH2,Parameters!E211
+0.6499999999999999,0.85,1,lin,Capture,TfNH2: Capture,TfNH2,Parameters!E212
+0.4,0.6,0.8,lin,Regeneration,TfNH2: Regeneration,TfNH2,Parameters!E213
+0.45,0.65,0.8500000000000001,lin,BDD parent conversion,TfNH2: BDD parent conversion,TfNH2,Parameters!E214
+0.85,0.9,0.95,lin,Dry BM retention,FOSA: Dry BM retention,FOSA,Parameters!E215
+0.15,0.25,0.35,lin,Dust share of non-BM,FOSA: Dust share of non-BM,FOSA,Parameters!E216
+0,0.2,0.4,lin,Wet water fraction,FOSA: Wet water fraction,FOSA,Parameters!E217
+0.15,0.5,0.85,lin,Thermal parent retention,FOSA: Thermal parent retention,FOSA,Parameters!E218
+0.09999999999999998,0.3,0.5,lin,Gas share of nonretained,FOSA: Gas share of nonretained,FOSA,Parameters!E219
+0,0.2,0.4,lin,Mineral leach,FOSA: Mineral leach,FOSA,Parameters!E220
+0.04999999999999999,0.25,0.45,lin,Oxalic leach,FOSA: Oxalic leach,FOSA,Parameters!E221
+0.09999999999999998,0.3,0.5,lin,Citric leach (residue),FOSA: Citric leach (residue),FOSA,Parameters!E222
+0.45,0.65,0.8500000000000001,lin,Post-precip liquid retention,FOSA: Post-precip liquid retention,FOSA,Parameters!E223
+0,0.1,0.3,lin,FCDI Li channel,FOSA: FCDI Li channel,FOSA,Parameters!E224
+0,0.1,0.3,lin,Li product diversion,FOSA: Li product diversion,FOSA,Parameters!E225
+0.6499999999999999,0.85,1,lin,Capture,FOSA: Capture,FOSA,Parameters!E226
+0.4,0.6,0.8,lin,Regeneration,FOSA: Regeneration,FOSA,Parameters!E227
+0.45,0.65,0.8500000000000001,lin,BDD parent conversion,FOSA: BDD parent conversion,FOSA,Parameters!E228
+0.85,0.9,0.95,lin,Dry BM retention,bis-FMeSI: Dry BM retention,bis-FMeSI,Parameters!E229
+0.04999999999999999,0.15,0.25,lin,Dust share of non-BM,bis-FMeSI: Dust share of non-BM,bis-FMeSI,Parameters!E230
+0.25,0.45,0.65,lin,Wet water fraction,bis-FMeSI: Wet water fraction,bis-FMeSI,Parameters!E231
+0.15,0.5,0.85,lin,Thermal parent retention,bis-FMeSI: Thermal parent retention,bis-FMeSI,Parameters!E232
+0.2,0.4,0.6000000000000001,lin,Gas share of nonretained,bis-FMeSI: Gas share of nonretained,bis-FMeSI,Parameters!E233
+0.53,0.58,0.63,lin,Mineral leach,bis-FMeSI: Mineral leach,bis-FMeSI,Parameters!E234
+0.25,0.45,0.65,lin,Oxalic leach,bis-FMeSI: Oxalic leach,bis-FMeSI,Parameters!E235
+0.35,0.55,0.75,lin,Citric leach (residue),bis-FMeSI: Citric leach (residue),bis-FMeSI,Parameters!E236
+0,0.2,0.4,lin,FCDI Li channel,bis-FMeSI: FCDI Li channel,bis-FMeSI,Parameters!E238
+0,0.05,0.25,lin,Li product diversion,bis-FMeSI: Li product diversion,bis-FMeSI,Parameters!E239
+0.55,0.75,0.95,lin,Capture,bis-FMeSI: Capture,bis-FMeSI,Parameters!E240
+0.6000000000000001,0.8,1,lin,Regeneration,bis-FMeSI: Regeneration,bis-FMeSI,Parameters!E241
+0.45,0.65,0.8500000000000001,lin,BDD parent conversion,bis-FMeSI: BDD parent conversion,bis-FMeSI,Parameters!E242
+0.85,0.9,0.95,lin,Dry BM retention,bis-FEtSI: Dry BM retention,bis-FEtSI,Parameters!E243
+0.04999999999999999,0.15,0.25,lin,Dust share of non-BM,bis-FEtSI: Dust share of non-BM,bis-FEtSI,Parameters!E244
+0.25,0.45,0.65,lin,Wet water fraction,bis-FEtSI: Wet water fraction,bis-FEtSI,Parameters!E245
+0.15,0.5,0.85,lin,Thermal parent retention,bis-FEtSI: Thermal parent retention,bis-FEtSI,Parameters!E246
+0.2,0.4,0.6000000000000001,lin,Gas share of nonretained,bis-FEtSI: Gas share of nonretained,bis-FEtSI,Parameters!E247
+0.63,0.665,0.7,lin,Mineral leach,bis-FEtSI: Mineral leach,bis-FEtSI,Parameters!E248
+0.25,0.45,0.65,lin,Oxalic leach,bis-FEtSI: Oxalic leach,bis-FEtSI,Parameters!E249
+0.35,0.55,0.75,lin,Citric leach (residue),bis-FEtSI: Citric leach (residue),bis-FEtSI,Parameters!E250
+0,0.2,0.4,lin,FCDI Li channel,bis-FEtSI: FCDI Li channel,bis-FEtSI,Parameters!E252
+0,0.05,0.25,lin,Li product diversion,bis-FEtSI: Li product diversion,bis-FEtSI,Parameters!E253
+0.55,0.75,0.95,lin,Capture,bis-FEtSI: Capture,bis-FEtSI,Parameters!E254
+0.6000000000000001,0.8,1,lin,Regeneration,bis-FEtSI: Regeneration,bis-FEtSI,Parameters!E255
+0.45,0.65,0.8500000000000001,lin,BDD parent conversion,bis-FEtSI: BDD parent conversion,bis-FEtSI,Parameters!E256
+0.6,0.65,0.7,lin,Dry BM retention,TFA: Dry BM retention,TFA,Parameters!E257
+0,0.1,0.2,lin,Dust share of non-BM,TFA: Dust share of non-BM,TFA,Parameters!E258
+0.6000000000000001,0.8,1,lin,Wet water fraction,TFA: Wet water fraction,TFA,Parameters!E259
+0.05,0.35,0.7,lin,Thermal parent retention,TFA: Thermal parent retention,TFA,Parameters!E260
+0.25,0.45,0.65,lin,Gas share of nonretained,TFA: Gas share of nonretained,TFA,Parameters!E261
+0.6499999999999999,0.85,1,lin,Mineral leach,TFA: Mineral leach,TFA,Parameters!E262
+0.55,0.75,0.95,lin,Oxalic leach,TFA: Oxalic leach,TFA,Parameters!E263
+0.55,0.75,0.95,lin,Citric leach (residue),TFA: Citric leach (residue),TFA,Parameters!E264
+0.75,0.95,1,lin,Post-precip liquid retention,TFA: Post-precip liquid retention,TFA,Parameters!E265
+0.2,0.4,0.6000000000000001,lin,FCDI Li channel,TFA: FCDI Li channel,TFA,Parameters!E266
+0,0.02,0.22,lin,Li product diversion,TFA: Li product diversion,TFA,Parameters!E267
+0.04999999999999999,0.25,0.45,lin,Capture,TFA: Capture,TFA,Parameters!E268
+0.6499999999999999,0.85,1,lin,Regeneration,TFA: Regeneration,TFA,Parameters!E269
+0.2,0.4,0.6000000000000001,lin,BDD parent conversion,TFA: BDD parent conversion,TFA,Parameters!E270
+2.25,7.5,22.5,log,Inventory: other PFAS,PFBA: feed concentration,PFBA,Inventory!D5
+1.044,3.48,10.44,log,Inventory: other PFAS,PFHxA: feed concentration,PFHxA,Inventory!D6
+0.6449999999999999,2.15,6.449999999999999,log,Inventory: other PFAS,PFHpA: feed concentration,PFHpA,Inventory!D7
+0.1,0.55,1,log,Inventory: other PFAS,PFOA: feed concentration,PFOA,Inventory!D8
+0.048,0.16,0.48,log,Inventory: other PFAS,PFNA: feed concentration,PFNA,Inventory!D9
+0.021,0.07,0.21,log,Inventory: other PFAS,PFDA: feed concentration,PFDA,Inventory!D10
+0.273,0.91,2.73,log,Inventory: other PFAS,PFUdA: feed concentration,PFUdA,Inventory!D11
+0.33,1.1,3.3,log,Inventory: other PFAS,PFDoA: feed concentration,PFDoA,Inventory!D12
+0.03,0.1,0.3,log,Inventory: other PFAS,PFTrDA: feed concentration,PFTrDA,Inventory!D13
+77.925,259.75,779.25,log,Inventory: other PFAS,TFMS: feed concentration,TFMS,Inventory!D14
+6,6.5,7,log,Inventory: other PFAS,PFBS: feed concentration,PFBS,Inventory!D15
+0.339,1.13,3.39,log,Inventory: other PFAS,PFHxS: feed concentration,PFHxS,Inventory!D16
+0.186,0.62,1.86,log,Inventory: other PFAS,PFHpS: feed concentration,PFHpS,Inventory!D17
+0.1,0.55,1,log,Inventory: other PFAS,PFOS: feed concentration,PFOS,Inventory!D18
+0.01,0.1,1,log,Inventory: other PFAS,TfNH2: feed concentration,TfNH2,Inventory!D19
+0.252,0.84,2.52,log,Inventory: other PFAS,FOSA: feed concentration,FOSA,Inventory!D20
+12700,15100,51000,log,Inventory: bis-FMeSI,bis-FMeSI: feed concentration,bis-FMeSI,Inventory!D21
+342.8571428571429,383.4586466165413,428.5714285714286,log,Inventory: bis-FEtSI,bis-FEtSI: feed concentration,bis-FEtSI,Inventory!D22
+1,4.3,13,log,Inventory: other PFAS,TFA: feed concentration,TFA,Inventory!D23
+0.4,0.55,1,lin,Precipitation V/V0,bis-FMeSI: final liquid volume ratio V/V0,-,Precipitation!D7
+0.4,0.55,1,lin,Precipitation V/V0,bis-FEtSI: final liquid volume ratio V/V0,-,Precipitation!D10
+0.4,0.49,0.55,lin,Black-mass yield,Black-mass yield (kg/kg LIB),-,Inventory!B27
+7.5,33.75,60,log,Thermal TFA formation,Thermal TFA + precursor formation (g/t BM),-,__extra__!TFA_FORM

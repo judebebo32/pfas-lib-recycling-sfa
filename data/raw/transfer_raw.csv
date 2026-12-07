@@ -1,0 +1,11 @@
+Transfer evidence | literature register,,,,,,,
+Retained from prior four-scenario workbook; original reported units and qualifiers. No numerical assumptions treated as measurements.,,,,,,,
+,,,,,,,
+Compound,Operation,Fraction low,Fraction high,Evidence type,Conditions / caution,Locator,Source DOI
+bis-FMeSI,H2SO4,0.58,0.58,Reported point,Sample A; pH 1; 3 h; room temperature,§3.2 / Fig. 3,https://doi.org/10.1016/j.jhazmat.2026.141978
+bis-FMeSI,HNO3,0.51,0.51,Reported point,Same sample and conditions,Abstract / Fig. 3,https://doi.org/10.1016/j.jhazmat.2026.141978
+bis-FMeSI,HCl,0.404,0.404,Reported point,Same sample and conditions,Abstract / Fig. 3,https://doi.org/10.1016/j.jhazmat.2026.141978
+bis-FEtSI,All four investigated acid systems,0.63,0.7,Reported range,Includes H2SO4/H2O2; no acid-specific numbers extracted,§3.2 / Fig. 3,https://doi.org/10.1016/j.jhazmat.2026.141978
+bis-FMeSI,H2SO4 + H2O2 precipitation,,,Relative increase ~40%,Association with precipitate; not absolute mass transfer; do not use as coefficient,Abstract; §3.3,https://doi.org/10.1016/j.jhazmat.2026.141978
+PFBS,Thermal pretreatment,,,Not detected after treatment,Before/after detection does not establish destruction,Table 3,https://doi.org/10.1007/s00216-025-06165-8
+TFA,Thermal pretreatment,,,Formation/release suspected,Gas absorption and TOP evidence; no matched formation yield,Thermal discussion,https://doi.org/10.1007/s00216-025-06165-8

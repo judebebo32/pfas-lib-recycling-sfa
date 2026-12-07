@@ -1,0 +1,17 @@
+Analysis 1 | cross-study reported observations,,,,,,,
+"Range endpoints, maxima, single values and estimated values are NOT pooled as replicate data. Units retained; gas absorption solution ≠ air emission.",,,,,,,
+,,,,,,,
+Compound,Stage,Sample,Low / value,High / value,Unit,Qualifier,DOI
+bis-FMeSI,Binder,Commercial PVDF,385,385,ng/g,Measured,https://doi.org/10.1038/s41467-024-49753-5
+bis-FMeSI,Black mass feed,Sample A / maximum,51000,51000,µg/kg,Reported maximum,https://doi.org/10.1016/j.jhazmat.2026.141978
+bis-FMeSI,Black mass feed,Samples B–E,12700,17500,µg/kg,Range,https://doi.org/10.1016/j.jhazmat.2026.141978
+Other legacy/emerging PFAS,Black mass feed,Samples A–E,0.1,100,µg/kg,Range across compounds,https://doi.org/10.1016/j.jhazmat.2026.141978
+PFOA / PFOS,Black mass feed,Long-chain PFAS,0.1,1,µg/kg,Range across compounds,https://doi.org/10.1016/j.jhazmat.2026.141978
+bis-FMeSI,Acid leaching,H2SO4; sample A,300,300,µg/L,Approximate plateau / up to,https://doi.org/10.1016/j.jhazmat.2026.141978
+bis-FMeSI,Acid leaching,HCl; sample A,200,200,µg/L,Approximate plateau / up to,https://doi.org/10.1016/j.jhazmat.2026.141978
+PFBS,Before thermal treatment,BM1,7,7,ng/g sample,Mean ± reported spread,https://doi.org/10.1007/s00216-025-06165-8
+PFBS,Before thermal treatment,BM2,6,6,ng/g sample,Mean ± reported spread,https://doi.org/10.1007/s00216-025-06165-8
+TFA,Before thermal treatment,BM2,4.3,4.3,ng/g sample,Mean ± reported spread,https://doi.org/10.1007/s00216-025-06165-8
+TFA,Gas absorption solution,GA1,0.6,0.6,ng/g sample,Below LOQ (estimated),https://doi.org/10.1007/s00216-025-06165-8
+TFA,Gas absorption solution,GA2,1.1,1.1,ng/g sample,Mean ± reported spread,https://doi.org/10.1007/s00216-025-06165-8
+PFAS (multiple),Binder,Fluoropolymer binders,2,2000,ng/g,Range,https://doi.org/10.1021/acs.est.5c10116

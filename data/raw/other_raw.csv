@@ -1,0 +1,57 @@
+Other occurrence | literature register,,,,,,,,,,,
+Retained from prior four-scenario workbook; original reported units and qualifiers. No numerical assumptions treated as measurements.,,,,,,,,,,,
+,,,,,,,,,,,
+Source ID,Compound / group,Stage,Sample,Low / value,High / value,Reported unit,Statistic / qualifier,Reported ±,Locator,Interpretation,Source DOI
+G,Σ3 bis-FASIs,Feed inventory,17 consumer cells,7.2,35600000,ng/cell,Detected range,,Supplementary Table 7; main text,11/17 detected; detection limit 5 ng/cell,https://doi.org/10.1038/s41467-024-49753-5
+G,bis-FMeSI,Feed inventory,Ultrafire 14500 (21 g),21.8,21.8,µg/cell,Measured,,Use evaluation,,https://doi.org/10.1038/s41467-024-49753-5
+G,bis-FMeSI,Feed inventory,Samsung 18650 (47 g),35,,mg/cell,Greater than,,Use evaluation,,https://doi.org/10.1038/s41467-024-49753-5
+G,bis-FMeSI,Binder,Commercial PVDF,385,385,ng/g,Measured,,Supplementary Table 7; main text,,https://doi.org/10.1038/s41467-024-49753-5
+G,bis-FMeSI,Landfill (external),Untreated landfill leachate,195,881,ng/L,Detected range,,Disposal evaluation,Not recycling effluent; source attribution uncertain,https://doi.org/10.1038/s41467-024-49753-5
+G,bis-FBSI,Landfill (external),Untreated landfill leachate,5.3,5.3,ng/L,Single detection,,Disposal evaluation,,https://doi.org/10.1038/s41467-024-49753-5
+V,bis-FMeSI,Black mass feed,Sample A / maximum,51000,51000,µg/kg,Reported maximum,,Abstract; §3.1,"Mostly NMC, minor LCO; sample A used for leaching",https://doi.org/10.1016/j.jhazmat.2026.141978
+V,bis-FMeSI,Black mass feed,Samples B–E,12700,17500,µg/kg,Range,,§3.1,Four consecutive days at second plant,https://doi.org/10.1016/j.jhazmat.2026.141978
+V,Other legacy/emerging PFAS,Black mass feed,Samples A–E,0.1,100,µg/kg,Range across compounds,,§3.1,Not a sum or compound-specific range,https://doi.org/10.1016/j.jhazmat.2026.141978
+V,PFOA / PFOS,Black mass feed,Long-chain PFAS,0.1,1,µg/kg,Range across compounds,,§3.1,,https://doi.org/10.1016/j.jhazmat.2026.141978
+V,bis-FMeSI,Acid leaching,H2SO4; sample A,300,300,µg/L,Approximate plateau / up to,,§3.2,pH 1; room temperature; 3 h,https://doi.org/10.1016/j.jhazmat.2026.141978
+V,bis-FMeSI,Acid leaching,HCl; sample A,200,200,µg/L,Approximate plateau / up to,,§3.2,pH 1; room temperature; 3 h,https://doi.org/10.1016/j.jhazmat.2026.141978
+V,EOF,Black mass feed,Sample A,25,25,mg F/kg,Approximate maximum,,§3.1,EOF may include inorganic interference,https://doi.org/10.1016/j.jhazmat.2026.141978
+V,EOF,Black mass feed,Samples B–E,,15,mg F/kg,Less than,,§3.1,,https://doi.org/10.1016/j.jhazmat.2026.141978
+V,Target PFAS-F / EOF,Black mass feed,Samples A–E,40,80,%,Approximate range,,§3.1,Not PFAS mass fraction of battery,https://doi.org/10.1016/j.jhazmat.2026.141978
+M,PFBS,Before thermal treatment,BM1,7,7,ng/g sample,Mean ± reported spread,1,Table 3,Triplicate preparations; protonated form except FSI,https://doi.org/10.1007/s00216-025-06165-8
+M,PFBS,Before thermal treatment,BM2,6,6,ng/g sample,Mean ± reported spread,1,Table 3,Triplicate preparations; protonated form except FSI,https://doi.org/10.1007/s00216-025-06165-8
+M,TFA,Before thermal treatment,BM2,4.3,4.3,ng/g sample,Mean ± reported spread,0.1,Table 3,Triplicate preparations; protonated form except FSI,https://doi.org/10.1007/s00216-025-06165-8
+M,TFA,Gas absorption solution,GA1,0.6,0.6,ng/g sample,Below LOQ (estimated),0.1,Table 3,Triplicate preparations; protonated form except FSI,https://doi.org/10.1007/s00216-025-06165-8
+M,TFA,Gas absorption solution,GA2,1.1,1.1,ng/g sample,Mean ± reported spread,0.2,Table 3,Triplicate preparations; protonated form except FSI,https://doi.org/10.1007/s00216-025-06165-8
+M,FSI (non-PFAS),Before thermal treatment,BM1,320,320,ng/g sample,Mean ± reported spread,7,Table 3,Triplicate preparations; protonated form except FSI,https://doi.org/10.1007/s00216-025-06165-8
+M,FSI (non-PFAS),Before thermal treatment,BM2,750,750,ng/g sample,Mean ± reported spread,30,Table 3,Triplicate preparations; protonated form except FSI,https://doi.org/10.1007/s00216-025-06165-8
+M,TFSI,Sample screening,BM1,,,ng/g sample,Not detected / dash in table,,Table 3,No zero assigned,https://doi.org/10.1007/s00216-025-06165-8
+M,TFMS,Sample screening,BM1,,,ng/g sample,Not detected / dash in table,,Table 3,No zero assigned,https://doi.org/10.1007/s00216-025-06165-8
+M,TFA,Sample screening,BM1,,,ng/g sample,Not detected / dash in table,,Table 3,No zero assigned,https://doi.org/10.1007/s00216-025-06165-8
+M,TFSI,Thermal treatment,BM1.T,,,ng/g sample,Not detected / dash in table,,Table 3,No zero assigned,https://doi.org/10.1007/s00216-025-06165-8
+M,FSI (non-PFAS),Thermal treatment,BM1.T,,,ng/g sample,Not detected / dash in table,,Table 3,No zero assigned,https://doi.org/10.1007/s00216-025-06165-8
+M,PFBS,Thermal treatment,BM1.T,,,ng/g sample,Not detected / dash in table,,Table 3,No zero assigned,https://doi.org/10.1007/s00216-025-06165-8
+M,TFMS,Thermal treatment,BM1.T,,,ng/g sample,Not detected / dash in table,,Table 3,No zero assigned,https://doi.org/10.1007/s00216-025-06165-8
+M,TFA,Thermal treatment,BM1.T,,,ng/g sample,Not detected / dash in table,,Table 3,No zero assigned,https://doi.org/10.1007/s00216-025-06165-8
+M,TFSI,Sample screening,BM2,,,ng/g sample,Not detected / dash in table,,Table 3,No zero assigned,https://doi.org/10.1007/s00216-025-06165-8
+M,TFMS,Sample screening,BM2,,,ng/g sample,Not detected / dash in table,,Table 3,No zero assigned,https://doi.org/10.1007/s00216-025-06165-8
+M,TFSI,Sample screening,GA1,,,ng/g sample,Not detected / dash in table,,Table 3,No zero assigned,https://doi.org/10.1007/s00216-025-06165-8
+M,FSI (non-PFAS),Sample screening,GA1,,,ng/g sample,Not detected / dash in table,,Table 3,No zero assigned,https://doi.org/10.1007/s00216-025-06165-8
+M,PFBS,Sample screening,GA1,,,ng/g sample,Not detected / dash in table,,Table 3,No zero assigned,https://doi.org/10.1007/s00216-025-06165-8
+M,TFMS,Sample screening,GA1,,,ng/g sample,Not detected / dash in table,,Table 3,No zero assigned,https://doi.org/10.1007/s00216-025-06165-8
+M,TFSI,Sample screening,GA2,,,ng/g sample,Not detected / dash in table,,Table 3,No zero assigned,https://doi.org/10.1007/s00216-025-06165-8
+M,FSI (non-PFAS),Sample screening,GA2,,,ng/g sample,Not detected / dash in table,,Table 3,No zero assigned,https://doi.org/10.1007/s00216-025-06165-8
+M,PFBS,Sample screening,GA2,,,ng/g sample,Not detected / dash in table,,Table 3,No zero assigned,https://doi.org/10.1007/s00216-025-06165-8
+M,TFMS,Sample screening,GA2,,,ng/g sample,Not detected / dash in table,,Table 3,No zero assigned,https://doi.org/10.1007/s00216-025-06165-8
+M,TFA + TFA precursors,Thermal treatment,Gas absorption; TOP assay,7.5,60,g/t black mass,Estimated precursor equivalent range,,Thermal treatment discussion,Not directly measured stack emissions; not additive to parent TFA without basis alignment,https://doi.org/10.1007/s00216-025-06165-8
+M,TFA,Thermal treatment,GA1; TOP assay,60,60,fold,Reported increase,,Thermal treatment discussion,,https://doi.org/10.1007/s00216-025-06165-8
+M,TFA,Thermal treatment,GA2; TOP assay,15,15,fold,Reported increase,,Thermal treatment discussion,,https://doi.org/10.1007/s00216-025-06165-8
+E,Σ fluorinated Li salts (mixed),Mechanical / dismantling,Ambient dust,581,47500,ng/g,Range,,Abstract,Includes non-PFAS salts; median 12100 ng/g,https://doi.org/10.1021/acs.est.5c16864
+E,Σ fluorinated Li salts (mixed),Mechanical / dismantling,Ambient dust,12100,12100,ng/g,Median,,Abstract,Not total PFAS,https://doi.org/10.1021/acs.est.5c16864
+E,Σ fluorinated Li salts (mixed),Post-pyrolysis black mass,Black mass,,1800,ng/g,<LOD to maximum,,Abstract,Not total PFAS,https://doi.org/10.1021/acs.est.5c16864
+E,Σ fluorinated Li salts (mixed),Post-pyrolysis black mass,Black mass,17.8,17.8,ng/g,Median,,Abstract,Not paired mass balance with dust,https://doi.org/10.1021/acs.est.5c16864
+S,bis-FASI,Feed inventory,19 commercial cells,,36,mg/cell,Maximum,,Abstract,Potential overlap with prior survey; do not pool,https://doi.org/10.1021/acs.est.5c10116
+S,PFAS (multiple),Binder,Fluoropolymer binders,2,2000,ng/g,Range,,Abstract,,https://doi.org/10.1021/acs.est.5c10116
+S,PFAS (multiple),Landfill (external),Simulated MSW leachate,,100,mg/L,Maximum,,Abstract,220 days; not recycling,https://doi.org/10.1021/acs.est.5c10116
+S,PF6 (non-PFAS),Feed inventory,19 cells,,1400,mg/cell,Maximum,,Abstract,,https://doi.org/10.1021/acs.est.5c10116
+S,FSI (non-PFAS),Feed inventory,19 cells,,250,mg/cell,Maximum,,Abstract,,https://doi.org/10.1021/acs.est.5c10116
+Q,Σ16 targeted PFAS,Recycling-site wastewater,Wastewater,3969.29,3969.29,ng/L,Reported sum,,Table 1,Nine detected; flow not reported in table,https://doi.org/10.1021/acs.est.4c03552

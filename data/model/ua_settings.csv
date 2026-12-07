@@ -1,0 +1,14 @@
+UA settings | inputs read by the Colab notebook (PFAS_SFA_reproduce.ipynb),,,,,,
+Partition parameters and feed concentrations are read from Parameters!D:F and Inventory!C:E. Rows below add inputs that have no range elsewhere.,,,,,,
+,,,,,,
+Setting,Low,Base,High,Distribution,Applies to,Basis
+Final liquid volume ratio V/V0 (bis-FMeSI),0.4,0.55,1.0,triangular,Precipitation!D7,Range of the workbook low/high aqueous bundles (Precipitation!B24:B25)
+Final liquid volume ratio V/V0 (bis-FEtSI),0.4,0.55,1.0,triangular,Precipitation!D10,As above
+Black-mass yield (kg/kg LIB),0.4,0.49,0.55,triangular,Inventory!B27,"Base from Wienkamp et al. (Metals 2026, §3.1); range assumed for dry/wet route differences"
+Thermal TFA + precursor formation (g/t black mass),7.5,33.75,60.0,log-triangular,"S2, S3 (formed product, not parent)",Meiers et al. (2025) TOP-derived estimate; Thermal overlay!C5:E5
+Feed concentrations,Inventory!C,Inventory!D,Inventory!E,log-triangular,Inventory!D5:D23,Workbook bounds after Fix 2
+Partition parameters,Parameters!D,Parameters!E,Parameters!F,triangular,Parameters!E5:E270,Rows with low = high are not sampled
+,,,,,,
+Monte Carlo samples,20000.0,,,,,
+Sobol base samples (N),4096.0,,,,,
+Random seed,20261206.0,,,,,

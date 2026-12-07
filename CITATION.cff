@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it as below and cite the associated article."
+title: "The Fate of Per- and Polyfluoroalkyl Substances (PFAS) in Lithium-Ion Battery Recycling: A Substance Flow Analysis and Evaluation of Mitigation Strategies — dataset, model and code"
+type: dataset
+authors:
+  - family-names: Okolie
+    given-names: Jude A.
+version: "4.0"
+date-released: "2026-12-07"
+repository-code: "https://github.com/judebebo32/pfas-lib-recycling-sfa"
+license: CC-BY-4.0
+keywords:
+  - PFAS
+  - lithium-ion battery recycling
+  - substance flow analysis
+  - black mass
+  - bis-FASI
+  - trifluoroacetic acid
+  - Monte Carlo
+  - Sobol sensitivity analysis
+abstract: >-
+  Data, model workbook and reproducible code for a compound-specific substance flow analysis of
+  19 PFAS in four lithium-ion battery recycling configurations (sulfuric-acid hydrometallurgy,
+  thermally assisted hydrometallurgy, lithium-first wet recycling, and hydrometallurgy with
+  electrosorptive capture and BDD oxidation), with Monte Carlo uncertainty analysis
+  (20,000 runs, 287 inputs) and grouped Sobol sensitivity analysis.

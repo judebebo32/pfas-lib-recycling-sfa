@@ -1,0 +1,1149 @@
+output,input,spearman_rho
+S1 aqueous,PFBA: Dry BM retention,-0.0064754004191885
+S1 aqueous,PFBA: Dust share of non-BM,-0.01358024491595061
+S1 aqueous,PFBA: Wet water fraction,-0.01315243069788107
+S1 aqueous,PFBA: Thermal parent retention,-0.0006318576405796439
+S1 aqueous,PFBA: Gas share of nonretained,0.003533159072832897
+S1 aqueous,PFBA: Mineral leach,0.007443915171609787
+S1 aqueous,PFBA: Oxalic leach,0.004916652732291631
+S1 aqueous,PFBA: Citric leach (residue),0.002230427297576068
+S1 aqueous,PFBA: Post-precip liquid retention,0.01288789046621973
+S1 aqueous,PFBA: FCDI Li channel,-0.005058929384147323
+S1 aqueous,PFBA: Li product diversion,0.003976798718441997
+S1 aqueous,PFBA: Capture,-0.006285781083714452
+S1 aqueous,PFBA: Regeneration,-0.006366274232415685
+S1 aqueous,PFBA: BDD parent conversion,-0.005807460641518651
+S1 aqueous,PFHxA: Dry BM retention,0.004031572927078932
+S1 aqueous,PFHxA: Dust share of non-BM,-0.008097026591242566
+S1 aqueous,PFHxA: Wet water fraction,-0.002760569466901423
+S1 aqueous,PFHxA: Thermal parent retention,-0.007277346315193365
+S1 aqueous,PFHxA: Gas share of nonretained,-0.003587102660967756
+S1 aqueous,PFHxA: Mineral leach,-0.005343533341358833
+S1 aqueous,PFHxA: Oxalic leach,-0.002560087120900217
+S1 aqueous,PFHxA: Citric leach (residue),-0.008394448859986121
+S1 aqueous,PFHxA: Post-precip liquid retention,-0.003586687483466718
+S1 aqueous,PFHxA: FCDI Li channel,-0.004259200401148001
+S1 aqueous,PFHxA: Li product diversion,-0.004876261137190653
+S1 aqueous,PFHxA: Capture,0.007377975390444937
+S1 aqueous,PFHxA: Regeneration,-0.00388604429471511
+S1 aqueous,PFHxA: BDD parent conversion,0.0007596475818991189
+S1 aqueous,PFHpA: Dry BM retention,-0.005665456701663641
+S1 aqueous,PFHpA: Dust share of non-BM,-0.001418321703545804
+S1 aqueous,PFHpA: Wet water fraction,0.005379555623948888
+S1 aqueous,PFHpA: Thermal parent retention,-0.00412268400580671
+S1 aqueous,PFHpA: Gas share of nonretained,0.006474718103686794
+S1 aqueous,PFHpA: Mineral leach,0.003855140921137852
+S1 aqueous,PFHpA: Oxalic leach,-0.008294013547235033
+S1 aqueous,PFHpA: Citric leach (residue),-0.009798811753997027
+S1 aqueous,PFHpA: Post-precip liquid retention,-0.004229399754073499
+S1 aqueous,PFHpA: FCDI Li channel,-0.003875256591688141
+S1 aqueous,PFHpA: Li product diversion,-0.004788712934971782
+S1 aqueous,PFHpA: Capture,-0.002424529426561324
+S1 aqueous,PFHpA: Regeneration,-0.004341044154352609
+S1 aqueous,PFHpA: BDD parent conversion,0.007980659182951646
+S1 aqueous,PFOA: Dry BM retention,0.004453384508133461
+S1 aqueous,PFOA: Dust share of non-BM,0.00982745671556864
+S1 aqueous,PFOA: Wet water fraction,-0.003479607356699018
+S1 aqueous,PFOA: Thermal parent retention,0.003099026791747566
+S1 aqueous,PFOA: Gas share of nonretained,0.006989091435972728
+S1 aqueous,PFOA: Mineral leach,0.005597056911492642
+S1 aqueous,PFOA: Oxalic leach,-0.005366374693415936
+S1 aqueous,PFOA: Citric leach (residue),0.005170706255426765
+S1 aqueous,PFOA: Post-precip liquid retention,-0.004109502152773755
+S1 aqueous,PFOA: FCDI Li channel,-0.0002039201060098002
+S1 aqueous,PFOA: Li product diversion,0.004023136988557842
+S1 aqueous,PFOA: Capture,0.01530358666875896
+S1 aqueous,PFOA: Regeneration,0.01357410583293526
+S1 aqueous,PFOA: BDD parent conversion,0.003254799374136998
+S1 aqueous,PFNA: Dry BM retention,-0.001948905933372265
+S1 aqueous,PFNA: Dust share of non-BM,-0.007681665116704162
+S1 aqueous,PFNA: Wet water fraction,0.009833850644084624
+S1 aqueous,PFNA: Thermal parent retention,0.01394486082786215
+S1 aqueous,PFNA: Gas share of nonretained,0.002055887118639717
+S1 aqueous,PFNA: Mineral leach,0.01199479475998699
+S1 aqueous,PFNA: Oxalic leach,-0.01083756358209391
+S1 aqueous,PFNA: Citric leach (residue),-0.008483022304707554
+S1 aqueous,PFNA: Post-precip liquid retention,-0.003596529074991322
+S1 aqueous,PFNA: FCDI Li channel,-0.004049803066124507
+S1 aqueous,PFNA: Li product diversion,0.002596701976991755
+S1 aqueous,PFNA: Capture,-0.003833863674584658
+S1 aqueous,PFNA: Regeneration,3.769483509423708e-06
+S1 aqueous,PFNA: BDD parent conversion,0.004644903418112257
+S1 aqueous,PFDA: Dry BM retention,0.0127937600464844
+S1 aqueous,PFDA: Dust share of non-BM,0.001040897866102244
+S1 aqueous,PFDA: Wet water fraction,0.000334502405336256
+S1 aqueous,PFDA: Thermal parent retention,0.01592814449632036
+S1 aqueous,PFDA: Gas share of nonretained,-0.009466810154667023
+S1 aqueous,PFDA: Mineral leach,0.00629535680173839
+S1 aqueous,PFDA: Oxalic leach,-0.003567003967417509
+S1 aqueous,PFDA: Citric leach (residue),0.004723537126308842
+S1 aqueous,PFDA: Post-precip liquid retention,0.006950208953375521
+S1 aqueous,PFDA: FCDI Li channel,-0.0009290194823225485
+S1 aqueous,PFDA: Li product diversion,-0.00176831594242079
+S1 aqueous,PFDA: Capture,-0.001286307303215768
+S1 aqueous,PFDA: Regeneration,0.007905833772264583
+S1 aqueous,PFDA: BDD parent conversion,0.006600650094001625
+S1 aqueous,PFUdA: Dry BM retention,-0.003313334990283337
+S1 aqueous,PFUdA: Dust share of non-BM,-0.02011270798578177
+S1 aqueous,PFUdA: Wet water fraction,-0.0002387472845968682
+S1 aqueous,PFUdA: Thermal parent retention,0.001953282205883205
+S1 aqueous,PFUdA: Gas share of nonretained,-0.003268185522670463
+S1 aqueous,PFUdA: Mineral leach,0.01001365459603414
+S1 aqueous,PFUdA: Oxalic leach,-0.006480255745200639
+S1 aqueous,PFUdA: Citric leach (residue),0.00390503243176258
+S1 aqueous,PFUdA: Post-precip liquid retention,0.001574707374936768
+S1 aqueous,PFUdA: FCDI Li channel,-0.01261203681003009
+S1 aqueous,PFUdA: Li product diversion,-0.006403653758509133
+S1 aqueous,PFUdA: Capture,0.0003208005503020013
+S1 aqueous,PFUdA: Regeneration,-0.005299829738749573
+S1 aqueous,PFUdA: BDD parent conversion,-0.008015230227538073
+S1 aqueous,PFDoA: Dry BM retention,-0.007086980999717451
+S1 aqueous,PFDoA: Dust share of non-BM,-0.01247085144567713
+S1 aqueous,PFDoA: Wet water fraction,-0.001276579380191448
+S1 aqueous,PFDoA: Thermal parent retention,-0.002592769921981924
+S1 aqueous,PFDoA: Gas share of nonretained,0.008933294509333233
+S1 aqueous,PFDoA: Mineral leach,-0.005252911705132278
+S1 aqueous,PFDoA: Oxalic leach,0.006137098342842745
+S1 aqueous,PFDoA: Citric leach (residue),-0.0005669138354172846
+S1 aqueous,PFDoA: Post-precip liquid retention,-0.002262604898656512
+S1 aqueous,PFDoA: FCDI Li channel,0.005567196141417988
+S1 aqueous,PFDoA: Li product diversion,-0.004636019882590049
+S1 aqueous,PFDoA: Capture,-0.005041116665102791
+S1 aqueous,PFDoA: Regeneration,0.009071792764679482
+S1 aqueous,PFDoA: BDD parent conversion,0.0105691190574228
+S1 aqueous,PFTrDA: Dry BM retention,0.003195957409989893
+S1 aqueous,PFTrDA: Dust share of non-BM,0.003599545940998864
+S1 aqueous,PFTrDA: Wet water fraction,-0.001087317505218294
+S1 aqueous,PFTrDA: Thermal parent retention,0.002125779215314448
+S1 aqueous,PFTrDA: Gas share of nonretained,-0.00556574871941437
+S1 aqueous,PFTrDA: Mineral leach,-0.00301487612553719
+S1 aqueous,PFTrDA: Oxalic leach,0.00137982007694955
+S1 aqueous,PFTrDA: Citric leach (residue),0.002515638442789095
+S1 aqueous,PFTrDA: Post-precip liquid retention,-0.006914414169786035
+S1 aqueous,PFTrDA: FCDI Li channel,0.002010124491525311
+S1 aqueous,PFTrDA: Li product diversion,-0.00366966424667416
+S1 aqueous,PFTrDA: Capture,0.006885532334213829
+S1 aqueous,PFTrDA: Regeneration,0.01181885726204714
+S1 aqueous,PFTrDA: BDD parent conversion,-0.003465929072664822
+S1 aqueous,TFMS: Dry BM retention,0.004205771977514429
+S1 aqueous,TFMS: Dust share of non-BM,-0.005032979112582447
+S1 aqueous,TFMS: Wet water fraction,0.01198475162696188
+S1 aqueous,TFMS: Thermal parent retention,-0.001997406643993517
+S1 aqueous,TFMS: Gas share of nonretained,0.01155065066437662
+S1 aqueous,TFMS: Mineral leach,0.01223516380108791
+S1 aqueous,TFMS: Oxalic leach,-0.006390807119477017
+S1 aqueous,TFMS: Citric leach (residue),0.001047110428117776
+S1 aqueous,TFMS: Post-precip liquid retention,0.007202309617505772
+S1 aqueous,TFMS: FCDI Li channel,-0.000793936473484841
+S1 aqueous,TFMS: Li product diversion,-0.01687578643818946
+S1 aqueous,TFMS: Capture,-0.0009169126612922815
+S1 aqueous,TFMS: Regeneration,0.003410219714525549
+S1 aqueous,TFMS: BDD parent conversion,-0.005627957367569893
+S1 aqueous,PFBS: Dry BM retention,0.008411174323527936
+S1 aqueous,PFBS: Dust share of non-BM,-0.002832995186582487
+S1 aqueous,PFBS: Wet water fraction,0.0007177217702943042
+S1 aqueous,PFBS: Thermal parent retention,0.002741190321852975
+S1 aqueous,PFBS: Gas share of nonretained,-0.007032485572081212
+S1 aqueous,PFBS: Mineral leach,0.01759211777448029
+S1 aqueous,PFBS: Oxalic leach,-0.001344320457360801
+S1 aqueous,PFBS: Citric leach (residue),-0.004966763748416908
+S1 aqueous,PFBS: Post-precip liquid retention,0.009548760257871899
+S1 aqueous,PFBS: FCDI Li channel,0.0009057817747644544
+S1 aqueous,PFBS: Li product diversion,-0.002155574840388937
+S1 aqueous,PFBS: Capture,-0.01068886181222215
+S1 aqueous,PFBS: Regeneration,-0.0115912811644782
+S1 aqueous,PFBS: BDD parent conversion,0.008628261651570653
+S1 aqueous,PFHxS: Dry BM retention,-0.004481626536704066
+S1 aqueous,PFHxS: Dust share of non-BM,0.002709815189274538
+S1 aqueous,PFHxS: Wet water fraction,0.004710777274276942
+S1 aqueous,PFHxS: Thermal parent retention,-0.007461737165154342
+S1 aqueous,PFHxS: Gas share of nonretained,-0.005575040688437601
+S1 aqueous,PFHxS: Mineral leach,0.001908488625271222
+S1 aqueous,PFHxS: Oxalic leach,0.001894054372735136
+S1 aqueous,PFHxS: Citric leach (residue),-0.001582463010956157
+S1 aqueous,PFHxS: Post-precip liquid retention,0.00189186016222965
+S1 aqueous,PFHxS: FCDI Li channel,0.007615570679538925
+S1 aqueous,PFHxS: Li product diversion,-0.01216171853290429
+S1 aqueous,PFHxS: Capture,-0.001264817350662043
+S1 aqueous,PFHxS: Regeneration,-0.006617566230043915
+S1 aqueous,PFHxS: BDD parent conversion,0.007991681440979203
+S1 aqueous,PFHpS: Dry BM retention,0.0002160331370400828
+S1 aqueous,PFHpS: Dust share of non-BM,-0.005812556654531391
+S1 aqueous,PFHpS: Wet water fraction,-0.001459249127148123
+S1 aqueous,PFHpS: Thermal parent retention,-0.004234322206585804
+S1 aqueous,PFHpS: Gas share of nonretained,0.0005752873004382182
+S1 aqueous,PFHpS: Mineral leach,-0.007185244700963112
+S1 aqueous,PFHpS: Oxalic leach,-0.0002768320671920802
+S1 aqueous,PFHpS: Citric leach (residue),0.008142954707357385
+S1 aqueous,PFHpS: Post-precip liquid retention,0.001833319699583299
+S1 aqueous,PFHpS: FCDI Li channel,-0.006003900915009752
+S1 aqueous,PFHpS: Li product diversion,-0.007055399153638496
+S1 aqueous,PFHpS: Capture,-0.01181771063054427
+S1 aqueous,PFHpS: Regeneration,-0.007385819488964548
+S1 aqueous,PFHpS: BDD parent conversion,0.008601163581502907
+S1 aqueous,PFOS: Dry BM retention,-0.003487405727718514
+S1 aqueous,PFOS: Dust share of non-BM,0.004561032386402581
+S1 aqueous,PFOS: Wet water fraction,-0.004470532824676331
+S1 aqueous,PFOS: Thermal parent retention,-0.0032433200706083
+S1 aqueous,PFOS: Gas share of nonretained,-0.007080725438701812
+S1 aqueous,PFOS: Mineral leach,-0.009190562416976406
+S1 aqueous,PFOS: Oxalic leach,-0.005172491276431228
+S1 aqueous,PFOS: Citric leach (residue),0.004847727913619319
+S1 aqueous,PFOS: Post-precip liquid retention,-0.008795679801989198
+S1 aqueous,PFOS: FCDI Li channel,0.006421224592053061
+S1 aqueous,PFOS: Li product diversion,-0.002592452940481132
+S1 aqueous,PFOS: Capture,-0.006599396539498491
+S1 aqueous,PFOS: Regeneration,0.002989312454973281
+S1 aqueous,PFOS: BDD parent conversion,-0.005513605239284012
+S1 aqueous,TfNH2: Dry BM retention,-0.00951360816578402
+S1 aqueous,TfNH2: Dust share of non-BM,-0.00893224456783061
+S1 aqueous,TfNH2: Wet water fraction,0.01368878353022196
+S1 aqueous,TfNH2: Thermal parent retention,-0.001671811511679528
+S1 aqueous,TfNH2: Gas share of nonretained,0.001521633189804083
+S1 aqueous,TfNH2: Mineral leach,-0.005510681701776704
+S1 aqueous,TfNH2: Oxalic leach,-0.00639747612999369
+S1 aqueous,TfNH2: Citric leach (residue),0.004415633781539084
+S1 aqueous,TfNH2: Post-precip liquid retention,-0.003674101485185253
+S1 aqueous,TfNH2: FCDI Li channel,-0.002038015112095037
+S1 aqueous,TfNH2: Li product diversion,0.01178130792245327
+S1 aqueous,TfNH2: Capture,0.004082370587705927
+S1 aqueous,TfNH2: Regeneration,0.004547853056369632
+S1 aqueous,TfNH2: BDD parent conversion,0.0008788800426972
+S1 aqueous,FOSA: Dry BM retention,-0.008131850700829625
+S1 aqueous,FOSA: Dust share of non-BM,-0.02383504256808761
+S1 aqueous,FOSA: Wet water fraction,0.005744063856860159
+S1 aqueous,FOSA: Thermal parent retention,-0.01074036748185092
+S1 aqueous,FOSA: Gas share of nonretained,0.001298031621245079
+S1 aqueous,FOSA: Mineral leach,0.003676154452690386
+S1 aqueous,FOSA: Oxalic leach,-0.003600007614000018
+S1 aqueous,FOSA: Citric leach (residue),-0.0112084391320211
+S1 aqueous,FOSA: Post-precip liquid retention,0.0007915715749789288
+S1 aqueous,FOSA: FCDI Li channel,0.005081130974202827
+S1 aqueous,FOSA: Li product diversion,-0.0026438802621097
+S1 aqueous,FOSA: Capture,0.003544582873361457
+S1 aqueous,FOSA: Regeneration,-0.0003596333078990832
+S1 aqueous,FOSA: BDD parent conversion,-0.00772479652781199
+S1 aqueous,bis-FMeSI: Dry BM retention,0.002891045794227614
+S1 aqueous,bis-FMeSI: Dust share of non-BM,-0.006275292302188229
+S1 aqueous,bis-FMeSI: Wet water fraction,-0.01537017551942544
+S1 aqueous,bis-FMeSI: Thermal parent retention,-0.004116283886790709
+S1 aqueous,bis-FMeSI: Gas share of nonretained,-0.006223289885058224
+S1 aqueous,bis-FMeSI: Mineral leach,0.09875856135839639
+S1 aqueous,bis-FMeSI: Oxalic leach,0.007073313692683283
+S1 aqueous,bis-FMeSI: Citric leach (residue),-0.006138781857346954
+S1 aqueous,bis-FMeSI: FCDI Li channel,0.007940658376851643
+S1 aqueous,bis-FMeSI: Li product diversion,-0.003174263224935658
+S1 aqueous,bis-FMeSI: Capture,-0.003834106922085267
+S1 aqueous,bis-FMeSI: Regeneration,-0.004571494362928735
+S1 aqueous,bis-FMeSI: BDD parent conversion,-0.0003568403333921007
+S1 aqueous,bis-FEtSI: Dry BM retention,-0.001912010578780026
+S1 aqueous,bis-FEtSI: Dust share of non-BM,0.0008477531766193828
+S1 aqueous,bis-FEtSI: Wet water fraction,0.001859598871648997
+S1 aqueous,bis-FEtSI: Thermal parent retention,0.002196294639990736
+S1 aqueous,bis-FEtSI: Gas share of nonretained,-0.0002564531601411329
+S1 aqueous,bis-FEtSI: Mineral leach,-0.001224248323560621
+S1 aqueous,bis-FEtSI: Oxalic leach,-0.01398200614245501
+S1 aqueous,bis-FEtSI: Citric leach (residue),-0.004738279457845699
+S1 aqueous,bis-FEtSI: FCDI Li channel,-0.001118948950297372
+S1 aqueous,bis-FEtSI: Li product diversion,-0.007488243123720606
+S1 aqueous,bis-FEtSI: Capture,8.670060621675149e-05
+S1 aqueous,bis-FEtSI: Regeneration,-0.0111599228273998
+S1 aqueous,bis-FEtSI: BDD parent conversion,0.0007140435497851087
+S1 aqueous,TFA: Dry BM retention,0.0108722018461805
+S1 aqueous,TFA: Dust share of non-BM,0.00169092803222732
+S1 aqueous,TFA: Wet water fraction,0.003642312060105779
+S1 aqueous,TFA: Thermal parent retention,0.004708378957270947
+S1 aqueous,TFA: Gas share of nonretained,-0.006754871845887179
+S1 aqueous,TFA: Mineral leach,-0.0073102802822757
+S1 aqueous,TFA: Oxalic leach,0.003803254019008134
+S1 aqueous,TFA: Citric leach (residue),-0.001339138441847846
+S1 aqueous,TFA: Post-precip liquid retention,-0.0167627200949068
+S1 aqueous,TFA: FCDI Li channel,-0.004379868873449671
+S1 aqueous,TFA: Li product diversion,0.007477193300192982
+S1 aqueous,TFA: Capture,0.009824799752061998
+S1 aqueous,TFA: Regeneration,-0.001676637964191595
+S1 aqueous,TFA: BDD parent conversion,-0.006792573861481434
+S1 aqueous,PFBA: feed concentration,-0.0128702422836756
+S1 aqueous,PFHxA: feed concentration,0.002871989596179973
+S1 aqueous,PFHpA: feed concentration,0.006105865284264662
+S1 aqueous,PFOA: feed concentration,-0.001592779808481949
+S1 aqueous,PFNA: feed concentration,0.008236532339591329
+S1 aqueous,PFDA: feed concentration,-0.00327969620619924
+S1 aqueous,PFUdA: feed concentration,0.009526733258816832
+S1 aqueous,PFDoA: feed concentration,-0.01199202611698006
+S1 aqueous,PFTrDA: feed concentration,-0.0004217096740542741
+S1 aqueous,TFMS: feed concentration,0.01718848620847121
+S1 aqueous,PFBS: feed concentration,-0.01587640387419101
+S1 aqueous,PFHxS: feed concentration,-0.00257777236244443
+S1 aqueous,PFHpS: feed concentration,0.009339010652347525
+S1 aqueous,PFOS: feed concentration,0.003754914865887287
+S1 aqueous,TfNH2: feed concentration,0.01390579662476449
+S1 aqueous,FOSA: feed concentration,-0.009763275060408185
+S1 aqueous,bis-FMeSI: feed concentration,0.8893960465924899
+S1 aqueous,bis-FEtSI: feed concentration,0.01337848479794621
+S1 aqueous,TFA: feed concentration,-0.0003375610298439025
+S1 aqueous,bis-FMeSI: final liquid volume ratio V/V0,0.3470754799341887
+S1 aqueous,bis-FEtSI: final liquid volume ratio V/V0,0.0009511349573778373
+S1 aqueous,Black-mass yield (kg/kg LIB),0.1927435706673589
+S1 aqueous,Thermal TFA + precursor formation (g/t BM),0.00549769647024424
+S2 aqueous,PFBA: Dry BM retention,-0.001927767766819419
+S2 aqueous,PFBA: Dust share of non-BM,-0.01043568681808922
+S2 aqueous,PFBA: Wet water fraction,-0.01063283755758209
+S2 aqueous,PFBA: Thermal parent retention,0.006854186546135465
+S2 aqueous,PFBA: Gas share of nonretained,0.01499033078997583
+S2 aqueous,PFBA: Mineral leach,0.008943171884857928
+S2 aqueous,PFBA: Oxalic leach,0.009496850843742126
+S2 aqueous,PFBA: Citric leach (residue),-0.004451198931627996
+S2 aqueous,PFBA: Post-precip liquid retention,0.01304288404160721
+S2 aqueous,PFBA: FCDI Li channel,-0.006690481651726203
+S2 aqueous,PFBA: Li product diversion,0.00168108817770272
+S2 aqueous,PFBA: Capture,-0.009144174411360435
+S2 aqueous,PFBA: Regeneration,3.270214358175535e-05
+S2 aqueous,PFBA: BDD parent conversion,-0.004810939020027346
+S2 aqueous,PFHxA: Dry BM retention,0.006469283180673207
+S2 aqueous,PFHxA: Dust share of non-BM,-0.003012858100532145
+S2 aqueous,PFHxA: Wet water fraction,-0.004275941892189854
+S2 aqueous,PFHxA: Thermal parent retention,0.003105655716264139
+S2 aqueous,PFHxA: Gas share of nonretained,-0.003048807195122017
+S2 aqueous,PFHxA: Mineral leach,-0.004213889919034724
+S2 aqueous,PFHxA: Oxalic leach,0.0003076358482690896
+S2 aqueous,PFHxA: Citric leach (residue),-0.009145315861863288
+S2 aqueous,PFHxA: Post-precip liquid retention,-0.006116533788291335
+S2 aqueous,PFHxA: FCDI Li channel,-0.003609462868523657
+S2 aqueous,PFHxA: Li product diversion,-0.007895059146237646
+S2 aqueous,PFHxA: Capture,-0.002011482612528706
+S2 aqueous,PFHxA: Regeneration,-0.002215224638538061
+S2 aqueous,PFHxA: BDD parent conversion,0.001540677299351693
+S2 aqueous,PFHpA: Dry BM retention,-0.01333510428333776
+S2 aqueous,PFHpA: Dust share of non-BM,0.002600195994500489
+S2 aqueous,PFHpA: Wet water fraction,0.002661394251653485
+S2 aqueous,PFHpA: Thermal parent retention,0.007310680536276699
+S2 aqueous,PFHpA: Gas share of nonretained,0.001175182954437957
+S2 aqueous,PFHpA: Mineral leach,0.004458069555645173
+S2 aqueous,PFHpA: Oxalic leach,-0.004109258176273145
+S2 aqueous,PFHpA: Citric leach (residue),-0.01095958589589896
+S2 aqueous,PFHpA: Post-precip liquid retention,-0.000534406453336016
+S2 aqueous,PFHpA: FCDI Li channel,0.0008176995470442487
+S2 aqueous,PFHpA: Li product diversion,-0.001869037486672593
+S2 aqueous,PFHpA: Capture,-0.00224243606360609
+S2 aqueous,PFHpA: Regeneration,0.006786080521965199
+S2 aqueous,PFHpA: BDD parent conversion,0.005019587571548969
+S2 aqueous,PFOA: Dry BM retention,0.006649625637124064
+S2 aqueous,PFOA: Dust share of non-BM,0.01172591712381479
+S2 aqueous,PFOA: Wet water fraction,-0.005892354047730884
+S2 aqueous,PFOA: Thermal parent retention,-0.004838521357596303
+S2 aqueous,PFOA: Gas share of nonretained,0.005283049322707623
+S2 aqueous,PFOA: Mineral leach,0.004008091643520228
+S2 aqueous,PFOA: Oxalic leach,-0.01080763382701908
+S2 aqueous,PFOA: Citric leach (residue),0.00672222897180557
+S2 aqueous,PFOA: Post-precip liquid retention,-0.003688485256721213
+S2 aqueous,PFOA: FCDI Li channel,-0.003601085820002714
+S2 aqueous,PFOA: Li product diversion,0.003013195264532988
+S2 aqueous,PFOA: Capture,0.01007684691419211
+S2 aqueous,PFOA: Regeneration,0.01632878119082195
+S2 aqueous,PFOA: BDD parent conversion,0.00629426422273566
+S2 aqueous,PFNA: Dry BM retention,-0.003497433928243584
+S2 aqueous,PFNA: Dust share of non-BM,-0.002458021464145053
+S2 aqueous,PFNA: Wet water fraction,0.005261063024652657
+S2 aqueous,PFNA: Thermal parent retention,0.001374613249936533
+S2 aqueous,PFNA: Gas share of nonretained,0.005607587253518967
+S2 aqueous,PFNA: Mineral leach,0.005787650436969126
+S2 aqueous,PFNA: Oxalic leach,-0.01132433659181084
+S2 aqueous,PFNA: Citric leach (residue),-0.008551820184379548
+S2 aqueous,PFNA: Post-precip liquid retention,-0.005763235512908088
+S2 aqueous,PFNA: FCDI Li channel,-0.007725728594814321
+S2 aqueous,PFNA: Li product diversion,0.004629897671574744
+S2 aqueous,PFNA: Capture,-0.00583786402909466
+S2 aqueous,PFNA: Regeneration,-0.006378958395947395
+S2 aqueous,PFNA: BDD parent conversion,0.001896407511241019
+S2 aqueous,PFDA: Dry BM retention,0.01253828541734571
+S2 aqueous,PFDA: Dust share of non-BM,0.006710078653775196
+S2 aqueous,PFDA: Wet water fraction,-0.001264523184161308
+S2 aqueous,PFDA: Thermal parent retention,0.01288265007670662
+S2 aqueous,PFDA: Gas share of nonretained,-0.004581754463454385
+S2 aqueous,PFDA: Mineral leach,0.001944445858861114
+S2 aqueous,PFDA: Oxalic leach,-0.002178861840947154
+S2 aqueous,PFDA: Citric leach (residue),0.0154011192145028
+S2 aqueous,PFDA: Post-precip liquid retention,0.009612636670531591
+S2 aqueous,PFDA: FCDI Li channel,-0.0005100906387752264
+S2 aqueous,PFDA: Li product diversion,-0.002177478738943697
+S2 aqueous,PFDA: Capture,-0.003606754990516887
+S2 aqueous,PFDA: Regeneration,0.004585310049963275
+S2 aqueous,PFDA: BDD parent conversion,-0.00376978023792445
+S2 aqueous,PFUdA: Dry BM retention,-0.0007989667429974168
+S2 aqueous,PFUdA: Dust share of non-BM,-0.01630267673425669
+S2 aqueous,PFUdA: Wet water fraction,-0.002279625019199062
+S2 aqueous,PFUdA: Thermal parent retention,0.001155153976387885
+S2 aqueous,PFUdA: Gas share of nonretained,-0.004110405263776012
+S2 aqueous,PFUdA: Mineral leach,0.01226625598266564
+S2 aqueous,PFUdA: Oxalic leach,-0.004929859852824649
+S2 aqueous,PFUdA: Citric leach (residue),0.0016734800276837
+S2 aqueous,PFUdA: Post-precip liquid retention,-0.001492634324231586
+S2 aqueous,PFUdA: FCDI Li channel,-0.009491463838228659
+S2 aqueous,PFUdA: Li product diversion,-0.008686874289717183
+S2 aqueous,PFUdA: Capture,0.000669207640673019
+S2 aqueous,PFUdA: Regeneration,-0.01251163672477909
+S2 aqueous,PFUdA: BDD parent conversion,-0.003296637042741592
+S2 aqueous,PFDoA: Dry BM retention,-0.009375042195937605
+S2 aqueous,PFDoA: Dust share of non-BM,-0.01061533346053833
+S2 aqueous,PFDoA: Wet water fraction,0.004189996013974989
+S2 aqueous,PFDoA: Thermal parent retention,0.0008881967557204917
+S2 aqueous,PFDoA: Gas share of nonretained,-0.0001665385249163463
+S2 aqueous,PFDoA: Mineral leach,0.0008749979226874946
+S2 aqueous,PFDoA: Oxalic leach,0.001064860756162152
+S2 aqueous,PFDoA: Citric leach (residue),0.005943129305857823
+S2 aqueous,PFDoA: Post-precip liquid retention,0.00482265655955664
+S2 aqueous,PFDoA: FCDI Li channel,0.007109843743274609
+S2 aqueous,PFDoA: Li product diversion,-0.004924902996312257
+S2 aqueous,PFDoA: Capture,-0.001851547060628867
+S2 aqueous,PFDoA: Regeneration,0.001701071774752679
+S2 aqueous,PFDoA: BDD parent conversion,0.007411409976528524
+S2 aqueous,PFTrDA: Dry BM retention,-0.002001473883503684
+S2 aqueous,PFTrDA: Dust share of non-BM,0.004040028064100069
+S2 aqueous,PFTrDA: Wet water fraction,-0.00937108435142771
+S2 aqueous,PFTrDA: Thermal parent retention,0.009045704034114258
+S2 aqueous,PFTrDA: Gas share of nonretained,-0.005352903707882258
+S2 aqueous,PFTrDA: Mineral leach,-0.01430489684076224
+S2 aqueous,PFTrDA: Oxalic leach,0.00928217719570544
+S2 aqueous,PFTrDA: Citric leach (residue),-0.006067165708667913
+S2 aqueous,PFTrDA: Post-precip liquid retention,-0.01215095480437739
+S2 aqueous,PFTrDA: FCDI Li channel,0.006513193634782984
+S2 aqueous,PFTrDA: Li product diversion,-0.007797398837993496
+S2 aqueous,PFTrDA: Capture,0.001433525618083814
+S2 aqueous,PFTrDA: Regeneration,0.005403529839008823
+S2 aqueous,PFTrDA: BDD parent conversion,-0.0002419031916047579
+S2 aqueous,TFMS: Dry BM retention,0.00763823245159558
+S2 aqueous,TFMS: Dust share of non-BM,-0.0002172557750431394
+S2 aqueous,TFMS: Wet water fraction,0.01259510333698776
+S2 aqueous,TFMS: Thermal parent retention,0.01154456953536142
+S2 aqueous,TFMS: Gas share of nonretained,0.00812360857130902
+S2 aqueous,TFMS: Mineral leach,0.007527645389319112
+S2 aqueous,TFMS: Oxalic leach,-0.003052543942631359
+S2 aqueous,TFMS: Citric leach (residue),0.003731936803829842
+S2 aqueous,TFMS: Post-precip liquid retention,0.004975885684939714
+S2 aqueous,TFMS: FCDI Li channel,-0.006609192838522981
+S2 aqueous,TFMS: Li product diversion,-0.009213622428534055
+S2 aqueous,TFMS: Capture,-0.004608380702520951
+S2 aqueous,TFMS: Regeneration,-0.0008772605001931512
+S2 aqueous,TFMS: BDD parent conversion,-0.008472500286181248
+S2 aqueous,PFBS: Dry BM retention,0.003677274969193187
+S2 aqueous,PFBS: Dust share of non-BM,-0.001698730973746827
+S2 aqueous,PFBS: Wet water fraction,-0.01761130491802826
+S2 aqueous,PFBS: Thermal parent retention,-0.006768684940921712
+S2 aqueous,PFBS: Gas share of nonretained,-0.01133200523983001
+S2 aqueous,PFBS: Mineral leach,0.01768075028320187
+S2 aqueous,PFBS: Oxalic leach,0.004048443577121108
+S2 aqueous,PFBS: Citric leach (residue),-0.003642391452105978
+S2 aqueous,PFBS: Post-precip liquid retention,0.002724254310810636
+S2 aqueous,PFBS: FCDI Li channel,-0.005637705854094263
+S2 aqueous,PFBS: Li product diversion,0.005739229733348073
+S2 aqueous,PFBS: Capture,-0.00942489680056224
+S2 aqueous,PFBS: Regeneration,-0.005461696596154241
+S2 aqueous,PFBS: BDD parent conversion,0.00259094410097736
+S2 aqueous,PFHxS: Dry BM retention,-0.0004650702596626756
+S2 aqueous,PFHxS: Dust share of non-BM,0.0003247481483118704
+S2 aqueous,PFHxS: Wet water fraction,-6.728718166821794e-05
+S2 aqueous,PFHxS: Thermal parent retention,-0.01118526157746315
+S2 aqueous,PFHxS: Gas share of nonretained,-0.009129095967322738
+S2 aqueous,PFHxS: Mineral leach,0.005409986236524965
+S2 aqueous,PFHxS: Oxalic leach,-0.004587832061469579
+S2 aqueous,PFHxS: Citric leach (residue),0.008738478912846195
+S2 aqueous,PFHxS: Post-precip liquid retention,0.007488345567720862
+S2 aqueous,PFHxS: FCDI Li channel,0.0006223482600558706
+S2 aqueous,PFHxS: Li product diversion,-0.00381703208454258
+S2 aqueous,PFHxS: Capture,0.004390037380975093
+S2 aqueous,PFHxS: Regeneration,0.0009389178968472946
+S2 aqueous,PFHxS: BDD parent conversion,0.008728409733821023
+S2 aqueous,PFHpS: Dry BM retention,-0.002476914630192286
+S2 aqueous,PFHpS: Dust share of non-BM,0.001422629249056573
+S2 aqueous,PFHpS: Wet water fraction,-0.005586150264465375
+S2 aqueous,PFHpS: Thermal parent retention,-0.01175203686838009
+S2 aqueous,PFHpS: Gas share of nonretained,0.0003722146299305365
+S2 aqueous,PFHpS: Mineral leach,-0.01304878610362196
+S2 aqueous,PFHpS: Oxalic leach,-0.007830035782575087
+S2 aqueous,PFHpS: Citric leach (residue),0.02133636404934091
+S2 aqueous,PFHpS: Post-precip liquid retention,0.0021160801312902
+S2 aqueous,PFHpS: FCDI Li channel,-0.001903981692259954
+S2 aqueous,PFHpS: Li product diversion,-0.01138442679596106
+S2 aqueous,PFHpS: Capture,-0.01108293764920734
+S2 aqueous,PFHpS: Regeneration,-0.002294379827735949
+S2 aqueous,PFHpS: BDD parent conversion,0.006913083746282708
+S2 aqueous,PFOS: Dry BM retention,-0.001305364389263411
+S2 aqueous,PFOS: Dust share of non-BM,0.008825729398064322
+S2 aqueous,PFOS: Wet water fraction,-0.002544981867362454
+S2 aqueous,PFOS: Thermal parent retention,0.004450799015126997
+S2 aqueous,PFOS: Gas share of nonretained,-0.006040730280101825
+S2 aqueous,PFOS: Mineral leach,-0.01921990639054976
+S2 aqueous,PFOS: Oxalic leach,-0.009468451364671126
+S2 aqueous,PFOS: Citric leach (residue),-0.0006334544745836362
+S2 aqueous,PFOS: Post-precip liquid retention,-0.007679719795199298
+S2 aqueous,PFOS: FCDI Li channel,0.007814806078537014
+S2 aqueous,PFOS: Li product diversion,-0.00499557633648894
+S2 aqueous,PFOS: Capture,-0.01143584470208961
+S2 aqueous,PFOS: Regeneration,0.005302838362257095
+S2 aqueous,PFOS: BDD parent conversion,-0.002640296979600742
+S2 aqueous,TfNH2: Dry BM retention,-0.004481705852204265
+S2 aqueous,TfNH2: Dust share of non-BM,-0.002036648883591622
+S2 aqueous,TfNH2: Wet water fraction,0.007475894933189736
+S2 aqueous,TfNH2: Thermal parent retention,0.0007793101804482753
+S2 aqueous,TfNH2: Gas share of nonretained,0.003698966578747416
+S2 aqueous,TfNH2: Mineral leach,0.004803069075007672
+S2 aqueous,TfNH2: Oxalic leach,0.005338995599847489
+S2 aqueous,TfNH2: Citric leach (residue),-0.005673689778684225
+S2 aqueous,TfNH2: Post-precip liquid retention,-5.688186464220466e-05
+S2 aqueous,TfNH2: FCDI Li channel,-0.001867513620168784
+S2 aqueous,TfNH2: Li product diversion,-0.001852758796631897
+S2 aqueous,TfNH2: Capture,0.006169418010423543
+S2 aqueous,TfNH2: Regeneration,0.004774888031937219
+S2 aqueous,TfNH2: BDD parent conversion,0.009326283510815707
+S2 aqueous,FOSA: Dry BM retention,-0.003924730214311825
+S2 aqueous,FOSA: Dust share of non-BM,-0.0204383628960959
+S2 aqueous,FOSA: Wet water fraction,0.01178050865045127
+S2 aqueous,FOSA: Thermal parent retention,-0.007879794319699485
+S2 aqueous,FOSA: Gas share of nonretained,0.003250065651625163
+S2 aqueous,FOSA: Mineral leach,-0.006092029332230072
+S2 aqueous,FOSA: Oxalic leach,-0.006078201168195503
+S2 aqueous,FOSA: Citric leach (residue),-0.0014472801141182
+S2 aqueous,FOSA: Post-precip liquid retention,-0.004245734307114335
+S2 aqueous,FOSA: FCDI Li channel,0.004888871820222179
+S2 aqueous,FOSA: Li product diversion,-0.006725032836312581
+S2 aqueous,FOSA: Capture,-0.003676371960190929
+S2 aqueous,FOSA: Regeneration,-0.001655454473638636
+S2 aqueous,FOSA: BDD parent conversion,-0.004930655532326638
+S2 aqueous,bis-FMeSI: Dry BM retention,0.006746802402367006
+S2 aqueous,bis-FMeSI: Dust share of non-BM,-0.01231025017877562
+S2 aqueous,bis-FMeSI: Wet water fraction,-0.00633310034783275
+S2 aqueous,bis-FMeSI: Thermal parent retention,0.6399465633923663
+S2 aqueous,bis-FMeSI: Gas share of nonretained,-0.0006419345476048363
+S2 aqueous,bis-FMeSI: Mineral leach,0.07754370136985923
+S2 aqueous,bis-FMeSI: Oxalic leach,0.003284348031710869
+S2 aqueous,bis-FMeSI: Citric leach (residue),-0.005053122269132805
+S2 aqueous,bis-FMeSI: FCDI Li channel,0.007186346698465865
+S2 aqueous,bis-FMeSI: Li product diversion,-0.002044246835110617
+S2 aqueous,bis-FMeSI: Capture,-0.00918778040746945
+S2 aqueous,bis-FMeSI: Regeneration,-0.0001403206188508015
+S2 aqueous,bis-FMeSI: BDD parent conversion,-0.001073408986183522
+S2 aqueous,bis-FEtSI: Dry BM retention,-0.005322069173805172
+S2 aqueous,bis-FEtSI: Dust share of non-BM,0.0070321204225803
+S2 aqueous,bis-FEtSI: Wet water fraction,0.004735520437338801
+S2 aqueous,bis-FEtSI: Thermal parent retention,0.006663288121658219
+S2 aqueous,bis-FEtSI: Gas share of nonretained,0.0006611379646528448
+S2 aqueous,bis-FEtSI: Mineral leach,-0.009136021513840051
+S2 aqueous,bis-FEtSI: Oxalic leach,-0.007044348175110869
+S2 aqueous,bis-FEtSI: Citric leach (residue),-0.008969205557923013
+S2 aqueous,bis-FEtSI: FCDI Li channel,0.002032833524082083
+S2 aqueous,bis-FEtSI: Li product diversion,-0.007197011626492528
+S2 aqueous,bis-FEtSI: Capture,-0.007585182077462954
+S2 aqueous,bis-FEtSI: Regeneration,-0.006830478990576197
+S2 aqueous,bis-FEtSI: BDD parent conversion,-0.008234351557085877
+S2 aqueous,TFA: Dry BM retention,0.01249298567523246
+S2 aqueous,TFA: Dust share of non-BM,-0.008413198786532995
+S2 aqueous,TFA: Wet water fraction,0.005563444632408611
+S2 aqueous,TFA: Thermal parent retention,0.004342922275857305
+S2 aqueous,TFA: Gas share of nonretained,0.002012544525531361
+S2 aqueous,TFA: Mineral leach,-0.01339963055599908
+S2 aqueous,TFA: Oxalic leach,0.007267002178667504
+S2 aqueous,TFA: Citric leach (residue),0.0002903394622258486
+S2 aqueous,TFA: Post-precip liquid retention,-0.003756436498891091
+S2 aqueous,TFA: FCDI Li channel,0.002673002460682506
+S2 aqueous,TFA: Li product diversion,0.01064804714962012
+S2 aqueous,TFA: Capture,0.007279630828699076
+S2 aqueous,TFA: Regeneration,-0.001014073240035183
+S2 aqueous,TFA: BDD parent conversion,-0.006562563565406408
+S2 aqueous,PFBA: feed concentration,-0.01184859522712149
+S2 aqueous,PFHxA: feed concentration,0.006203333520508333
+S2 aqueous,PFHpA: feed concentration,0.001670311870175779
+S2 aqueous,PFOA: feed concentration,0.007160740183401849
+S2 aqueous,PFNA: feed concentration,0.006049152943622882
+S2 aqueous,PFDA: feed concentration,0.001707736948269342
+S2 aqueous,PFUdA: feed concentration,0.007902667741756669
+S2 aqueous,PFDoA: feed concentration,-0.01024991710362479
+S2 aqueous,PFTrDA: feed concentration,-0.002088601494721503
+S2 aqueous,TFMS: feed concentration,0.01730869555327174
+S2 aqueous,PFBS: feed concentration,-0.01373740949984352
+S2 aqueous,PFHxS: feed concentration,-0.001572967652432419
+S2 aqueous,PFHpS: feed concentration,0.004737322981343307
+S2 aqueous,PFOS: feed concentration,-0.001281305568203264
+S2 aqueous,TfNH2: feed concentration,0.01493663473784159
+S2 aqueous,FOSA: feed concentration,-0.01225558062213895
+S2 aqueous,bis-FMeSI: feed concentration,0.6520170833905427
+S2 aqueous,bis-FEtSI: feed concentration,0.01446791568466979
+S2 aqueous,TFA: feed concentration,0.005003473203508682
+S2 aqueous,bis-FMeSI: final liquid volume ratio V/V0,0.254793211562483
+S2 aqueous,bis-FEtSI: final liquid volume ratio V/V0,-0.0008997261817493152
+S2 aqueous,Black-mass yield (kg/kg LIB),0.1496973550012434
+S2 aqueous,Thermal TFA + precursor formation (g/t BM),0.01326062869815157
+S3 aqueous,PFBA: Dry BM retention,-0.003915996330789991
+S3 aqueous,PFBA: Dust share of non-BM,-0.006510829388777072
+S3 aqueous,PFBA: Wet water fraction,-0.009330107466825267
+S3 aqueous,PFBA: Thermal parent retention,0.001333277155833193
+S3 aqueous,PFBA: Gas share of nonretained,0.009940623405851558
+S3 aqueous,PFBA: Mineral leach,0.003836915438092288
+S3 aqueous,PFBA: Oxalic leach,0.001700323105250808
+S3 aqueous,PFBA: Citric leach (residue),-0.003434565920586414
+S3 aqueous,PFBA: Post-precip liquid retention,0.01033168395932921
+S3 aqueous,PFBA: FCDI Li channel,-0.006401211167503027
+S3 aqueous,PFBA: Li product diversion,0.001149666089874165
+S3 aqueous,PFBA: Capture,-0.004927565440818913
+S3 aqueous,PFBA: Regeneration,-0.003208210793020527
+S3 aqueous,PFBA: BDD parent conversion,-0.009100631659751578
+S3 aqueous,PFHxA: Dry BM retention,-0.00264432410161081
+S3 aqueous,PFHxA: Dust share of non-BM,-0.003926566640316416
+S3 aqueous,PFHxA: Wet water fraction,-0.0009410170103525424
+S3 aqueous,PFHxA: Thermal parent retention,-0.0009074441407686103
+S3 aqueous,PFHxA: Gas share of nonretained,-0.005256458242141144
+S3 aqueous,PFHxA: Mineral leach,-0.001519223390298058
+S3 aqueous,PFHxA: Oxalic leach,-0.0007630779064076946
+S3 aqueous,PFHxA: Citric leach (residue),-0.007019455846048638
+S3 aqueous,PFHxA: Post-precip liquid retention,-0.004219733122549332
+S3 aqueous,PFHxA: FCDI Li channel,-0.005949725534874313
+S3 aqueous,PFHxA: Li product diversion,0.0003476567063691417
+S3 aqueous,PFHxA: Capture,0.00912354412530886
+S3 aqueous,PFHxA: Regeneration,-0.004656178579140445
+S3 aqueous,PFHxA: BDD parent conversion,0.005579395563448488
+S3 aqueous,PFHpA: Dry BM retention,-0.01118696605596741
+S3 aqueous,PFHpA: Dust share of non-BM,-0.004901212983253031
+S3 aqueous,PFHpA: Wet water fraction,-0.0008031471095078677
+S3 aqueous,PFHpA: Thermal parent retention,0.0009066906217667264
+S3 aqueous,PFHpA: Gas share of nonretained,0.007835442501088604
+S3 aqueous,PFHpA: Mineral leach,-0.002453512807633781
+S3 aqueous,PFHpA: Oxalic leach,-0.01209559839173899
+S3 aqueous,PFHpA: Citric leach (residue),-0.0123045210142613
+S3 aqueous,PFHpA: Post-precip liquid retention,-0.002644793100611982
+S3 aqueous,PFHpA: FCDI Li channel,-0.0003566323043915807
+S3 aqueous,PFHpA: Li product diversion,-0.00879264834098162
+S3 aqueous,PFHpA: Capture,-0.00515871272789678
+S3 aqueous,PFHpA: Regeneration,-0.003183212946458032
+S3 aqueous,PFHpA: BDD parent conversion,0.01109663099924157
+S3 aqueous,PFOA: Dry BM retention,0.004802700789006751
+S3 aqueous,PFOA: Dust share of non-BM,0.008373117352432792
+S3 aqueous,PFOA: Wet water fraction,-0.005658396020145989
+S3 aqueous,PFOA: Thermal parent retention,-0.0002765059176912647
+S3 aqueous,PFOA: Gas share of nonretained,0.003615774015039435
+S3 aqueous,PFOA: Mineral leach,0.00207189184867973
+S3 aqueous,PFOA: Oxalic leach,-0.01062268607655671
+S3 aqueous,PFOA: Citric leach (residue),0.0007790335414475839
+S3 aqueous,PFOA: Post-precip liquid retention,-0.003644543559111358
+S3 aqueous,PFOA: FCDI Li channel,-0.001676250274190626
+S3 aqueous,PFOA: Li product diversion,0.005264980133662449
+S3 aqueous,PFOA: Capture,0.00897933221844833
+S3 aqueous,PFOA: Regeneration,0.01529011745172529
+S3 aqueous,PFOA: BDD parent conversion,0.007483356872208391
+S3 aqueous,PFNA: Dry BM retention,-0.003564084671910211
+S3 aqueous,PFNA: Dust share of non-BM,-0.005524254355810635
+S3 aqueous,PFNA: Wet water fraction,0.006902741759256854
+S3 aqueous,PFNA: Thermal parent retention,0.006795219322988048
+S3 aqueous,PFNA: Gas share of nonretained,0.000616821196542053
+S3 aqueous,PFNA: Mineral leach,0.00860444433951111
+S3 aqueous,PFNA: Oxalic leach,-0.006665574825163937
+S3 aqueous,PFNA: Citric leach (residue),-0.01059880943799702
+S3 aqueous,PFNA: Post-precip liquid retention,-0.00235302817038257
+S3 aqueous,PFNA: FCDI Li channel,-0.002112831051782077
+S3 aqueous,PFNA: Li product diversion,0.002505110931262777
+S3 aqueous,PFNA: Capture,-0.006877195956692989
+S3 aqueous,PFNA: Regeneration,0.0001256807283142018
+S3 aqueous,PFNA: BDD parent conversion,0.006099920913249801
+S3 aqueous,PFDA: Dry BM retention,0.01547383375018458
+S3 aqueous,PFDA: Dust share of non-BM,0.00770035676975089
+S3 aqueous,PFDA: Wet water fraction,0.001862956848157392
+S3 aqueous,PFDA: Thermal parent retention,0.00972806899232017
+S3 aqueous,PFDA: Gas share of nonretained,-0.002755513995888784
+S3 aqueous,PFDA: Mineral leach,0.001689204716723012
+S3 aqueous,PFDA: Oxalic leach,-0.007225125928562813
+S3 aqueous,PFDA: Citric leach (residue),0.01606603956116509
+S3 aqueous,PFDA: Post-precip liquid retention,0.008170751109926877
+S3 aqueous,PFDA: FCDI Li channel,-0.0006676505101691261
+S3 aqueous,PFDA: Li product diversion,-0.0006937790492344475
+S3 aqueous,PFDA: Capture,0.003680979213202447
+S3 aqueous,PFDA: Regeneration,0.001701814892754537
+S3 aqueous,PFDA: BDD parent conversion,0.004106746441266865
+S3 aqueous,PFUdA: Dry BM retention,-0.001632732362581831
+S3 aqueous,PFUdA: Dust share of non-BM,-0.01855592309238981
+S3 aqueous,PFUdA: Wet water fraction,0.004711410013278524
+S3 aqueous,PFUdA: Thermal parent retention,-0.002338240915345602
+S3 aqueous,PFUdA: Gas share of nonretained,-0.008139662282349155
+S3 aqueous,PFUdA: Mineral leach,0.01169093716872734
+S3 aqueous,PFUdA: Oxalic leach,-0.004110382346775955
+S3 aqueous,PFUdA: Citric leach (residue),6.852282017130705e-06
+S3 aqueous,PFUdA: Post-precip liquid retention,0.002716926563292316
+S3 aqueous,PFUdA: FCDI Li channel,-0.01219025803697564
+S3 aqueous,PFUdA: Li product diversion,-0.01005464617913661
+S3 aqueous,PFUdA: Capture,-0.003365162559912906
+S3 aqueous,PFUdA: Regeneration,-0.00942605611306514
+S3 aqueous,PFUdA: BDD parent conversion,-0.01368939358772348
+S3 aqueous,PFDoA: Dry BM retention,-0.01054576502636441
+S3 aqueous,PFDoA: Dust share of non-BM,-0.007924459920311148
+S3 aqueous,PFDoA: Wet water fraction,-0.0009241494998103736
+S3 aqueous,PFDoA: Thermal parent retention,-0.00435563636588909
+S3 aqueous,PFDoA: Gas share of nonretained,0.001264277188660693
+S3 aqueous,PFDoA: Mineral leach,-0.001868385031670962
+S3 aqueous,PFDoA: Oxalic leach,0.009010566343526415
+S3 aqueous,PFDoA: Citric leach (residue),0.00872714829381787
+S3 aqueous,PFDoA: Post-precip liquid retention,-4.964202912410506e-05
+S3 aqueous,PFDoA: FCDI Li channel,0.007546255736365639
+S3 aqueous,PFDoA: Li product diversion,-0.0008326264010815659
+S3 aqueous,PFDoA: Capture,-0.006000230490000575
+S3 aqueous,PFDoA: Regeneration,0.008163114902407786
+S3 aqueous,PFDoA: BDD parent conversion,0.01334190628085477
+S3 aqueous,PFTrDA: Dry BM retention,-0.00157788806194472
+S3 aqueous,PFTrDA: Dust share of non-BM,0.00473144788032862
+S3 aqueous,PFTrDA: Wet water fraction,-0.001092443419231108
+S3 aqueous,PFTrDA: Thermal parent retention,0.008542421886356052
+S3 aqueous,PFTrDA: Gas share of nonretained,-0.009869406090673513
+S3 aqueous,PFTrDA: Mineral leach,-0.006749608848374021
+S3 aqueous,PFTrDA: Oxalic leach,0.001862359410155898
+S3 aqueous,PFTrDA: Citric leach (residue),0.000846673253116683
+S3 aqueous,PFTrDA: Post-precip liquid retention,-0.008770747998926869
+S3 aqueous,PFTrDA: FCDI Li channel,0.006390275781975689
+S3 aqueous,PFTrDA: Li product diversion,0.0001312788618281971
+S3 aqueous,PFTrDA: Capture,0.0003210563288026408
+S3 aqueous,PFTrDA: Regeneration,0.009324241658310603
+S3 aqueous,PFTrDA: BDD parent conversion,-0.006110883426277208
+S3 aqueous,TFMS: Dry BM retention,0.006369358358423395
+S3 aqueous,TFMS: Dust share of non-BM,-0.0069020402122551
+S3 aqueous,TFMS: Wet water fraction,0.01859190143397975
+S3 aqueous,TFMS: Thermal parent retention,0.003450767644126919
+S3 aqueous,TFMS: Gas share of nonretained,0.009083822338709555
+S3 aqueous,TFMS: Mineral leach,0.006412829309532072
+S3 aqueous,TFMS: Oxalic leach,-0.01077555840293889
+S3 aqueous,TFMS: Citric leach (residue),0.006003417355508542
+S3 aqueous,TFMS: Post-precip liquid retention,0.004444523898611308
+S3 aqueous,TFMS: FCDI Li channel,-0.004932076756830191
+S3 aqueous,TFMS: Li product diversion,-0.01757205523993013
+S3 aqueous,TFMS: Capture,-0.00227514001618785
+S3 aqueous,TFMS: Regeneration,0.0007901457319753642
+S3 aqueous,TFMS: BDD parent conversion,-0.003042933147107333
+S3 aqueous,PFBS: Dry BM retention,0.00605037225162593
+S3 aqueous,PFBS: Dust share of non-BM,-0.006943995564859988
+S3 aqueous,PFBS: Wet water fraction,-0.002353815970384539
+S3 aqueous,PFBS: Thermal parent retention,0.002491997899729994
+S3 aqueous,PFBS: Gas share of nonretained,-0.006801919352004798
+S3 aqueous,PFBS: Mineral leach,0.01502327496155819
+S3 aqueous,PFBS: Oxalic leach,0.004397931189494827
+S3 aqueous,PFBS: Citric leach (residue),-0.002143689158359223
+S3 aqueous,PFBS: Post-precip liquid retention,0.009476120354690299
+S3 aqueous,PFBS: FCDI Li channel,-0.003287070408717675
+S3 aqueous,PFBS: Li product diversion,-0.002957753944394385
+S3 aqueous,PFBS: Capture,-0.01264010659360027
+S3 aqueous,PFBS: Regeneration,-0.01077413227043533
+S3 aqueous,PFBS: BDD parent conversion,0.003841397505603493
+S3 aqueous,PFHxS: Dry BM retention,-0.002533134445832836
+S3 aqueous,PFHxS: Dust share of non-BM,0.002887175102717938
+S3 aqueous,PFHxS: Wet water fraction,0.003535144036337859
+S3 aqueous,PFHxS: Thermal parent retention,-0.008207730659519324
+S3 aqueous,PFHxS: Gas share of nonretained,-0.009152871597382178
+S3 aqueous,PFHxS: Mineral leach,0.006643346968608366
+S3 aqueous,PFHxS: Oxalic leach,-0.003824436867561092
+S3 aqueous,PFHxS: Citric leach (residue),0.0008351979260879947
+S3 aqueous,PFHxS: Post-precip liquid retention,0.007922416374306039
+S3 aqueous,PFHxS: FCDI Li channel,0.008075647541189118
+S3 aqueous,PFHxS: Li product diversion,-0.009303917357259791
+S3 aqueous,PFHxS: Capture,-0.004058331439145828
+S3 aqueous,PFHxS: Regeneration,-0.002225559398563898
+S3 aqueous,PFHxS: BDD parent conversion,0.01095470020088675
+S3 aqueous,PFHpS: Dry BM retention,-0.001865717221664293
+S3 aqueous,PFHpS: Dust share of non-BM,-0.001761626896404067
+S3 aqueous,PFHpS: Wet water fraction,-0.007012125419530313
+S3 aqueous,PFHpS: Thermal parent retention,-0.01364685458811713
+S3 aqueous,PFHpS: Gas share of nonretained,0.0020137601690344
+S3 aqueous,PFHpS: Mineral leach,-0.005355939905889849
+S3 aqueous,PFHpS: Oxalic leach,-0.003653590885633976
+S3 aqueous,PFHpS: Citric leach (residue),0.008163808439409519
+S3 aqueous,PFHpS: Post-precip liquid retention,-0.0002346777095866942
+S3 aqueous,PFHpS: FCDI Li channel,-0.005127988743819971
+S3 aqueous,PFHpS: Li product diversion,-0.007720609783301523
+S3 aqueous,PFHpS: Capture,-0.00945445288463613
+S3 aqueous,PFHpS: Regeneration,-0.002050243029625607
+S3 aqueous,PFHpS: BDD parent conversion,0.01055004696537512
+S3 aqueous,PFOS: Dry BM retention,0.003344163831860409
+S3 aqueous,PFOS: Dust share of non-BM,0.006122741313306853
+S3 aqueous,PFOS: Wet water fraction,-0.0050607203406518
+S3 aqueous,PFOS: Thermal parent retention,0.003977443503943608
+S3 aqueous,PFOS: Gas share of nonretained,-0.004962846931907116
+S3 aqueous,PFOS: Mineral leach,-0.01599797902899494
+S3 aqueous,PFOS: Oxalic leach,-0.006814516814036291
+S3 aqueous,PFOS: Citric leach (residue),0.00884440872711102
+S3 aqueous,PFOS: Post-precip liquid retention,-0.00992800090882
+S3 aqueous,PFOS: FCDI Li channel,0.00505975664764939
+S3 aqueous,PFOS: Li product diversion,-0.007892573233731432
+S3 aqueous,PFOS: Capture,-0.005604878144012194
+S3 aqueous,PFOS: Regeneration,-0.003662017837655043
+S3 aqueous,PFOS: BDD parent conversion,-0.007074752711686881
+S3 aqueous,TfNH2: Dry BM retention,-0.007817406403543515
+S3 aqueous,TfNH2: Dust share of non-BM,-0.005466935683667338
+S3 aqueous,TfNH2: Wet water fraction,0.009239909481599773
+S3 aqueous,TfNH2: Thermal parent retention,-0.00314219614985549
+S3 aqueous,TfNH2: Gas share of nonretained,-0.0003787449939468624
+S3 aqueous,TfNH2: Mineral leach,-0.005806220897515551
+S3 aqueous,TfNH2: Oxalic leach,-0.007911134865277834
+S3 aqueous,TfNH2: Citric leach (residue),-0.004649401148623502
+S3 aqueous,TfNH2: Post-precip liquid retention,0.001211935588529839
+S3 aqueous,TfNH2: FCDI Li channel,-0.001208535594021339
+S3 aqueous,TfNH2: Li product diversion,0.01039270786398177
+S3 aqueous,TfNH2: Capture,0.001667286934168217
+S3 aqueous,TfNH2: Regeneration,0.0009595371368988426
+S3 aqueous,TfNH2: BDD parent conversion,0.006420453934051135
+S3 aqueous,FOSA: Dry BM retention,-0.003149887078874717
+S3 aqueous,FOSA: Dust share of non-BM,-0.0232683595511709
+S3 aqueous,FOSA: Wet water fraction,0.007599055959997639
+S3 aqueous,FOSA: Thermal parent retention,-0.0103140394292851
+S3 aqueous,FOSA: Gas share of nonretained,0.001797982228494955
+S3 aqueous,FOSA: Mineral leach,0.001500165992250415
+S3 aqueous,FOSA: Oxalic leach,-0.004569265719923164
+S3 aqueous,FOSA: Citric leach (residue),-0.007531621815829053
+S3 aqueous,FOSA: Post-precip liquid retention,-0.004572813108932032
+S3 aqueous,FOSA: FCDI Li channel,0.00698458816296147
+S3 aqueous,FOSA: Li product diversion,-0.000639449656598624
+S3 aqueous,FOSA: Capture,-0.00425069597562674
+S3 aqueous,FOSA: Regeneration,-0.0004121967205304917
+S3 aqueous,FOSA: BDD parent conversion,-0.008445824100114558
+S3 aqueous,bis-FMeSI: Dry BM retention,-0.04129032837122582
+S3 aqueous,bis-FMeSI: Dust share of non-BM,-0.009097569078243922
+S3 aqueous,bis-FMeSI: Wet water fraction,0.2432664504876661
+S3 aqueous,bis-FMeSI: Thermal parent retention,0.2361820512849551
+S3 aqueous,bis-FMeSI: Gas share of nonretained,-0.003982477031456192
+S3 aqueous,bis-FMeSI: Mineral leach,0.005062493190656232
+S3 aqueous,bis-FMeSI: Oxalic leach,0.04987790376319474
+S3 aqueous,bis-FMeSI: Citric leach (residue),0.03663489672908724
+S3 aqueous,bis-FMeSI: FCDI Li channel,-0.006478670543696675
+S3 aqueous,bis-FMeSI: Li product diversion,-0.02233623561334058
+S3 aqueous,bis-FMeSI: Capture,-0.005720991770302478
+S3 aqueous,bis-FMeSI: Regeneration,-0.01060686392951716
+S3 aqueous,bis-FMeSI: BDD parent conversion,-0.001572751710931879
+S3 aqueous,bis-FEtSI: Dry BM retention,-0.004846723692116808
+S3 aqueous,bis-FEtSI: Dust share of non-BM,-0.0004993497972483744
+S3 aqueous,bis-FEtSI: Wet water fraction,0.005899306840248266
+S3 aqueous,bis-FEtSI: Thermal parent retention,0.003466384747165961
+S3 aqueous,bis-FEtSI: Gas share of nonretained,0.0020719203981798
+S3 aqueous,bis-FEtSI: Mineral leach,-0.002640354095100885
+S3 aqueous,bis-FEtSI: Oxalic leach,-0.01176735285841838
+S3 aqueous,bis-FEtSI: Citric leach (residue),-0.001903247463258118
+S3 aqueous,bis-FEtSI: FCDI Li channel,-0.005189321916973304
+S3 aqueous,bis-FEtSI: Li product diversion,-0.004318481434796202
+S3 aqueous,bis-FEtSI: Capture,-0.007581189659452973
+S3 aqueous,bis-FEtSI: Regeneration,-0.009204705980011765
+S3 aqueous,bis-FEtSI: BDD parent conversion,-0.003285393147713482
+S3 aqueous,TFA: Dry BM retention,0.007121455363303637
+S3 aqueous,TFA: Dust share of non-BM,-0.005874991183187478
+S3 aqueous,TFA: Wet water fraction,0.002735511290338778
+S3 aqueous,TFA: Thermal parent retention,0.00831165286477913
+S3 aqueous,TFA: Gas share of nonretained,-0.001441218237603045
+S3 aqueous,TFA: Mineral leach,-0.007246398774115996
+S3 aqueous,TFA: Oxalic leach,0.008107935705769839
+S3 aqueous,TFA: Citric leach (residue),0.0006368988840922471
+S3 aqueous,TFA: Post-precip liquid retention,-0.01506978848117447
+S3 aqueous,TFA: FCDI Li channel,-0.0007885338604713345
+S3 aqueous,TFA: Li product diversion,0.003078759324196898
+S3 aqueous,TFA: Capture,0.01226536975416342
+S3 aqueous,TFA: Regeneration,-0.001906181542765454
+S3 aqueous,TFA: BDD parent conversion,-0.008680002428200004
+S3 aqueous,PFBA: feed concentration,-0.009962010395405025
+S3 aqueous,PFHxA: feed concentration,0.000417965209044913
+S3 aqueous,PFHpA: feed concentration,0.002989877147974693
+S3 aqueous,PFOA: feed concentration,0.00593121662682804
+S3 aqueous,PFNA: feed concentration,0.00324010817760027
+S3 aqueous,PFDA: feed concentration,-0.003124150135810375
+S3 aqueous,PFUdA: feed concentration,0.01360864773102162
+S3 aqueous,PFDoA: feed concentration,-0.01452765018631912
+S3 aqueous,PFTrDA: feed concentration,-0.007600939055502347
+S3 aqueous,TFMS: feed concentration,0.02391805069479512
+S3 aqueous,PFBS: feed concentration,-0.01335230831438077
+S3 aqueous,PFHxS: feed concentration,-0.004256415708141039
+S3 aqueous,PFHpS: feed concentration,0.006890459280726146
+S3 aqueous,PFOS: feed concentration,0.000999680534499201
+S3 aqueous,TfNH2: feed concentration,0.01237444426293611
+S3 aqueous,FOSA: feed concentration,-0.007268471937171179
+S3 aqueous,bis-FMeSI: feed concentration,0.8968242340870604
+S3 aqueous,bis-FEtSI: feed concentration,0.01133169422232923
+S3 aqueous,TFA: feed concentration,0.004532724575331811
+S3 aqueous,bis-FMeSI: final liquid volume ratio V/V0,0.02798533617546333
+S3 aqueous,bis-FEtSI: final liquid volume ratio V/V0,-0.002744430150861075
+S3 aqueous,Black-mass yield (kg/kg LIB),0.1971014247157535
+S3 aqueous,Thermal TFA + precursor formation (g/t BM),0.01139368236448421
+S4 aqueous,PFBA: Dry BM retention,0.0007536337983840844
+S4 aqueous,PFBA: Dust share of non-BM,-0.01529477401273693
+S4 aqueous,PFBA: Wet water fraction,-0.01712851337932128
+S4 aqueous,PFBA: Thermal parent retention,0.0009663706659159265
+S4 aqueous,PFBA: Gas share of nonretained,0.004919369277298422
+S4 aqueous,PFBA: Mineral leach,0.008782641216956601
+S4 aqueous,PFBA: Oxalic leach,0.005795095512987737
+S4 aqueous,PFBA: Citric leach (residue),9.170678872926696e-05
+S4 aqueous,PFBA: Post-precip liquid retention,0.01569003078172507
+S4 aqueous,PFBA: FCDI Li channel,-0.002871592010678979
+S4 aqueous,PFBA: Li product diversion,0.00166459619966149
+S4 aqueous,PFBA: Capture,-0.002770308506425771
+S4 aqueous,PFBA: Regeneration,0.003383669864459174
+S4 aqueous,PFBA: BDD parent conversion,-0.005673468875183671
+S4 aqueous,PFHxA: Dry BM retention,0.003759700924899251
+S4 aqueous,PFHxA: Dust share of non-BM,-0.004621359319053398
+S4 aqueous,PFHxA: Wet water fraction,0.002103941751759854
+S4 aqueous,PFHxA: Thermal parent retention,-0.006776542912941355
+S4 aqueous,PFHxA: Gas share of nonretained,-0.001610845715527114
+S4 aqueous,PFHxA: Mineral leach,-0.01002056301105141
+S4 aqueous,PFHxA: Oxalic leach,-0.003575518270438795
+S4 aqueous,PFHxA: Citric leach (residue),-0.005170570454426425
+S4 aqueous,PFHxA: Post-precip liquid retention,0.0004713019886782549
+S4 aqueous,PFHxA: FCDI Li channel,0.00609599659673999
+S4 aqueous,PFHxA: Li product diversion,-0.002078999027197498
+S4 aqueous,PFHxA: Capture,0.003756547800391369
+S4 aqueous,PFHxA: Regeneration,0.0001102622327756556
+S4 aqueous,PFHxA: BDD parent conversion,0.002880625357201563
+S4 aqueous,PFHpA: Dry BM retention,-0.001082818517707046
+S4 aqueous,PFHpA: Dust share of non-BM,-0.00112224407980561
+S4 aqueous,PFHpA: Wet water fraction,0.003808126395520315
+S4 aqueous,PFHpA: Thermal parent retention,-0.005374034669935085
+S4 aqueous,PFHpA: Gas share of nonretained,0.006489439345223598
+S4 aqueous,PFHpA: Mineral leach,0.00391081200677703
+S4 aqueous,PFHpA: Oxalic leach,-0.003490610549726526
+S4 aqueous,PFHpA: Citric leach (residue),-0.007691695535729237
+S4 aqueous,PFHpA: Post-precip liquid retention,-0.001189050694472627
+S4 aqueous,PFHpA: FCDI Li channel,-0.005919571246298928
+S4 aqueous,PFHpA: Li product diversion,-0.008325108902812772
+S4 aqueous,PFHpA: Capture,-0.007245219484613047
+S4 aqueous,PFHpA: Regeneration,-0.004268838649672096
+S4 aqueous,PFHpA: BDD parent conversion,0.006379222769448056
+S4 aqueous,PFOA: Dry BM retention,0.007150618591376546
+S4 aqueous,PFOA: Dust share of non-BM,0.004487319729718299
+S4 aqueous,PFOA: Wet water fraction,-0.006336891485342228
+S4 aqueous,PFOA: Thermal parent retention,-0.002506794316766985
+S4 aqueous,PFOA: Gas share of nonretained,0.00473819675384549
+S4 aqueous,PFOA: Mineral leach,0.00418552442696381
+S4 aqueous,PFOA: Oxalic leach,0.001234330251085826
+S4 aqueous,PFOA: Citric leach (residue),0.002200057496500144
+S4 aqueous,PFOA: Post-precip liquid retention,-0.003512305696280764
+S4 aqueous,PFOA: FCDI Li channel,0.001192445405981113
+S4 aqueous,PFOA: Li product diversion,0.002855418233638545
+S4 aqueous,PFOA: Capture,0.01224901757612254
+S4 aqueous,PFOA: Regeneration,0.01955816739689542
+S4 aqueous,PFOA: BDD parent conversion,0.006266710280166775
+S4 aqueous,PFNA: Dry BM retention,-0.003749837257874593
+S4 aqueous,PFNA: Dust share of non-BM,-0.006905294862763236
+S4 aqueous,PFNA: Wet water fraction,0.01348396506070991
+S4 aqueous,PFNA: Thermal parent retention,0.01050049642425124
+S4 aqueous,PFNA: Gas share of nonretained,0.004014470134036175
+S4 aqueous,PFNA: Mineral leach,0.009277299099693246
+S4 aqueous,PFNA: Oxalic leach,-0.008689809656224522
+S4 aqueous,PFNA: Citric leach (residue),-0.0009377875718444687
+S4 aqueous,PFNA: Post-precip liquid retention,-0.01076069048390173
+S4 aqueous,PFNA: FCDI Li channel,-0.007154593889886483
+S4 aqueous,PFNA: Li product diversion,0.001047534661118836
+S4 aqueous,PFNA: Capture,-0.001774719601436798
+S4 aqueous,PFNA: Regeneration,-0.00032701200081753
+S4 aqueous,PFNA: BDD parent conversion,-0.001692143591730359
+S4 aqueous,PFDA: Dry BM retention,0.0163605609229014
+S4 aqueous,PFDA: Dust share of non-BM,0.003894954825737386
+S4 aqueous,PFDA: Wet water fraction,0.001125030503812576
+S4 aqueous,PFDA: Thermal parent retention,0.01113130962532827
+S4 aqueous,PFDA: Gas share of nonretained,-0.01640852321602131
+S4 aqueous,PFDA: Mineral leach,0.006030750567076875
+S4 aqueous,PFDA: Oxalic leach,-0.005749425159873562
+S4 aqueous,PFDA: Citric leach (residue),-0.0008143638680359096
+S4 aqueous,PFDA: Post-precip liquid retention,0.009845373662113433
+S4 aqueous,PFDA: FCDI Li channel,-0.0009534983678837458
+S4 aqueous,PFDA: Li product diversion,-0.002764085333410213
+S4 aqueous,PFDA: Capture,-0.001228775653571939
+S4 aqueous,PFDA: Regeneration,0.008639348019598368
+S4 aqueous,PFDA: BDD parent conversion,0.009165618729414045
+S4 aqueous,PFUdA: Dry BM retention,-0.002329552496823881
+S4 aqueous,PFUdA: Dust share of non-BM,-0.0156482398906206
+S4 aqueous,PFUdA: Wet water fraction,0.001747302254868255
+S4 aqueous,PFUdA: Thermal parent retention,0.006238405883096014
+S4 aqueous,PFUdA: Gas share of nonretained,-0.003477427552193568
+S4 aqueous,PFUdA: Mineral leach,0.01058307461495768
+S4 aqueous,PFUdA: Oxalic leach,-0.004524586496311465
+S4 aqueous,PFUdA: Citric leach (residue),-5.218407913046019e-05
+S4 aqueous,PFUdA: Post-precip liquid retention,-0.00289739197924348
+S4 aqueous,PFUdA: FCDI Li channel,-0.01990807562427019
+S4 aqueous,PFUdA: Li product diversion,0.0002072161250180402
+S4 aqueous,PFUdA: Capture,-0.0008490860991227151
+S4 aqueous,PFUdA: Regeneration,-0.003009705415524263
+S4 aqueous,PFUdA: BDD parent conversion,-0.009665233644163083
+S4 aqueous,PFDoA: Dry BM retention,-0.004668852956672132
+S4 aqueous,PFDoA: Dust share of non-BM,-0.01300330344400826
+S4 aqueous,PFDoA: Wet water fraction,-0.003522755630806889
+S4 aqueous,PFDoA: Thermal parent retention,-0.00448403661671009
+S4 aqueous,PFDoA: Gas share of nonretained,0.005296835158242087
+S4 aqueous,PFDoA: Mineral leach,-0.006112270689280675
+S4 aqueous,PFDoA: Oxalic leach,0.009487182983717956
+S4 aqueous,PFDoA: Citric leach (residue),-0.001531990935829977
+S4 aqueous,PFDoA: Post-precip liquid retention,-0.001219477836048694
+S4 aqueous,PFDoA: FCDI Li channel,0.01376955715042389
+S4 aqueous,PFDoA: Li product diversion,-0.007499745735749364
+S4 aqueous,PFDoA: Capture,-0.004327534878318837
+S4 aqueous,PFDoA: Regeneration,0.01279809276949523
+S4 aqueous,PFDoA: BDD parent conversion,0.01888137717820344
+S4 aqueous,PFTrDA: Dry BM retention,-0.0001456421733641054
+S4 aqueous,PFTrDA: Dust share of non-BM,0.004433472917083682
+S4 aqueous,PFTrDA: Wet water fraction,-0.005559145084897863
+S4 aqueous,PFTrDA: Thermal parent retention,0.003995622152489054
+S4 aqueous,PFTrDA: Gas share of nonretained,-0.004550117904875294
+S4 aqueous,PFTrDA: Mineral leach,-0.0002775278511938196
+S4 aqueous,PFTrDA: Oxalic leach,-0.0003510628823776571
+S4 aqueous,PFTrDA: Citric leach (residue),0.0004216274245540685
+S4 aqueous,PFTrDA: Post-precip liquid retention,-0.009641157300102891
+S4 aqueous,PFTrDA: FCDI Li channel,0.002868518671171297
+S4 aqueous,PFTrDA: Li product diversion,-0.00881243228203108
+S4 aqueous,PFTrDA: Capture,0.004327534189818834
+S4 aqueous,PFTrDA: Regeneration,0.01363663496209159
+S4 aqueous,PFTrDA: BDD parent conversion,0.001183541384958853
+S4 aqueous,TFMS: Dry BM retention,0.001322459814306149
+S4 aqueous,TFMS: Dust share of non-BM,-0.00179514027748785
+S4 aqueous,TFMS: Wet water fraction,0.0119704811234262
+S4 aqueous,TFMS: Thermal parent retention,7.299590568248975e-05
+S4 aqueous,TFMS: Gas share of nonretained,0.006046369297615922
+S4 aqueous,TFMS: Mineral leach,0.01421118131352795
+S4 aqueous,TFMS: Oxalic leach,-0.00949531753923829
+S4 aqueous,TFMS: Citric leach (residue),0.001447384950618462
+S4 aqueous,TFMS: Post-precip liquid retention,0.007713269816783173
+S4 aqueous,TFMS: FCDI Li channel,5.978027414945067e-05
+S4 aqueous,TFMS: Li product diversion,-0.01689701630124254
+S4 aqueous,TFMS: Capture,-0.01089998203224995
+S4 aqueous,TFMS: Regeneration,0.008761408728903521
+S4 aqueous,TFMS: BDD parent conversion,-0.006391869176479673
+S4 aqueous,PFBS: Dry BM retention,0.00550603262126508
+S4 aqueous,PFBS: Dust share of non-BM,0.002593578019983945
+S4 aqueous,PFBS: Wet water fraction,-0.0001643455084108637
+S4 aqueous,PFBS: Thermal parent retention,-0.003673628850184072
+S4 aqueous,PFBS: Gas share of nonretained,-0.001761701848404254
+S4 aqueous,PFBS: Mineral leach,0.01518817079897043
+S4 aqueous,PFBS: Oxalic leach,-2.333633555834084e-05
+S4 aqueous,PFBS: Citric leach (residue),-0.007461758123154394
+S4 aqueous,PFBS: Post-precip liquid retention,0.009352681400381702
+S4 aqueous,PFBS: FCDI Li channel,0.002446563153116407
+S4 aqueous,PFBS: Li product diversion,-3.38955645847389e-05
+S4 aqueous,PFBS: Capture,-0.009437497177093742
+S4 aqueous,PFBS: Regeneration,-0.00772055227930138
+S4 aqueous,PFBS: BDD parent conversion,0.008228295443570737
+S4 aqueous,PFHxS: Dry BM retention,-0.005241819956604549
+S4 aqueous,PFHxS: Dust share of non-BM,-0.0007893315469733287
+S4 aqueous,PFHxS: Wet water fraction,0.00749223227773058
+S4 aqueous,PFHxS: Thermal parent retention,-0.005914362526285906
+S4 aqueous,PFHxS: Gas share of nonretained,-0.008336132549840329
+S4 aqueous,PFHxS: Mineral leach,0.001320015420300038
+S4 aqueous,PFHxS: Oxalic leach,-0.0009518126453795315
+S4 aqueous,PFHxS: Citric leach (residue),0.0006737247901843118
+S4 aqueous,PFHxS: Post-precip liquid retention,0.001577580698443952
+S4 aqueous,PFHxS: FCDI Li channel,0.008445934621614835
+S4 aqueous,PFHxS: Li product diversion,-0.007743832735359581
+S4 aqueous,PFHxS: Capture,-0.002775914577939786
+S4 aqueous,PFHxS: Regeneration,-0.008612638427031595
+S4 aqueous,PFHxS: BDD parent conversion,0.005101421135253552
+S4 aqueous,PFHpS: Dry BM retention,0.002090823860227059
+S4 aqueous,PFHpS: Dust share of non-BM,-0.006497623463744058
+S4 aqueous,PFHpS: Wet water fraction,0.001748437535871093
+S4 aqueous,PFHpS: Thermal parent retention,-0.005743255719858138
+S4 aqueous,PFHpS: Gas share of nonretained,0.0003220227383050568
+S4 aqueous,PFHpS: Mineral leach,-0.009838987025097466
+S4 aqueous,PFHpS: Oxalic leach,0.002115198936787997
+S4 aqueous,PFHpS: Citric leach (residue),0.00704797620411994
+S4 aqueous,PFHpS: Post-precip liquid retention,0.004358409621396024
+S4 aqueous,PFHpS: FCDI Li channel,-0.002674378523185946
+S4 aqueous,PFHpS: Li product diversion,-0.009766317582415793
+S4 aqueous,PFHpS: Capture,-0.0104761995681905
+S4 aqueous,PFHpS: Regeneration,-0.00440110020500275
+S4 aqueous,PFHpS: BDD parent conversion,0.01205838489614596
+S4 aqueous,PFOS: Dry BM retention,-0.001737091043842727
+S4 aqueous,PFOS: Dust share of non-BM,0.005355133843387834
+S4 aqueous,PFOS: Wet water fraction,-0.001798846924497117
+S4 aqueous,PFOS: Thermal parent retention,0.0006340514430851284
+S4 aqueous,PFOS: Gas share of nonretained,-0.01134209919435525
+S4 aqueous,PFOS: Mineral leach,-0.005087277506218194
+S4 aqueous,PFOS: Oxalic leach,-0.008899729172749322
+S4 aqueous,PFOS: Citric leach (residue),0.006662683222656706
+S4 aqueous,PFOS: Post-precip liquid retention,-0.004801517629503793
+S4 aqueous,PFOS: FCDI Li channel,0.0113345622778364
+S4 aqueous,PFOS: Li product diversion,0.0004703710361759276
+S4 aqueous,PFOS: Capture,-0.008241190958602977
+S4 aqueous,PFOS: Regeneration,0.0018774401686936
+S4 aqueous,PFOS: BDD parent conversion,0.002186043113465107
+S4 aqueous,TfNH2: Dry BM retention,-0.006858782619646956
+S4 aqueous,TfNH2: Dust share of non-BM,-0.00504456842461142
+S4 aqueous,TfNH2: Wet water fraction,0.01509128530972821
+S4 aqueous,TfNH2: Thermal parent retention,0.001543610427859026
+S4 aqueous,TfNH2: Gas share of nonretained,0.004800462514501155
+S4 aqueous,TfNH2: Mineral leach,-0.01064412756861032
+S4 aqueous,TfNH2: Oxalic leach,-0.01098015023145037
+S4 aqueous,TfNH2: Citric leach (residue),0.004516107765790269
+S4 aqueous,TfNH2: Post-precip liquid retention,-0.01021310722803277
+S4 aqueous,TfNH2: FCDI Li channel,-0.001602905098007262
+S4 aqueous,TfNH2: Li product diversion,0.01243381591758454
+S4 aqueous,TfNH2: Capture,-0.001389379498973449
+S4 aqueous,TfNH2: Regeneration,0.004480602240701505
+S4 aqueous,TfNH2: BDD parent conversion,4.616545811541364e-05
+S4 aqueous,FOSA: Dry BM retention,-0.008876077913690193
+S4 aqueous,FOSA: Dust share of non-BM,-0.02267379121768447
+S4 aqueous,FOSA: Wet water fraction,0.01005943582764859
+S4 aqueous,FOSA: Thermal parent retention,-0.007601431640503578
+S4 aqueous,FOSA: Gas share of nonretained,0.005465971255664927
+S4 aqueous,FOSA: Mineral leach,0.0004850111712125279
+S4 aqueous,FOSA: Oxalic leach,-0.005866234160665585
+S4 aqueous,FOSA: Citric leach (residue),-0.006273549510683873
+S4 aqueous,FOSA: Post-precip liquid retention,0.001518361872795904
+S4 aqueous,FOSA: FCDI Li channel,0.0008409063771022659
+S4 aqueous,FOSA: Li product diversion,0.003048990073622475
+S4 aqueous,FOSA: Capture,9.56441222391103e-05
+S4 aqueous,FOSA: Regeneration,-0.003218548613046371
+S4 aqueous,FOSA: BDD parent conversion,-0.007577759846444399
+S4 aqueous,bis-FMeSI: Dry BM retention,0.004447008651617521
+S4 aqueous,bis-FMeSI: Dust share of non-BM,-0.009899854377749635
+S4 aqueous,bis-FMeSI: Wet water fraction,-0.01506706590616766
+S4 aqueous,bis-FMeSI: Thermal parent retention,-0.0004122269590305673
+S4 aqueous,bis-FMeSI: Gas share of nonretained,-0.006470598913176497
+S4 aqueous,bis-FMeSI: Mineral leach,0.08923285931658212
+S4 aqueous,bis-FMeSI: Oxalic leach,0.005542512574856281
+S4 aqueous,bis-FMeSI: Citric leach (residue),-0.004585190861462977
+S4 aqueous,bis-FMeSI: FCDI Li channel,0.003453791725134478
+S4 aqueous,bis-FMeSI: Li product diversion,0.002119049343797623
+S4 aqueous,bis-FMeSI: Capture,-0.3269738677244346
+S4 aqueous,bis-FMeSI: Regeneration,0.1131502665128757
+S4 aqueous,bis-FMeSI: BDD parent conversion,-0.2682182245515455
+S4 aqueous,bis-FEtSI: Dry BM retention,0.004628771719071928
+S4 aqueous,bis-FEtSI: Dust share of non-BM,0.005133417767333543
+S4 aqueous,bis-FEtSI: Wet water fraction,-0.00330210817275527
+S4 aqueous,bis-FEtSI: Thermal parent retention,0.003692707387731768
+S4 aqueous,bis-FEtSI: Gas share of nonretained,-0.00442957239357393
+S4 aqueous,bis-FEtSI: Mineral leach,0.004464551808661379
+S4 aqueous,bis-FEtSI: Oxalic leach,-0.01084004525410011
+S4 aqueous,bis-FEtSI: Citric leach (residue),-0.004943626492859065
+S4 aqueous,bis-FEtSI: FCDI Li channel,-0.004605338548013345
+S4 aqueous,bis-FEtSI: Li product diversion,-0.01142004907505012
+S4 aqueous,bis-FEtSI: Capture,-0.004933212819333031
+S4 aqueous,bis-FEtSI: Regeneration,-0.002738120982845302
+S4 aqueous,bis-FEtSI: BDD parent conversion,-0.009670599556676499
+S4 aqueous,TFA: Dry BM retention,0.009558983758397458
+S4 aqueous,TFA: Dust share of non-BM,-0.0008275531415688827
+S4 aqueous,TFA: Wet water fraction,0.006704167302260417
+S4 aqueous,TFA: Thermal parent retention,0.002269161589172904
+S4 aqueous,TFA: Gas share of nonretained,-0.006867627210669067
+S4 aqueous,TFA: Mineral leach,-0.005287280822718201
+S4 aqueous,TFA: Oxalic leach,0.006465404878163511
+S4 aqueous,TFA: Citric leach (residue),0.002171321078428302
+S4 aqueous,TFA: Post-precip liquid retention,-0.01544893123912233
+S4 aqueous,TFA: FCDI Li channel,-0.002140385007850962
+S4 aqueous,TFA: Li product diversion,0.004597589747493973
+S4 aqueous,TFA: Capture,0.007080951671702378
+S4 aqueous,TFA: Regeneration,-0.003444019069110048
+S4 aqueous,TFA: BDD parent conversion,-0.01007976623969941
+S4 aqueous,PFBA: feed concentration,-0.005311302329778255
+S4 aqueous,PFHxA: feed concentration,0.00272118398180296
+S4 aqueous,PFHpA: feed concentration,0.006889950725224876
+S4 aqueous,PFOA: feed concentration,-0.00978325700895814
+S4 aqueous,PFNA: feed concentration,0.00284295230210738
+S4 aqueous,PFDA: feed concentration,-0.005686486727216216
+S4 aqueous,PFUdA: feed concentration,0.01575579246638948
+S4 aqueous,PFDoA: feed concentration,-0.007449404784623511
+S4 aqueous,PFTrDA: feed concentration,-0.001914928654787321
+S4 aqueous,TFMS: feed concentration,0.02849415256723538
+S4 aqueous,PFBS: feed concentration,-0.01647010814167527
+S4 aqueous,PFHxS: feed concentration,-0.0007568478873921196
+S4 aqueous,PFHpS: feed concentration,0.008548039600870097
+S4 aqueous,PFOS: feed concentration,0.005608062402520155
+S4 aqueous,TfNH2: feed concentration,0.01209974496924936
+S4 aqueous,FOSA: feed concentration,-0.003453327754133319
+S4 aqueous,bis-FMeSI: feed concentration,0.7872753348556881
+S4 aqueous,bis-FEtSI: feed concentration,0.01333023250532558
+S4 aqueous,TFA: feed concentration,-0.001020146521050366
+S4 aqueous,bis-FMeSI: final liquid volume ratio V/V0,0.3016427185601068
+S4 aqueous,bis-FEtSI: final liquid volume ratio V/V0,0.005480369394200923
+S4 aqueous,Black-mass yield (kg/kg LIB),0.1639121388962803
+S4 aqueous,Thermal TFA + precursor formation (g/t BM),0.00342202412805506

@@ -1,0 +1,21 @@
+Qi et al. (2024) | original targeted PFAS table,,,,,,,,,,,,,
+Prior workbook transcription of Table 1; ND preserved as text. Soil mean is detected-only and not treated as a separate sample.,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+PFAS,Soil S1 (ng/g),Soil S2 (ng/g),Soil S3 (ng/g),Soil S4 (ng/g),Soil S5 (ng/g),Soil S6 (ng/g),Soil mean (ng/g),Dust (ng/g),Sediment (ng/g),Wastewater (ng/L),Crushed powder (ng/g),Detection rate (%),Source / Table 1
+PFBA,1.18,1.16,1.43,7.68,1.94,2.01,2.57,1.45,5.76,3537.07,7.5,100,https://doi.org/10.1021/acs.est.4c03552
+PFHxA,0.76,0.64,0.93,2.01,1.36,0.93,1.1,0.85,0.32,79.48,3.48,100,https://doi.org/10.1021/acs.est.4c03552
+PFHpA,0.82,0.79,1.02,1.96,2.24,0.98,1.3,0.78,0.02,54.27,2.15,100,https://doi.org/10.1021/acs.est.4c03552
+PFOA,2.17,1.86,1.75,2.07,9.86,2.58,3.38,1.83,0.83,67.9,70.79,100,https://doi.org/10.1021/acs.est.4c03552
+PFNA,0.15,0.07,0.09,0.66,0.1,0.01,0.18,0.03,0.03,2.9,0.16,100,https://doi.org/10.1021/acs.est.4c03552
+PFDA,0.23,0.15,0.08,5.62,0.44,0.73,1.21,0.12,0.07,75.5,0.07,100,https://doi.org/10.1021/acs.est.4c03552
+PFUdA,0.28,0.39,0.26,3.09,0.44,0.72,0.86,0.59,0.12,12.27,0.91,100,https://doi.org/10.1021/acs.est.4c03552
+PFDoA,1.37,1.62,1.38,2.78,1.39,2.18,1.79,1.31,0.14,26.32,1.1,100,https://doi.org/10.1021/acs.est.4c03552
+PFTrDA,0.08,0.05,0.05,0.14,0.05,0.6,0.16,0.17,0.04,ND,0.1,88.9,https://doi.org/10.1021/acs.est.4c03552
+TFMS,ND,ND,ND,ND,ND,7.17,7.17,3.98,ND,ND,259.75,22.2,https://doi.org/10.1021/acs.est.4c03552
+PFBS,0.37,0.5,0.39,0.51,1.03,1.51,0.72,0.75,0.02,113.59,26.98,100,https://doi.org/10.1021/acs.est.4c03552
+PFHxS,ND,0.9,0.91,ND,1.09,2.9,1.45,ND,ND,ND,1.13,44.4,https://doi.org/10.1021/acs.est.4c03552
+PFHpS,1.02,1.44,1.73,2.1,5.48,1.54,2.22,7.2,0.04,ND,0.62,88.9,https://doi.org/10.1021/acs.est.4c03552
+PFOS,0.43,0.29,0.25,1.67,114.47,1.59,19.78,0.83,0.07,ND,0.05,88.9,https://doi.org/10.1021/acs.est.4c03552
+TfNH2,4.23,4.28,4.28,4.43,ND,4.65,4.37,ND,2.19,ND,ND,66.7,https://doi.org/10.1021/acs.est.4c03552
+FOSA,0.66,0.8,0.76,0.79,12.07,1.05,2.69,0.88,0.33,ND,0.84,88.9,https://doi.org/10.1021/acs.est.4c03552
+Published sum 16,13.77,14.94,15.31,35.51,151.93,31.16,43.77,20.78,9.88,3969.29,375.61,,https://doi.org/10.1021/acs.est.4c03552

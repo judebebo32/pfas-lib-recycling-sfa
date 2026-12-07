@@ -1,0 +1,7 @@
+,probability
+S4 aqueous < S1 aqueous,1
+S2 aqueous < S1 aqueous,1
+S3 aqueous > S1 aqueous,0.9529
+S4 aqueous < S2 aqueous,0.5859
+S3 highest aqueous release,0.9529
+S2 thermal TFA formation > S2 parent gas,0.9972

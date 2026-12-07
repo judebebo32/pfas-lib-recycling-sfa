@@ -1,0 +1,107 @@
+Change log | version 4 corrections (December 2026),,,,
+Each row is one edited cell. Recalculation is forced on open (fullCalcOnLoad). Base-case results are unchanged; ranges and stress bundles change.,,,,
+,,,,
+Sheet,Cell,Previous content,New content,Reason
+S1 balance,P21,"=MAX(0,L21*('Precipitation'!C7*'Precipitation'!D7-1))",=0,Fix 1: apparent precipitation gain set to zero (no mass creation)
+S1 balance,Q21,"=MAX(0,L21*(1-('Precipitation'!C7*'Precipitation'!D7)))","=MAX(0,L21*(1-MIN(1,'Precipitation'!C7*'Precipitation'!D7)))",Fix 1: retained fraction capped at 1
+S1 balance,P22,"=MAX(0,L22*('Precipitation'!C10*'Precipitation'!D10-1))",=0,Fix 1: apparent precipitation gain set to zero (no mass creation)
+S1 balance,Q22,"=MAX(0,L22*(1-('Precipitation'!C10*'Precipitation'!D10)))","=MAX(0,L22*(1-MIN(1,'Precipitation'!C10*'Precipitation'!D10)))",Fix 1: retained fraction capped at 1
+S2 balance,P21,"=MAX(0,L21*('Precipitation'!C7*'Precipitation'!D7-1))",=0,Fix 1: apparent precipitation gain set to zero (no mass creation)
+S2 balance,Q21,"=MAX(0,L21*(1-('Precipitation'!C7*'Precipitation'!D7)))","=MAX(0,L21*(1-MIN(1,'Precipitation'!C7*'Precipitation'!D7)))",Fix 1: retained fraction capped at 1
+S2 balance,P22,"=MAX(0,L22*('Precipitation'!C10*'Precipitation'!D10-1))",=0,Fix 1: apparent precipitation gain set to zero (no mass creation)
+S2 balance,Q22,"=MAX(0,L22*(1-('Precipitation'!C10*'Precipitation'!D10)))","=MAX(0,L22*(1-MIN(1,'Precipitation'!C10*'Precipitation'!D10)))",Fix 1: retained fraction capped at 1
+S4 balance,P21,"=MAX(0,L21*('Precipitation'!C7*'Precipitation'!D7-1))",=0,Fix 1: apparent precipitation gain set to zero (no mass creation)
+S4 balance,Q21,"=MAX(0,L21*(1-('Precipitation'!C7*'Precipitation'!D7)))","=MAX(0,L21*(1-MIN(1,'Precipitation'!C7*'Precipitation'!D7)))",Fix 1: retained fraction capped at 1
+S4 balance,P22,"=MAX(0,L22*('Precipitation'!C10*'Precipitation'!D10-1))",=0,Fix 1: apparent precipitation gain set to zero (no mass creation)
+S4 balance,Q22,"=MAX(0,L22*(1-('Precipitation'!C10*'Precipitation'!D10)))","=MAX(0,L22*(1-MIN(1,'Precipitation'!C10*'Precipitation'!D10)))",Fix 1: retained fraction capped at 1
+Parameters,D237,0.8085,"=MIN(1,'Precipitation'!C7*'Precipitation'!D7)",Fix 1: S3 bis-FMeSI retention linked to capped precipitation ratio
+Parameters,E237,0.8085,"=MIN(1,'Precipitation'!C7*'Precipitation'!D7)",Fix 1: S3 bis-FMeSI retention linked to capped precipitation ratio
+Parameters,F237,0.8085,"=MIN(1,'Precipitation'!C7*'Precipitation'!D7)",Fix 1: S3 bis-FMeSI retention linked to capped precipitation ratio
+Parameters,D251,0.9735,"=MIN(1,'Precipitation'!C10*'Precipitation'!D10)",Fix 1: S3 bis-FEtSI retention linked to capped precipitation ratio
+Parameters,E251,0.9735,"=MIN(1,'Precipitation'!C10*'Precipitation'!D10)",Fix 1: S3 bis-FEtSI retention linked to capped precipitation ratio
+Parameters,F251,0.9735,"=MIN(1,'Precipitation'!C10*'Precipitation'!D10)",Fix 1: S3 bis-FEtSI retention linked to capped precipitation ratio
+Inventory,E8,70.79,1.0,Fix 2: PFOA high = 1 ug/kg (Vo black-mass range); Qi powder 70.79 moved to sensitivity case
+Inventory,E15,26.98,7.0,Fix 2: PFBS high = 7 ug/kg (Meiers BM1/BM2 range); Qi powder 26.98 moved to sensitivity case
+Parameters,D234,0.404,0.53,Fix 3: H2SO4 value 0.58 +/- 0.05 (HCl 0.404 removed from sulfuric-route range)
+Parameters,F234,0.58,0.63,Fix 3: H2SO4 value 0.58 +/- 0.05
+Parameters,D5,0.75,0.7,Fix 4: retention low = base - 0.05
+Parameters,F5,0.75,0.8,Fix 4: retention high = base + 0.05 (max 0.98)
+Inventory,F5,0.75,='Parameters'!E5,Fix 4: Inventory retention linked to Parameters (single source)
+Parameters,D19,0.75,0.7,Fix 4: retention low = base - 0.05
+Parameters,F19,0.75,0.8,Fix 4: retention high = base + 0.05 (max 0.98)
+Inventory,F6,0.75,='Parameters'!E19,Fix 4: Inventory retention linked to Parameters (single source)
+Parameters,D33,0.75,0.7,Fix 4: retention low = base - 0.05
+Parameters,F33,0.75,0.8,Fix 4: retention high = base + 0.05 (max 0.98)
+Inventory,F7,0.75,='Parameters'!E33,Fix 4: Inventory retention linked to Parameters (single source)
+Parameters,D47,0.92,0.87,Fix 4: retention low = base - 0.05
+Parameters,F47,0.92,0.97,Fix 4: retention high = base + 0.05 (max 0.98)
+Inventory,F8,0.92,='Parameters'!E47,Fix 4: Inventory retention linked to Parameters (single source)
+Parameters,D61,0.92,0.87,Fix 4: retention low = base - 0.05
+Parameters,F61,0.92,0.97,Fix 4: retention high = base + 0.05 (max 0.98)
+Inventory,F9,0.92,='Parameters'!E61,Fix 4: Inventory retention linked to Parameters (single source)
+Parameters,D75,0.92,0.87,Fix 4: retention low = base - 0.05
+Parameters,F75,0.92,0.97,Fix 4: retention high = base + 0.05 (max 0.98)
+Inventory,F10,0.92,='Parameters'!E75,Fix 4: Inventory retention linked to Parameters (single source)
+Parameters,D89,0.92,0.87,Fix 4: retention low = base - 0.05
+Parameters,F89,0.92,0.97,Fix 4: retention high = base + 0.05 (max 0.98)
+Inventory,F11,0.92,='Parameters'!E89,Fix 4: Inventory retention linked to Parameters (single source)
+Parameters,D103,0.92,0.87,Fix 4: retention low = base - 0.05
+Parameters,F103,0.92,0.97,Fix 4: retention high = base + 0.05 (max 0.98)
+Inventory,F12,0.92,='Parameters'!E103,Fix 4: Inventory retention linked to Parameters (single source)
+Parameters,D117,0.92,0.87,Fix 4: retention low = base - 0.05
+Parameters,F117,0.92,0.97,Fix 4: retention high = base + 0.05 (max 0.98)
+Inventory,F13,0.92,='Parameters'!E117,Fix 4: Inventory retention linked to Parameters (single source)
+Parameters,D131,0.7,0.65,Fix 4: retention low = base - 0.05
+Parameters,F131,0.7,0.75,Fix 4: retention high = base + 0.05 (max 0.98)
+Inventory,F14,0.7,='Parameters'!E131,Fix 4: Inventory retention linked to Parameters (single source)
+Parameters,D145,0.82,0.77,Fix 4: retention low = base - 0.05
+Parameters,F145,0.82,0.87,Fix 4: retention high = base + 0.05 (max 0.98)
+Inventory,F15,0.82,='Parameters'!E145,Fix 4: Inventory retention linked to Parameters (single source)
+Parameters,D159,0.95,0.9,Fix 4: retention low = base - 0.05
+Parameters,F159,0.95,0.98,Fix 4: retention high = base + 0.05 (max 0.98)
+Inventory,F16,0.95,='Parameters'!E159,Fix 4: Inventory retention linked to Parameters (single source)
+Parameters,D173,0.95,0.9,Fix 4: retention low = base - 0.05
+Parameters,F173,0.95,0.98,Fix 4: retention high = base + 0.05 (max 0.98)
+Inventory,F17,0.95,='Parameters'!E173,Fix 4: Inventory retention linked to Parameters (single source)
+Parameters,D187,0.95,0.9,Fix 4: retention low = base - 0.05
+Parameters,F187,0.95,0.98,Fix 4: retention high = base + 0.05 (max 0.98)
+Inventory,F18,0.95,='Parameters'!E187,Fix 4: Inventory retention linked to Parameters (single source)
+Parameters,D201,0.9,0.85,Fix 4: retention low = base - 0.05
+Parameters,F201,0.9,0.95,Fix 4: retention high = base + 0.05 (max 0.98)
+Inventory,F19,0.9,='Parameters'!E201,Fix 4: Inventory retention linked to Parameters (single source)
+Parameters,D215,0.9,0.85,Fix 4: retention low = base - 0.05
+Parameters,F215,0.9,0.95,Fix 4: retention high = base + 0.05 (max 0.98)
+Inventory,F20,0.9,='Parameters'!E215,Fix 4: Inventory retention linked to Parameters (single source)
+Parameters,D229,0.9,0.85,Fix 4: retention low = base - 0.05
+Parameters,F229,0.9,0.95,Fix 4: retention high = base + 0.05 (max 0.98)
+Inventory,F21,0.9,='Parameters'!E229,Fix 4: Inventory retention linked to Parameters (single source)
+Parameters,D243,0.9,0.85,Fix 4: retention low = base - 0.05
+Parameters,F243,0.9,0.95,Fix 4: retention high = base + 0.05 (max 0.98)
+Inventory,F22,0.9,='Parameters'!E243,Fix 4: Inventory retention linked to Parameters (single source)
+Parameters,D257,0.65,0.6,Fix 4: retention low = base - 0.05
+Parameters,F257,0.65,0.7,Fix 4: retention high = base + 0.05 (max 0.98)
+Inventory,F23,0.65,='Parameters'!E257,Fix 4: Inventory retention linked to Parameters (single source)
+S1 low,P21,,=0,Fix 1: apparent precipitation gain set to zero (stress bundle)
+S1 low,Q21,,"=MAX(0,L21*(1-MIN(1,'Precipitation'!C7*'Precipitation'!B24)))",Fix 1: retained fraction capped at 1 (stress bundle)
+S1 low,P22,,=0,Fix 1: apparent precipitation gain set to zero (stress bundle)
+S1 low,Q22,,"=MAX(0,L22*(1-MIN(1,'Precipitation'!C10*'Precipitation'!B24)))",Fix 1: retained fraction capped at 1 (stress bundle)
+S1 high,P21,,=0,Fix 1: apparent precipitation gain set to zero (stress bundle)
+S1 high,Q21,,"=MAX(0,L21*(1-MIN(1,'Precipitation'!C7*'Precipitation'!B25)))",Fix 1: retained fraction capped at 1 (stress bundle)
+S1 high,P22,,=0,Fix 1: apparent precipitation gain set to zero (stress bundle)
+S1 high,Q22,,"=MAX(0,L22*(1-MIN(1,'Precipitation'!C10*'Precipitation'!B25)))",Fix 1: retained fraction capped at 1 (stress bundle)
+S2 low,P21,,=0,Fix 1: apparent precipitation gain set to zero (stress bundle)
+S2 low,Q21,,"=MAX(0,L21*(1-MIN(1,'Precipitation'!C7*'Precipitation'!B24)))",Fix 1: retained fraction capped at 1 (stress bundle)
+S2 low,P22,,=0,Fix 1: apparent precipitation gain set to zero (stress bundle)
+S2 low,Q22,,"=MAX(0,L22*(1-MIN(1,'Precipitation'!C10*'Precipitation'!B24)))",Fix 1: retained fraction capped at 1 (stress bundle)
+S2 high,P21,,=0,Fix 1: apparent precipitation gain set to zero (stress bundle)
+S2 high,Q21,,"=MAX(0,L21*(1-MIN(1,'Precipitation'!C7*'Precipitation'!B25)))",Fix 1: retained fraction capped at 1 (stress bundle)
+S2 high,P22,,=0,Fix 1: apparent precipitation gain set to zero (stress bundle)
+S2 high,Q22,,"=MAX(0,L22*(1-MIN(1,'Precipitation'!C10*'Precipitation'!B25)))",Fix 1: retained fraction capped at 1 (stress bundle)
+S4 low,P21,,=0,Fix 1: apparent precipitation gain set to zero (stress bundle)
+S4 low,Q21,,"=MAX(0,L21*(1-MIN(1,'Precipitation'!C7*'Precipitation'!B24)))",Fix 1: retained fraction capped at 1 (stress bundle)
+S4 low,P22,,=0,Fix 1: apparent precipitation gain set to zero (stress bundle)
+S4 low,Q22,,"=MAX(0,L22*(1-MIN(1,'Precipitation'!C10*'Precipitation'!B24)))",Fix 1: retained fraction capped at 1 (stress bundle)
+S4 high,P21,,=0,Fix 1: apparent precipitation gain set to zero (stress bundle)
+S4 high,Q21,,"=MAX(0,L21*(1-MIN(1,'Precipitation'!C7*'Precipitation'!B25)))",Fix 1: retained fraction capped at 1 (stress bundle)
+S4 high,P22,,=0,Fix 1: apparent precipitation gain set to zero (stress bundle)
+S4 high,Q22,,"=MAX(0,L22*(1-MIN(1,'Precipitation'!C10*'Precipitation'!B25)))",Fix 1: retained fraction capped at 1 (stress bundle)

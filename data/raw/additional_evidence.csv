@@ -1,0 +1,16 @@
+New evidence | literature register,,,,,,,,,
+Retained from prior four-scenario workbook; original reported units and qualifiers. No numerical assumptions treated as measurements.,,,,,,,,,
+,,,,,,,,,
+Source ID,Sample / stage,Analyte / class,Value low,Value high,Unit,Evidence type,Interpretation / restriction,Source URL,Locator
+C,Water and sediment near LIB facilities,All detected PFAS,33,33,compounds,Screening count,Manufacturing and recycling vicinity; not stage attribution,https://doi.org/10.1016/j.watres.2025.123862,Abstract
+C,Same samples,PFAS classes,8,8,classes,Screening count,Not a quantitative class mass profile,https://doi.org/10.1016/j.watres.2025.123862,Abstract
+C,Same samples,"New PFAS (e.g. N-MeFMeSH, FMeEtSI, FMeSI)",7,7,compounds,Screening count,No transfer coefficient,https://doi.org/10.1016/j.watres.2025.123862,Abstract
+T,PVDF pyrolysis,Fluorinated degradation products,500,1000,°C,Experimental temperatures,"500, 700, 1000 °C studied; products not all PFAS; no plant-scale yield",https://doi.org/10.1016/j.jhazmat.2026.143403,Indexed PDF p.5
+D,Neat PVDF thermal decomposition,Total F released,0.5,0.5,g F/g PVDF,Approx peak at ~500°C,Not PFAS mass or transferable black mass factor,https://doi.org/10.1016/j.jhazmat.2025.139322,Abstract
+F,Modeled recycling LFP cell,PVDF-derived volatile fluorinated species / LiF,1.3,1.3,g/cell,Approx model estimate,Not speciated PFAS; contextual only,https://doi.org/10.1038/s41467-026-78215-3,Fig. 5e / text
+M,LFP black mass gas absorption,TFA + precursor equivalent,7.5,60,g/t black mass,TOP-derived estimate,Not measured stack release or bis-FMeSI conversion,https://doi.org/10.1007/s00216-025-06165-8,Thermal results
+M,LFP black mass gas absorption,TFA precursors; 500°C,60,60,fold,TOP response ratio,Not mass recovery,https://doi.org/10.1007/s00216-025-06165-8,Thermal results
+M,LFP black mass gas absorption,TFA precursors; 250°C,15,15,fold,TOP response ratio,Not mass recovery,https://doi.org/10.1007/s00216-025-06165-8,Thermal results
+S,19 commercial cells,PF6 (not PFAS),17000,1400000,µg/cell,Range,Exclude from PFAS sums,https://doi.org/10.1021/acs.est.5c10116,Table S4 / text
+V,Acid leach sample A,bis-FEtSI,2.4,2.7,µg/L,Approx plateau (indexed Fig.3),Concentration only; no independent full inventory,https://doi.org/10.1016/j.jhazmat.2026.141978,Fig. 3
+V,Precipitation,bis-FMeSI association with precipitates,40,40,% relative increase,Reported comparison,H2O2 addition; not absolute fraction,https://doi.org/10.1016/j.jhazmat.2026.141978,Abstract
