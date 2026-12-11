@@ -1,5 +1,5 @@
 """Compound-resolution test: within-class chain-length gradient of the transfer coefficients
-(manuscript Section 3.8 and Figure 9c-d).
+(manuscript Section 3.9 and Figure 10c-d).
 
 The base model applies class-level transfer coefficients to every member of a PFAS class. Here, within each class with
 two or more members (bis-FASIs excluded), each coefficient is moved along its low-high range according to the

@@ -6,7 +6,7 @@
 ![Data licence: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-blue)
 ![Code licence: MIT](https://img.shields.io/badge/code-MIT-green)
 
-This repository holds the data, model and code behind the study *The Fate of Per- and Polyfluoroalkyl Substances (PFAS) in Lithium-Ion Battery Recycling: A Substance Flow Analysis and Evaluation of Mitigation Strategies*. It contains the literature data that were compiled, the substance flow model as a working Excel workbook, the uncertainty and sensitivity results, a notebook that rebuilds the main results (Figures 1–7) from the workbook, and scripts for the additional analyses behind Tables 6–7 and Figures 8–10. The manuscript itself is not part of this repository.
+This repository holds the data, model and code behind the study *The Fate of Per- and Polyfluoroalkyl Substances (PFAS) in Lithium-Ion Battery Recycling: A Substance Flow Analysis and Evaluation of Mitigation Strategies*. It contains the literature data that were compiled, the substance flow model as a working Excel workbook, the uncertainty and sensitivity results, a notebook that rebuilds the main results (Figures 1–4 and 6–8) from the workbook, and scripts for the additional analyses behind Tables 4 and 7 and Figures 5, 9 and 10. The manuscript itself is not part of this repository.
 
 ---
 
@@ -98,9 +98,9 @@ Main controlling inputs (total-order Sobol indices): the bis-FMeSI feed concentr
 
 ## 6. Additional analyses: treatment placement, compound resolution and stage balance
 
-Three analyses extend the four-configuration SFA (manuscript Sections 3.7–3.9). They run on the same workbook and reuse the 20,000 published Monte Carlo draws unchanged, so every S1–S4 number above is identical. The scripts are in [`code/additional_analyses/`](code/additional_analyses/) and the results in `data/results/`.
+Three analyses extend the four-configuration SFA (manuscript Sections 3.4, 3.8 and 3.9). They run on the same workbook and reuse the 20,000 published Monte Carlo draws unchanged, so every S1–S4 number above is identical. The scripts are in [`code/additional_analyses/`](code/additional_analyses/) and the results in `data/results/`.
 
-**Treatment placement within S3 (Section 3.7, Table 6, Figure 8).** The S4 treatment train (electrosorptive capture, adsorbent regeneration and BDD oxidation) is applied at six candidate points of the lithium-focused route S3, with a lithium balance of the route from Wienkamp et al. (2026, *Metals*). This is an analysis of where treatment could sit in S3, not a fifth configuration. Three extra inputs (lithium co-removal λ, FCDI lithium yield and process-water recycle fraction) are sampled in their own Latin hypercube (seed 20261210).
+**Treatment placement within S3 (Section 3.8, Table 7, Figure 9).** The S4 treatment train (electrosorptive capture, adsorbent regeneration and BDD oxidation) is applied at six candidate points of the lithium-focused route S3, with a lithium balance of the route from Wienkamp et al. (2026, *Metals*). This is an analysis of where treatment could sit in S3, not a fifth configuration. Three extra inputs (lithium co-removal λ, FCDI lithium yield and process-water recycle fraction) are sampled in their own Latin hypercube (seed 20261210).
 
 | Point | Treated stream | Aqueous load (g/t) | Reduction vs S3 (%) | Recovered Li lost (%) | Accumulation factor A |
 |---|---|---|---|---|---|
@@ -114,15 +114,15 @@ Three analyses extend the four-configuration SFA (manuscript Sections 3.7–3.9)
 
 *Monte Carlo medians with 5th–95th percentiles. P5 treats all S3 water after lithium recovery and is the recommended placement: it halves the aqueous load without touching recovered lithium. Only treatment before FCDI (P1, P6) lowers the model-implied PFAS content of Li₂CO₃ from process water, from 55 (13–187) to 16 (4–56) mg/kg.*
 
-![Figure 8. Treatment placement within S3](docs/images/Figure8_lithium_route_treatment.png)
+![Figure 9. Treatment placement within S3](docs/images/Figure9_lithium_route_treatment.png)
 
-**Compound-resolution test (Section 3.8, Figure 9).** The base model gives every member of a PFAS class the same transfer coefficients. The test moves each coefficient along its low–high range according to the compound's perfluorinated carbon number (bis-FASIs excluded) and reruns the Monte Carlo. The Monte Carlo route totals (5th, 50th and 95th percentiles) change by less than 0.03% and S3 still releases the most to water in 95% of runs, but compound shares shift (for example, the S3 aqueous share of PFOS falls from 31% to 24% and that of PFHxS rises from 31% to 37%). Figure 9 also shows the data basis of the inventory: 95.3% of the modeled feed mass rests on concentrations measured in black mass.
+**Compound-resolution test (Section 3.9, Figure 10).** The base model gives every member of a PFAS class the same transfer coefficients. The test moves each coefficient along its low–high range according to the compound's perfluorinated carbon number (bis-FASIs excluded) and reruns the Monte Carlo. The Monte Carlo route totals (5th, 50th and 95th percentiles) change by less than 0.03% and S3 still releases the most to water in 95% of runs, but compound shares shift (for example, the S3 aqueous share of PFOS falls from 31% to 24% and that of PFHxS rises from 31% to 37%). Figure 10 also shows the data basis of the inventory: 95.3% of the modeled feed mass rests on concentrations measured in black mass.
 
-![Figure 9. Data basis of the inventory and compound-resolution test](docs/images/Figure9_profiles_compound_resolution.png)
+![Figure 10. Data basis of the inventory and compound-resolution test](docs/images/Figure10_profiles_compound_resolution.png)
 
-**Stage-by-stage PFAS formation and release (Section 3.9, Table 7, Figure 10).** For every unit operation of S1–S4 the analysis reports the parent PFAS entering, the mass formed, the mass sent to water, gas, solids or product, thermally unresolved or converted, and the mass passed on; each stage balance closes. The only formation term in the model is thermal TFA + precursor formation potential in S2 and S3, 12.6 (5.3–22.7) g/t LIB, which is reported separately from the parent balance. The precipitation apparent gain is capped at zero (Methodology, Eq. 4) and BDD oxidation products are not tracked.
+**Stage-by-stage PFAS formation and release (Section 3.4, Table 4, Figure 5).** For every unit operation of S1–S4 the analysis reports the parent PFAS entering, the mass formed, the mass sent to water, gas, solids or product, thermally unresolved or converted, and the mass passed on; each stage balance closes. The only formation term in the model is thermal TFA + precursor formation potential in S2 and S3, 12.6 (5.3–22.7) g/t LIB, which is reported separately from the parent balance. The precipitation apparent gain is capped at zero (Methodology, Eq. 4) and BDD oxidation products are not tracked.
 
-![Figure 10. Stage-by-stage PFAS formation and release](docs/images/Figure10_stage_balance.png)
+![Figure 5. Stage-by-stage PFAS formation and release](docs/images/Figure5_stage_balance.png)
 
 ## 7. Repository structure
 
@@ -141,24 +141,24 @@ pfas-lib-recycling-sfa/
 │   │   └── *.csv                         literature data as extracted (original units)
 │   └── results/
 │       ├── PFAS_SFA_v4_uncertainty_results.xlsx
-│       ├── PFAS_results_treatment_placement_and_stages.xlsx   Tables 6 and 7 (treatment placement, stage balance)
+│       ├── PFAS_results_treatment_placement_and_stages.xlsx   Tables 7 and 4 (treatment placement, stage balance)
 │       └── *.csv                         Monte Carlo, Sobol, OAT, Spearman and additional-analysis results
 ├── notebooks/
 │   └── PFAS_SFA_reproduce.ipynb  Colab notebook: rebuilds all numbers and figures
 ├── code/
 │   ├── pfas_sfa_reproduce.py     the same code as a plain Python script
-│   └── additional_analyses/      Sections 3.7–3.9, Tables 6–7 and Figures 8–10
+│   └── additional_analyses/      Sections 3.4, 3.8 and 3.9, Tables 4 and 7, Figures 5, 9 and 10
 │       ├── model_loader.py       runs the notebook's model cells on the repository workbook
 │       ├── treatment_placement.py   treatment at P1–P6 within S3, with the lithium balance
 │       ├── compound_resolution.py   within-class chain-length gradient test
 │       ├── stage_balance.py         stage-by-stage formation and release, S1–S4
-│       ├── figures_8_10.py          draws Figures 8, 9 and 10
+│       ├── figures_5_9_10.py        draws Figures 5, 9 and 10
 │       └── run_all.py               runs the four scripts above in order
 └── docs/
     ├── METHODOLOGY.md            methods, equations and parameter choices
     ├── DATA_DICTIONARY.md        every file and column explained
     ├── MODEL_REVISIONS.md        corrections made to the first model version
-    └── images/                   flowsheets and Figures 8–10 shown on this page
+    └── images/                   flowsheets and Figures 5, 9 and 10 shown on this page
 ```
 
 The workbook is the primary dataset. The CSV files are value-only exports of its worksheets for readers who do not use Excel; if they ever disagree, the workbook is authoritative.
@@ -178,13 +178,13 @@ python code/pfas_sfa_reproduce.py        # or open notebooks/PFAS_SFA_reproduce.
 
 Outputs are written to `outputs/`. The notebook also reads a workbook that has been re-saved in Excel, which writes sheet names in formulas without quotes (for example `=Parameters!E5`).
 
-**Additional analyses (Tables 6–7, Figures 8–10).** From the repository root:
+**Additional analyses (Tables 4 and 7, Figures 5, 9 and 10).** From the repository root:
 
 ```bash
 python code/additional_analyses/run_all.py
 ```
 
-This runs `treatment_placement.py` (Table 6), `compound_resolution.py`, `stage_balance.py` (Table 7) and `figures_8_10.py` in about a minute. Each script can also be run on its own; `figures_8_10.py` needs the other three to have run first. Results are written to `outputs/additional_analyses/` as CSV files (the same tables as in `data/results/`) and the figures to `outputs/additional_analyses/figures/` as PNG and SVG.
+This runs `treatment_placement.py` (Table 7), `compound_resolution.py`, `stage_balance.py` (Table 4) and `figures_5_9_10.py` in about a minute. Each script can also be run on its own; `figures_5_9_10.py` needs the other three to have run first. Results are written to `outputs/additional_analyses/` as CSV files (the same tables as in `data/results/`) and the figures to `outputs/additional_analyses/figures/` as PNG and SVG.
 
 The random seed (20261206), the number of Monte Carlo runs and the Sobol sample size are set in the `UA settings` worksheet, so changing them there changes the analysis without editing code.
 

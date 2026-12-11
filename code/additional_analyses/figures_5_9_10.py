@@ -1,11 +1,11 @@
-"""Figures 8-10 of the manuscript, drawn from the outputs of the three additional analyses.
+"""Figures 5, 9 and 10 of the manuscript, drawn from the outputs of the three additional analyses.
 
-  Figure 8  Treatment placement within S3 (treatment_placement.py)
-  Figure 9  Data basis of the inventory and compound-resolution test (compound_resolution.py, model workbook)
-  Figure 10 Stage-by-stage PFAS formation and release (stage_balance.py)
+  Figure 9  Treatment placement within S3 (treatment_placement.py)
+  Figure 10 Data basis of the inventory and compound-resolution test (compound_resolution.py, model workbook)
+  Figure 5  Stage-by-stage PFAS formation and release (stage_balance.py)
 Run the three analysis scripts first (or run_all.py). Figures are written as PNG and SVG to
 outputs/additional_analyses/figures/.
-Run from the repository root:  python code/additional_analyses/figures_8_10.py
+Run from the repository root:  python code/additional_analyses/figures_5_9_10.py
 """
 import os, sys
 import numpy as np, pandas as pd, openpyxl, matplotlib
@@ -34,7 +34,7 @@ def box(ax, data, pos, color, base=None, w=0.55, alpha=0.65):
     for p_, c in zip(bp['boxes'], color if isinstance(color, list) else [color] * len(data)): p_.set_facecolor(c); p_.set_alpha(alpha); p_.set_edgecolor('none')
     if base is not None: ax.scatter(pos, base, marker='D', s=16, facecolor='white', edgecolor='black', zorder=4)
 
-# ---------------- Figure 8: treatment placement within the lithium-focused route S3 ----------------
+# ---------------- Figure 9: treatment placement within the lithium-focused route S3 ----------------
 P = ['P1', 'P2', 'P3', 'P4', 'P5', 'P6']
 LAB = {'S3': 'S3\nuntreated', 'P1': 'P1', 'P2': 'P2', 'P3': 'P3', 'P4': 'P4', 'P5': 'P5', 'P6': 'P6'}
 PCOL = {'P1': '#56B4E9', 'P2': '#0072B2', 'P3': '#999999', 'P4': '#E69F00', 'P5': '#D55E00', 'P6': '#CC79A7'}
@@ -66,9 +66,9 @@ box(ax, [YT['S3 A']] + [YT[f'{p} A'] for p in ak[1:]], range(5), ['#009E73'] + [
     [OT['S3 A'].iloc[0]] + [OT[f'{p} A'].iloc[0] for p in ak[1:]])
 ax.set_xticks(range(5)); ax.set_xticklabels(['S3, no\ntreatment', 'P3', 'P2', 'P1 or P5', 'P6'])
 ax.set_ylabel('Steady-state accumulation factor'); ax.set_ylim(1, None); ax.set_title('Removal before reuse limits accumulation'); letter(ax, 'd')
-fig.savefig(f'{OUT}/Figure8_lithium_route_treatment.png'); fig.savefig(f'{OUT}/Figure8_lithium_route_treatment.svg'); plt.close(fig)
+fig.savefig(f'{OUT}/Figure9_lithium_route_treatment.png'); fig.savefig(f'{OUT}/Figure9_lithium_route_treatment.svg'); plt.close(fig)
 
-# ---------------- Figure 9: data basis of the inventory and compound-resolution test ----------------
+# ---------------- Figure 10: data basis of the inventory and compound-resolution test ----------------
 wb = openpyxl.load_workbook(WORKBOOK, data_only=True); inv = wb['Inventory']; qi = wb['Qi raw']
 INV = pd.DataFrame([[inv.cell(r, c).value for c in range(1, 8)] for r in range(5, 24)], columns=['comp', 'cls', 'lo', 'base', 'hi', 'ret', 'gt'])
 BASIS = {'bis-FMeSI': 'Measured in black mass', 'PFBS': 'Measured in black mass', 'TFA': 'Measured in black mass', 'PFOA': 'Measured in black mass',
@@ -114,11 +114,11 @@ for ax, s, l in [(axs[1, 0], 'S3', 'c'), (axs[1, 1], 'S4', 'd')]:
     ax.text(0.98, 0.97, f'Median total: {tot_u:.2f} vs {tot_g:.2f} g t$^{{-1}}$', transform=ax.transAxes, ha='right', va='top', fontsize=6.5)
 axs[1, 0].legend(loc='upper right', bbox_to_anchor=(1, 0.9), fontsize=6.5)
 axs[1, 1].set_ylim(0, 40)
-fig.savefig(f'{OUT}/Figure9_profiles_compound_resolution.png'); fig.savefig(f'{OUT}/Figure9_profiles_compound_resolution.svg'); plt.close(fig)
+fig.savefig(f'{OUT}/Figure10_profiles_compound_resolution.png'); fig.savefig(f'{OUT}/Figure10_profiles_compound_resolution.svg'); plt.close(fig)
 agg.to_csv(os.path.join(OUT_DATA, 'figure9_class_profile.csv')); bas_share.rename('share of modeled feed mass').to_csv(os.path.join(OUT_DATA, 'figure9_inventory_basis.csv'))
 print(agg.round(3)); print(bas_share.round(5)); print(cls_basis.round(4))
 
-# ---------------- Figure 10: stage-by-stage PFAS formation and release ----------------
+# ---------------- Figure 5: stage-by-stage PFAS formation and release ----------------
 def letter(ax, l, dx=-0.02, dy=1.04): ax.text(dx, dy, l, transform=ax.transAxes, fontsize=10, fontweight='bold', va='bottom', ha='right')
 R = load('stage_balance.pkl')
 COL = dict(water='#0072B2', gas='#D55E00', solids='#999999', unres='#E69F00', conv='#009E73')
@@ -152,6 +152,6 @@ h = [Patch(color=COL['water'], label='To water'), Patch(color=COL['gas'], label=
      Line2D([], [], marker='D', ls='-', color='#CC79A7', mec='black', mew=0.4, ms=4, label='TFA + precursor formation (median, 5th–95th)')]
 fig.legend(handles=h, loc='lower center', ncol=4, bbox_to_anchor=(0.5, 0.0))
 fig.subplots_adjust(bottom=0.09)
-for ext in ['png', 'svg']: fig.savefig(f'{OUT}/Figure10_stage_balance.{ext}')
+for ext in ['png', 'svg']: fig.savefig(f'{OUT}/Figure5_stage_balance.{ext}')
 plt.close(fig)
-print('Figures 8-10 written to', OUT)
+print('Figures 5, 9 and 10 written to', OUT)

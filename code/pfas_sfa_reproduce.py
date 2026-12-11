@@ -7,7 +7,7 @@
 # 1. reads the workbook and evaluates its own Excel formulas, cell by cell (S1–S4 balances, Inventory, Parameters, Precipitation and SFA summary);
 # 2. checks that this evaluation reproduces the values stored in the workbook;
 # 3. runs the Monte Carlo uncertainty analysis, the grouped Sobol sensitivity analysis and the one-at-a-time sensitivity analysis, using the ranges in the workbook (Parameters, Inventory and UA settings sheets);
-# 4. draws Figures 1–7 at journal page width (7.2 in) and writes the result tables to Excel.
+# 4. draws Figures 1–4 and 6–8 at journal page width (7.2 in) and writes the result tables to Excel.
 #
 # **How to run it in Google Colab:** open it from the *Open in Colab* badge in the repository README and choose *Runtime → Run all*.
 # The notebook downloads the workbook from the repository; if it cannot (for example while the repository is private), it asks you to upload `PFAS_LIB_SFA_model_v4.xlsx`.
@@ -545,7 +545,7 @@ fig.legend(handles=[Patch(color=KCOL[k], label=l) for k, l in [('aq', 'Aqueous o
 fig.savefig(f'{OUT}/Figure4_sankeys.png'); plt.close(fig)
 
 # %% [markdown]
-# ## Figure 5. Comparative fate of parent PFAS across scenarios
+# ## Figure 6. Comparative fate of parent PFAS across scenarios
 
 # %%
 sf = wbv['SFA summary']
@@ -575,10 +575,10 @@ ax.set_xticks(range(4)); ax.set_xticklabels(SC); ax.set_yticks(range(len(AF))); 
 for s_ in ax.spines.values(): s_.set_visible(False)
 ax.tick_params(length=0); cb = fig.colorbar(im, ax=ax, fraction=0.06, pad=0.04); cb.set_label('Aqueous share of feed (%)'); cb.outline.set_visible(False)
 ax.set_title('Short-chain and ultrashort PFAS\nare most mobile'); letter(ax, 'd', dx=-0.42)
-fig.savefig(f'{OUT}/Figure5_comparative_fate.png'); plt.close(fig)
+fig.savefig(f'{OUT}/Figure6_comparative_fate.png'); plt.close(fig)
 
 # %% [markdown]
-# ## Figure 6. Uncertainty and global sensitivity
+# ## Figure 7. Uncertainty and global sensitivity
 
 # %%
 def boxes(ax, key, scale=1):
@@ -610,10 +610,10 @@ ax.axvline(b0, color='black', lw=0.8); ax.text(b0 + 0.3, -0.75, f'base {b0:.0f}%
 ax.set_yticks(range(len(t_))); ax.set_yticklabels(t_.input); ax.set_xlabel('Aqueous reduction, S4 vs S1 (%)')
 ax.set_title('bis-FMeSI capture and BDD conversion\nset the S4 benefit')
 ax.legend(handles=[Patch(color='#BBBBBB', label='Input at low'), Patch(color='#0072B2', label='Input at high')], loc='lower right', handlelength=1); letter(ax, 'd', dx=-0.62)
-fig.savefig(f'{OUT}/Figure6_uncertainty_sensitivity.png'); plt.close(fig)
+fig.savefig(f'{OUT}/Figure7_uncertainty_sensitivity.png'); plt.close(fig)
 
 # %% [markdown]
-# ## Figure 7. Treatment placement, treatment endpoints and process-water accumulation
+# ## Figure 8. Aqueous outlets, treatment endpoints and process-water accumulation
 
 # %%
 fig, axs = plt.subplots(2, 2, figsize=(7.2, 6.8), gridspec_kw=dict(hspace=0.85, wspace=0.75))
@@ -639,7 +639,7 @@ ax.barh(range(len(rk)), rk.values, color='#0072B2', height=0.6)
 for i, v in enumerate(rk.values): ax.text(v + 1, i, f'{v:.0f}%', va='center', fontsize=7)
 ax.set_yticks(range(len(rk))); ax.set_yticklabels(rk.index); ax.set_xlim(0, 115); ax.set_xlabel('Share of Monte Carlo runs (%)')
 ax.set_title('Only S2 vs S4 cannot be separated'); letter(ax, 'd', dx=-0.66)
-fig.savefig(f'{OUT}/Figure7_treatment_water.png'); plt.close(fig)
+fig.savefig(f'{OUT}/Figure8_treatment_water.png'); plt.close(fig)
 
 # %% [markdown]
 # ## 5. Download the outputs (Colab)

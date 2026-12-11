@@ -1,4 +1,4 @@
-"""Treatment placement within the lithium-focused route S3 (manuscript Section 3.7, Table 6 and Figure 8).
+"""Treatment placement within the lithium-focused route S3 (manuscript Section 3.8, Table 7 and Figure 9).
 
 The S4 treatment train (electrosorptive capture, adsorbent regeneration and BDD oxidation) is applied, with the
 compound-specific efficiencies of the Parameters worksheet, at candidate points of S3:

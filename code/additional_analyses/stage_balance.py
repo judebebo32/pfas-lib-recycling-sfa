@@ -1,5 +1,5 @@
 """Stage-by-stage PFAS input, formation, release and pass-through for S1-S4
-(manuscript Section 3.9, Table 7 and Figure 10).
+(manuscript Section 3.4, Table 4 and Figure 5).
 
 For every unit operation of each configuration the script reports the parent PFAS entering the stage, the mass formed
 (thermal TFA + precursor formation potential in S2 and S3, reported separately from the parent balance; the capped
