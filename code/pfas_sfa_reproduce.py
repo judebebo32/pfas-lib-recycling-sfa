@@ -60,7 +60,7 @@ SHEETS = ['Inventory', 'Parameters', 'Precipitation', 'S1 balance', 'S2 balance'
           'S3 balance', 'S4 balance', 'SFA summary']
 cells = {(s, c.coordinate): c.value for s in SHEETS for row in wbf[s].iter_rows() for c in row if c.value is not None}
 
-TOK = re.compile(r"""(?P<str>"[^"]*")|(?P<ref>(?:'(?P<sh>[^']+)'!)?\$?(?P<c1>[A-Z]{1,3})\$?(?P<r1>\d+)(?::\$?(?P<c2>[A-Z]{1,3})\$?(?P<r2>\d+))?)|(?P<fn>[A-Z]+)\(|(?P<num>\d+\.?\d*(?:[eE][-+]?\d+)?)|(?P<op><>|>=|<=|[-+*/^(),<>=&])|(?P<ws>\s+)""")
+TOK = re.compile(r"""(?P<str>"[^"]*")|(?P<ref>(?:(?:'(?P<sh>[^']+)'|(?P<shu>[A-Za-z_][A-Za-z0-9_.]*))!)?\$?(?P<c1>[A-Z]{1,3})\$?(?P<r1>\d+)(?::\$?(?P<c2>[A-Z]{1,3})\$?(?P<r2>\d+))?)|(?P<fn>[A-Z]+)\(|(?P<num>\d+\.?\d*(?:[eE][-+]?\d+)?)|(?P<op><>|>=|<=|[-+*/^(),<>=&])|(?P<ws>\s+)""")
 
 def _range(sh, c1, r1, c2, r2):
     a, b = column_index_from_string(c1), column_index_from_string(c2)
@@ -73,7 +73,7 @@ def translate(sheet, f):
         if m.group('ws'): continue
         if m.group('str') is not None: out.append(repr(m.group('str')[1:-1]))
         elif m.group('ref'):
-            sh = m.group('sh') or sheet
+            sh = m.group('sh') or m.group('shu') or sheet
             if m.group('c2'):
                 out.append('[' + ','.join(f'V({k!r})' for k in _range(sh, m.group('c1'), m.group('r1'), m.group('c2'), m.group('r2'))) + ']')
             else:

@@ -93,7 +93,19 @@ Source IDs used across files: Q = Qi et al. 2024; V = Vo et al. 2026; M = Meiers
 | `spearman.csv` | output, input, spearman_rho | Rank correlation between each input and output |
 | `input_distributions.csv` | lo, mode, hi, scale, group, label, compound, cell | The 287 sampled inputs: bounds, mode, linear or log scale, group and source cell |
 | `workbook_ua_results.csv`, `workbook_sobol_results.csv`, `workbook_oat_results.csv` | — | Copies of the result worksheets stored in the model workbook |
+| `PFAS_results_treatment_placement_and_stages.xlsx` | — | Results of the additional analyses in one workbook: sheet `Stage balance` (= `stage_balance.csv`) and sheet `Treatment placement S3` (= `treatment_placement_s3.csv`) |
+| `stage_balance.csv` | Scenario, Stage, Stream, Base case (g/t LIB), MC median, MC 5th pct, MC 95th pct, Note | Manuscript Table 7: for each unit operation of S1–S4, the parent input, mass formed, mass to water, gas, solids or product, unresolved or converted, and passed to the next stage. "Formed" is thermal TFA + precursor formation potential (not parent PFAS) or the capped precipitation gain (zero); "not modeled" where the model has no formation term |
+| `treatment_placement_s3.csv` | Output, Base case, MC median, MC 5th pct, MC 95th pct | Manuscript Table 6: treatment at points P1–P6 within S3 and the lithium balance of the route (names below) |
+| `compound_resolution.csv` | scenario, compound, quantity, base_class_uniform, base_gradient, mc_median/p5/p95 for each model | Within-class chain-length gradient test: aqueous share of feed per compound (and the total aqueous load in the TOTAL rows) under class-uniform coefficients and with the gradient |
+
+These three CSV files are written by the scripts in `code/additional_analyses/` (run `python code/additional_analyses/run_all.py`); the scripts reproduce the workbook values exactly.
 
 ### Output names
 
 `S# aqueous` (g/t), `S# aqueous fraction` (share of feed), `S# solids`, `S# gas`, `S# unresolved thermal`, `S# converted`, `S# aqueous non-bis-FASI` (aqueous load excluding bis-FMeSI and bis-FEtSI), `S# thermal TFA formation` (formed TFA, not parent), `S4 vs S1 aqueous reduction` (fraction).
+
+### Output names in `treatment_placement_s3.csv`
+
+Treatment points: `P1` process water before FCDI, `P2` FCDI reject, `P3` Li₂CO₃ mother liquor, `P4` oxalic leachate before Li₂CO₃ precipitation, `P5` combined lithium-depleted water (all S3 water after lithium recovery), `P6` P1 + P5.
+
+`P# aqueous` (g/t, aqueous parent PFAS after treatment), `P# removed` (g/t), `P# reduction` (fraction of the untreated S3 aqueous load), `P# converted` (parent converted by BDD, g/t), `P# adsorbent` (retained on spent adsorbent, g/t), `P# inflow` (PFAS entering treatment, g/t), `P# Li through` (lithium passing through treatment, g Li/t LIB), `P# Li lost` (recovered lithium lost by co-removal, g Li/t LIB), `P# Li loss %` (share of recovered lithium), `P# Li product PFAS` (g/t in Li₂CO₃ from process water), `P# Li2CO3 mg/kg` (model-implied PFAS concentration in that Li₂CO₃), `P# eta recirc` (fraction of recirculated PFAS removed before reuse), `P# A` (steady-state accumulation factor). Untreated references: `S3 aqueous`, `S3 Li2CO3 PW mg/kg`, `S3 A`, the S3 stream loads (`S3 process water`, `S3 FCDI reject`, `S3 mother liquor`, `S3 oxalic leachate`, `S3 post-recovery liquor`), lithium flows (`Li recovered`, g Li/t LIB; `Li2CO3 PW kg/t`, `Li2CO3 BM kg/t`), the sampled recycle fraction `r`, `S3 BM-route Li2CO3 mg/kg if diverted` (side check: PFAS in leachate-route Li₂CO₃ if the process-water diversion coefficients applied there), and `S1/S2/S4 aqueous` (Monte Carlo only) for comparison.

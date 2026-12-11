@@ -6,7 +6,7 @@
 ![Data licence: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-blue)
 ![Code licence: MIT](https://img.shields.io/badge/code-MIT-green)
 
-This repository holds the data, model and code behind the study *The Fate of Per- and Polyfluoroalkyl Substances (PFAS) in Lithium-Ion Battery Recycling: A Substance Flow Analysis and Evaluation of Mitigation Strategies*. It contains the literature data that were compiled, the substance flow model as a working Excel workbook, the uncertainty and sensitivity results, and a notebook that rebuilds every number and figure of the study from the workbook. The manuscript itself is not part of this repository.
+This repository holds the data, model and code behind the study *The Fate of Per- and Polyfluoroalkyl Substances (PFAS) in Lithium-Ion Battery Recycling: A Substance Flow Analysis and Evaluation of Mitigation Strategies*. It contains the literature data that were compiled, the substance flow model as a working Excel workbook, the uncertainty and sensitivity results, a notebook that rebuilds the main results (Figures 1–7) from the workbook, and scripts for the additional analyses behind Tables 6–7 and Figures 8–10. The manuscript itself is not part of this repository.
 
 ---
 
@@ -17,12 +17,13 @@ This repository holds the data, model and code behind the study *The Fate of Per
 3. [The four recycling configurations](#3-the-four-recycling-configurations)
 4. [Approach in brief](#4-approach-in-brief)
 5. [Model outputs at a glance](#5-model-outputs-at-a-glance)
-6. [Repository structure](#6-repository-structure)
-7. [Reproducing the analysis](#7-reproducing-the-analysis)
-8. [Data sources](#8-data-sources)
-9. [Assumptions and limitations](#9-assumptions-and-limitations)
-10. [How to cite](#10-how-to-cite)
-11. [Licence and contact](#11-licence-and-contact)
+6. [Additional analyses: treatment placement, compound resolution and stage balance](#6-additional-analyses-treatment-placement-compound-resolution-and-stage-balance)
+7. [Repository structure](#7-repository-structure)
+8. [Reproducing the analysis](#8-reproducing-the-analysis)
+9. [Data sources](#9-data-sources)
+10. [Assumptions and limitations](#10-assumptions-and-limitations)
+11. [How to cite](#11-how-to-cite)
+12. [Licence and contact](#12-licence-and-contact)
 
 Further documentation: [Methodology](docs/METHODOLOGY.md) · [Data dictionary](docs/DATA_DICTIONARY.md) · [Model revisions and assumptions](docs/MODEL_REVISIONS.md)
 
@@ -95,7 +96,35 @@ Key probabilistic comparisons (share of the 20,000 runs):
 
 Main controlling inputs (total-order Sobol indices): the bis-FMeSI feed concentration dominates the absolute aqueous load in every route (0.55–0.86); thermal retention matters in S2 (0.41); capture efficiency (0.55) and BDD parent conversion (0.38) control the S4 benefit.
 
-## 6. Repository structure
+## 6. Additional analyses: treatment placement, compound resolution and stage balance
+
+Three analyses extend the four-configuration SFA (manuscript Sections 3.7–3.9). They run on the same workbook and reuse the 20,000 published Monte Carlo draws unchanged, so every S1–S4 number above is identical. The scripts are in [`code/additional_analyses/`](code/additional_analyses/) and the results in `data/results/`.
+
+**Treatment placement within S3 (Section 3.7, Table 6, Figure 8).** The S4 treatment train (electrosorptive capture, adsorbent regeneration and BDD oxidation) is applied at six candidate points of the lithium-focused route S3, with a lithium balance of the route from Wienkamp et al. (2026, *Metals*). This is an analysis of where treatment could sit in S3, not a fifth configuration. Three extra inputs (lithium co-removal λ, FCDI lithium yield and process-water recycle fraction) are sampled in their own Latin hypercube (seed 20261210).
+
+| Point | Treated stream | Aqueous load (g/t) | Reduction vs S3 (%) | Recovered Li lost (%) | Accumulation factor A |
+|---|---|---|---|---|---|
+| – | S3, no treatment | 7.04 (4.55–13.32) | – | – | 2.24 (1.61–4.77) |
+| P1 | Process water before FCDI | 4.37 (2.67–8.40) | 37 (26–50) | 1.5 (0.6–3.1) | 1.16 (1.07–1.33) |
+| P2 | FCDI reject | 4.84 (3.02–9.26) | 31 (21–42) | 0 | 1.28 (1.14–1.54) |
+| P3 | Li₂CO₃ mother liquor | 6.55 (4.20–12.37) | 7 (2–13) | 0 | 1.91 (1.47–3.22) |
+| P4 | Oxalic leachate before Li₂CO₃ | 6.37 (4.08–12.07) | 9 (4–16) | 6.5 (2.4–13.2) | 2.24 (1.61–4.77) |
+| **P5** | **Combined Li-depleted water** | **3.28 (1.91–6.37)** | **53 (41–66)** | **0** | **1.16 (1.07–1.33)** |
+| P6 | P1 + P5 | 2.65 (1.49–5.23) | 62 (51–74) | 1.5 (0.6–3.1) | 1.04 (1.01–1.10) |
+
+*Monte Carlo medians with 5th–95th percentiles. P5 treats all S3 water after lithium recovery and is the recommended placement: it halves the aqueous load without touching recovered lithium. Only treatment before FCDI (P1, P6) lowers the model-implied PFAS content of Li₂CO₃ from process water, from 55 (13–187) to 16 (4–56) mg/kg.*
+
+![Figure 8. Treatment placement within S3](docs/images/Figure8_lithium_route_treatment.png)
+
+**Compound-resolution test (Section 3.8, Figure 9).** The base model gives every member of a PFAS class the same transfer coefficients. The test moves each coefficient along its low–high range according to the compound's perfluorinated carbon number (bis-FASIs excluded) and reruns the Monte Carlo. The Monte Carlo route totals (5th, 50th and 95th percentiles) change by less than 0.03% and S3 still releases the most to water in 95% of runs, but compound shares shift (for example, the S3 aqueous share of PFOS falls from 31% to 24% and that of PFHxS rises from 31% to 37%). Figure 9 also shows the data basis of the inventory: 95.3% of the modeled feed mass rests on concentrations measured in black mass.
+
+![Figure 9. Data basis of the inventory and compound-resolution test](docs/images/Figure9_profiles_compound_resolution.png)
+
+**Stage-by-stage PFAS formation and release (Section 3.9, Table 7, Figure 10).** For every unit operation of S1–S4 the analysis reports the parent PFAS entering, the mass formed, the mass sent to water, gas, solids or product, thermally unresolved or converted, and the mass passed on; each stage balance closes. The only formation term in the model is thermal TFA + precursor formation potential in S2 and S3, 12.6 (5.3–22.7) g/t LIB, which is reported separately from the parent balance. The precipitation apparent gain is capped at zero (Methodology, Eq. 4) and BDD oxidation products are not tracked.
+
+![Figure 10. Stage-by-stage PFAS formation and release](docs/images/Figure10_stage_balance.png)
+
+## 7. Repository structure
 
 ```
 pfas-lib-recycling-sfa/
@@ -112,21 +141,29 @@ pfas-lib-recycling-sfa/
 │   │   └── *.csv                         literature data as extracted (original units)
 │   └── results/
 │       ├── PFAS_SFA_v4_uncertainty_results.xlsx
-│       └── *.csv                         Monte Carlo, Sobol, OAT and Spearman results
+│       ├── PFAS_results_treatment_placement_and_stages.xlsx   Tables 6 and 7 (treatment placement, stage balance)
+│       └── *.csv                         Monte Carlo, Sobol, OAT, Spearman and additional-analysis results
 ├── notebooks/
 │   └── PFAS_SFA_reproduce.ipynb  Colab notebook: rebuilds all numbers and figures
 ├── code/
-│   └── pfas_sfa_reproduce.py     the same code as a plain Python script
+│   ├── pfas_sfa_reproduce.py     the same code as a plain Python script
+│   └── additional_analyses/      Sections 3.7–3.9, Tables 6–7 and Figures 8–10
+│       ├── model_loader.py       runs the notebook's model cells on the repository workbook
+│       ├── treatment_placement.py   treatment at P1–P6 within S3, with the lithium balance
+│       ├── compound_resolution.py   within-class chain-length gradient test
+│       ├── stage_balance.py         stage-by-stage formation and release, S1–S4
+│       ├── figures_8_10.py          draws Figures 8, 9 and 10
+│       └── run_all.py               runs the four scripts above in order
 └── docs/
     ├── METHODOLOGY.md            methods, equations and parameter choices
     ├── DATA_DICTIONARY.md        every file and column explained
     ├── MODEL_REVISIONS.md        corrections made to the first model version
-    └── images/flowsheets.png
+    └── images/                   flowsheets and Figures 8–10 shown on this page
 ```
 
 The workbook is the primary dataset. The CSV files are value-only exports of its worksheets for readers who do not use Excel; if they ever disagree, the workbook is authoritative.
 
-## 7. Reproducing the analysis
+## 8. Reproducing the analysis
 
 **In Google Colab (no installation).** Click the *Open in Colab* badge at the top, then *Runtime → Run all*. The notebook downloads the workbook from this repository (if it cannot, it asks you to upload `data/model/PFAS_LIB_SFA_model_v4.xlsx`), evaluates all 4,144 formula cells and checks them against the stored values, runs the uncertainty and sensitivity analyses, draws all figures and offers a zip of the outputs. A run takes one to two minutes.
 
@@ -139,11 +176,21 @@ pip install -r requirements.txt
 python code/pfas_sfa_reproduce.py        # or open notebooks/PFAS_SFA_reproduce.ipynb
 ```
 
-Outputs are written to `outputs/`. The random seed (20261206), the number of Monte Carlo runs and the Sobol sample size are set in the `UA settings` worksheet, so changing them there changes the analysis without editing code.
+Outputs are written to `outputs/`. The notebook also reads a workbook that has been re-saved in Excel, which writes sheet names in formulas without quotes (for example `=Parameters!E5`).
+
+**Additional analyses (Tables 6–7, Figures 8–10).** From the repository root:
+
+```bash
+python code/additional_analyses/run_all.py
+```
+
+This runs `treatment_placement.py` (Table 6), `compound_resolution.py`, `stage_balance.py` (Table 7) and `figures_8_10.py` in about a minute. Each script can also be run on its own; `figures_8_10.py` needs the other three to have run first. Results are written to `outputs/additional_analyses/` as CSV files (the same tables as in `data/results/`) and the figures to `outputs/additional_analyses/figures/` as PNG and SVG.
+
+The random seed (20261206), the number of Monte Carlo runs and the Sobol sample size are set in the `UA settings` worksheet, so changing them there changes the analysis without editing code.
 
 **Changing assumptions.** Edit a low, base or high value in the `Parameters` or `Inventory` worksheet (blue cells), save the workbook and rerun the notebook. The base case is recalculated by Excel; the uncertainty ranges are read by the notebook. The `Figure guide` worksheet lists the cell ranges behind every figure panel.
 
-## 8. Data sources
+## 9. Data sources
 
 The quantitative anchors come from the following studies; the `References` and `Model sources` worksheets give the exact table, figure or section used for each value.
 
@@ -152,7 +199,7 @@ The quantitative anchors come from the following studies; the `References` and `
 | Qi et al. (2024) *Environ. Sci. Technol.* 58, 14530. [doi:10.1021/acs.est.4c03552](https://doi.org/10.1021/acs.est.4c03552) | Field occurrence of 16 PFAS at a recycling park; crushed-powder proxy for compounds without black-mass data |
 | Vo et al. (2026) *J. Hazard. Mater.* 509, 141978. [doi:10.1016/j.jhazmat.2026.141978](https://doi.org/10.1016/j.jhazmat.2026.141978) | Black-mass bis-FASI concentrations; H₂SO₄ leaching fractions; precipitation concentration ratios |
 | Meiers et al. (2025) *Anal. Bioanal. Chem.* 417, 6567. [doi:10.1007/s00216-025-06165-8](https://doi.org/10.1007/s00216-025-06165-8) | PFBS and TFA in black mass; thermal TFA and precursor formation |
-| Wienkamp et al. (2026) *Metals* 16, 1307. [doi:10.3390/met16121307](https://doi.org/10.3390/met16121307) | Black-mass yield; lithium-first wet route (S3) |
+| Wienkamp et al. (2026) *Metals* 16, 1307. [doi:10.3390/met16121307](https://doi.org/10.3390/met16121307) | Black-mass yield; lithium-first wet route (S3); lithium balance of the treatment-placement analysis |
 | Wienkamp et al. (2026) *Desalination* 627, 119961. [doi:10.1016/j.desal.2026.119961](https://doi.org/10.1016/j.desal.2026.119961) | FCDI lithium recovery from recycling water (S3) |
 | Guelfo et al. (2024) *Nat. Commun.* 15, 5548. [doi:10.1038/s41467-024-49753-5](https://doi.org/10.1038/s41467-024-49753-5) | bis-FASI inventories in battery components |
 | Saeidi et al. (2026) *Chem. Eng. J.* 531, 172856. [doi:10.1016/j.cej.2026.172856](https://doi.org/10.1016/j.cej.2026.172856) | Electrosorption and BDD oxidation concept (S4) |
@@ -160,7 +207,7 @@ The quantitative anchors come from the following studies; the `References` and `
 
 Further context studies (Shojaei et al. 2025; Chen et al. 2025; Ge et al. 2026; Rensmo et al. 2023; Buchmann et al. 2026; Tawalbeh et al. 2026; Wang et al. 2025) are listed with DOIs in `data/raw/references.csv`.
 
-## 9. Assumptions and limitations
+## 10. Assumptions and limitations
 
 - **Transfer coefficients are mostly assumptions.** Only the H₂SO₄ leaching fractions of bis-FMeSI (58%) and bis-FEtSI (63–70%) are measured. All other coefficients are screening values chosen to reflect known chain-length-dependent mobility, and they carry broad ranges in the uncertainty analysis.
 - **The inventory is synthetic.** It combines black-mass data from different studies and chemistries; it represents no particular battery type or plant.
@@ -168,14 +215,16 @@ Further context studies (Shojaei et al. 2025; Chen et al. 2025; Ge et al. 2026; 
 - **Aqueous outlets are not necessarily discharges.** In S3 especially, aqueous mass includes valuable lithium-bearing process liquors.
 - **Thermal TFA formation is extrapolated** from one LFP study and is reported separately from the parent balance.
 - **The water-reuse model is idealised** (complete mixing, constant volume, steady state).
+- **Treatment placement in S3 rests on assumed treatment inputs.** Lithium co-removal by the treatment train (λ = 0.05, range 0.01–0.20) and the process-water recycle fraction are assumptions, the diversion of PFAS into Li₂CO₃ is unmeasured, and the treatment efficiencies come from cleaner matrices than recycling liquors.
+- **Compound shares within a class are not data-resolved.** The chain-length test shows that compound-level results depend on how class-level coefficients are split, even though route totals do not.
 
 See [docs/MODEL_REVISIONS.md](docs/MODEL_REVISIONS.md) for the corrections made after review of the first model version and the assumption adopted for each.
 
-## 10. How to cite
+## 11. How to cite
 
 If you use this dataset or code, please cite the associated article (details will be added on publication) and this repository. Citation metadata are in [`CITATION.cff`](CITATION.cff); GitHub shows a *Cite this repository* button built from it. A permanent DOI can be minted by archiving a release on Zenodo.
 
-## 11. Licence and contact
+## 12. Licence and contact
 
 - Code (`code/`, `notebooks/`): MIT licence, see [`LICENSE`](LICENSE).
 - Compiled data, model workbook and results (`data/`, `docs/`): Creative Commons Attribution 4.0, see [`LICENSE-DATA.md`](LICENSE-DATA.md). Values extracted from published studies remain the findings of their authors; cite the original sources listed above when you reuse them.
